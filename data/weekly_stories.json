@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDdVTGd3ZUZmekZ2dExRR2REYXFhRENWenJHYmp0emtXM184dGlKaHQ3RHVRMGhuanRvWUdqTF9fYk11QWh1T2stbU5XNE5KM3JjZElia0xqX3NiNXh3WHZHNG1BM0lNNnl5b1Zrd0o2ZHdlZVZpanF3Y1VBcWhMTzlZOA?oc=5",
-    "title": "Polymarket expands AI compute markets as US rivals face delays",
-    "source": "NEXTPredict",
-    "summary": "Polymarket is launching prediction markets for AI compute pricing and availability, betting that traders want to speculate on GPU scarcity and cloud infrastructure costs while US competitors drag their feet. This matters because compute costs directly drive AI company valuations and capex spending, so markets that price these inputs give traders a real edge on predicting everything from Nvidia's earnings to which labs actually have the juice to train frontier models.",
-    "pub_iso": "2026-11-25T20:29:58+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc3dJbC1IMnF5SVdDUFRDOXAxLVZpWmxfV00wREhMYzcyRVRGODFRVGZhUm1oZS1CYl9oY2hiOGtvSzVRdERfejZwSDNtN0l5V0d3X3ZQYmIydU9yTU5vZlJXOE9jdG55M2FIdlZTVGVRelhMd0tXdS1XbFNFSUZkdXhBem93alBWMFBfVjZ5MkNmTXpEZ251VVlRaG5JdkJwZS1xYU1iSm1WZ3g5T2hrSjJLU0VzMTNoTllva25LUGhndDZHR2FyckdlTnZGTFJvZHc?oc=5",
-    "title": "Gold drops below $3,500; prediction markets price moderate year-end targets",
-    "source": "TradingView",
-    "summary": "Gold's plunge below $3,500 is forcing traders to recalibrate their expectations for where the precious metal finishes 2024. The disconnect between spot price and year-end predictions signals either that markets think gold bounces back hard or that the consensus has gotten too bearish too fast, creating real arbitrage opportunities for those willing to take a contrarian stance.",
-    "pub_iso": "2026-11-25T14:59:13+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0VzaHJNS2E2NDBVRThCWDNLOUNqTDNFYVRRNTE2NVhLX0pfZnJqMTRyWU5pS3NoYndmYWtnWmY1MTl6MnpoX295NHJpYjRSeHVVcE1DRFJRQnB6QzVYRUVpSXJxUGpUSVBOVlhGQXc5aU41eGFkMVREd2lfUjc3dUctVWRvak9BX0t0SHE2Wi1GakJYSkhjeEdiQjFvSFU?oc=5",
-    "title": "Capitol Hill trading is about to be verboten, House Democrats say as they debate how",
-    "source": "Politico",
-    "summary": "House Democrats are pushing to ban members of Congress from trading individual stocks, closing a loophole that's let them profit off non-public information for decades. If it passes, it removes a reliable signal that political insiders once used to telegraph their conviction on upcoming policy moves.",
-    "pub_iso": "2026-11-24T09:45:00+00:00",
-    "pub_display": "Nov 24"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc2NYWGo0cXZEWlEzNWNSYjBlc09jQWZYUmYzLWNLQnMyRC1kS3JPU2ZTZWVtV2JtZWRzeG9NWV9uYktDZzdBcGxWSFZqMHpObGFlbUVNbVZFdW5YaDY0V0ZHWVBka3VWbWJ6SThROGlycWhhbm8zbjlxd1ZpdUdtLWVsbjdXel81dDV6aGliQ2cwTlV5NnREaEZxaV9UeFBQQ1BEdW1wMnRlMDVBZmZmd0lMYXNqZFdjVXNlejUyRXBidzhYdng1Rg?oc=5",
-    "title": "Polymarket code \u201cSILIVE\u201d unlocks $25 referral promo for Packers-Rams on Thanksgiving Eve",
-    "source": "SILive.com",
-    "summary": "Polymarket's running a $25 referral promo tied to the Packers-Rams matchup on Thanksgiving Eve, and they're using the code SILIVE to gate access. It's a straightforward play to juice volume on a high-profile NFL game when casual bettors are already in a holiday gambling mood.",
-    "pub_iso": "2026-11-26T00:45:00+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEFSRzg3TDVWM3ZLa2J0bmlKSVFmc2VFaUZqSl9mTmpIcEdqMnJxT3F4ODd1WldwVXVzWS0yd3lkRlNGTS13LTNZSHB3eFcwV0tuRWV5N1BTQW5XdHE4eTlQcXlLT1hDT0VyYUFSa1pudUcxYjhfdUJtRGE1dTg1TkJka3F1bDA?oc=5",
-    "title": "Most Polymarket users lost money betting on the U.S. midterms, report finds",
-    "source": "CBS News",
-    "summary": "Most Polymarket traders got their midterms forecast spectacularly wrong, with the majority walking away net negative on their wagers. It's a stark reminder that prediction markets attract plenty of confident amateurs who mistake conviction for accuracy.",
-    "pub_iso": "2026-11-25T21:17:00+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXFBUmI1SlV2NTVNMTBTaFdWSVQxT1VCRWl1MnV0T2tuRE1ZU29PblJIWlNmS1B3ODFYaENYZDZSRllCaFNaYWZKaUJIcnoxVnppOTlud0M0Wkg4elVoYW44TDF2QkxvVmVNUFhGSENqeGpmQlFUWGZTU2ZuQ3dkZFRmMElRQ0EwWUJPVjhDT2hYSTdqLWo3cWtGTWo5UjFnM1ZJ?oc=5",
     "title": "Polymarket Turns GPU Price Bets into a Compute Forward Curve",
     "source": "Finance Magnates",
@@ -398,5 +358,45 @@
     "summary": "Kalshi's Trump action market is testing whether prediction markets can keep pace with executive velocity, with traders now betting on sub-weekly granularity for presidential orders. If this resolves cleanly, it validates the appetite for hyper-specific policy futures and sets a template for other high-frequency political events.",
     "pub_iso": "2026-11-27T12:25:01+00:00",
     "pub_display": "Nov 27"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVllXYVVuQ2ZXa3JaRUtwV0F2aWVqc2FWakN4dTItOThkV0FlSG03TTFlazBuNFdqckRKN09oRk1zX0pzR3hyWnMzOFE5bFVRODllbDNnd3FST1VYQmk2VWVwbmhYXzVJZ01XMTloUkwyWDVXVjNKYWs2VVRyaGhudXdtYUFjdUJ5YnZEeGU5bk1aaXYxZC01SHZGWE9pbGhKMW43N3VsOW5aeFFZWUpmUEREMjZvYjJTSnRKcnN3c1pNR0d1bzE0?oc=5",
+    "title": "David Bailey Jumps Ahead in NFL Defensive Rookie of the Year Market on Kalshi",
+    "source": "Sports Illustrated",
+    "summary": "David Bailey has taken the lead in Kalshi's NFL Defensive Rookie of the Year market, suggesting sharp money is backing the defensive end over other contenders. The shift matters because Kalshi's prediction market data typically reflects informed betting activity, making it a useful signal for where smart money thinks the award is heading.",
+    "pub_iso": "2026-11-28T12:00:03+00:00",
+    "pub_display": "Nov 28"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWGp1dXNYMXE1eGEtcXNhZjBOUkRVRVByVkRabm1OeGtTOFBsLUswdlAyRkpkVHNkSFdTV0xIbU83WE84ZHhKRkFENkktbFduT2NvbjRac3ZnT0MwWl9lRkctRWlnSjRZTm56VEtHWUpMTWlfVkhsZm0wM1YxYU5iRmtuN29hUkg5NFA5LU9NUnlrdTJUTkdFc2p2Yk9nSENLNFhVa2NWTC15cGFlcXJXUDEyel8wRlJ0OXZ3RDVxcE95SWVIT3c?oc=5",
+    "title": "Oliver Barie: Rolling the dice on prediction markets \u2014 North Carolina\u2019s warning for Indiana",
+    "source": "The Republic News",
+    "summary": "Oliver Barie, a North Carolina operator, is apparently getting hit with regulatory action over prediction markets, and Indiana's watching closely to avoid the same mistakes. If states start cracking down on prediction market operators, it fundamentally changes the risk calculus for anyone building in this space.",
+    "pub_iso": "2026-11-28T05:09:00+00:00",
+    "pub_display": "Nov 28"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVZlOXlidk9BZEtidXZlMmlvbDJoNGZ6dS1iTXliUDRiTng3RjRtU2R1QVEwd04zNmlLWE53dWZWMmF0UFJ5OHVFOThDLUlpR05PajZGNWxtbFktRXZrOVJoZ3J6emFwM2JITExzNzFlb2ZWcFJCUGJRZmxBOFh5SnNRNmxuaFhDajl5cGRwdUtiVnluVm9rYmtKQXpIVEtLUUE?oc=5",
+    "title": "Where Every League Stands on Kalshi, Polymarket",
+    "source": "Front Office Sports",
+    "summary": "Sports leagues are finally taking official positions on whether Kalshi and Polymarket, two major prediction market platforms, should exist. If regulators follow their lead, the market infrastructure that's quietly become central to how degens make real money could face serious headwinds.",
+    "pub_iso": "2026-11-25T18:51:34+00:00",
+    "pub_display": "Nov 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1QtdE95dUdaZ2Y1R1hLV3FidmtBRmdPWnlUdEU0MVRDSFNjU0xZa20wczZMVU16eVBqOEhjbG1pMHJaN0ZvMUJ3WV9EQXJMYU1aaFZPYlZ2T21SemMzNm9XRl9RVElEVTNKNmRJXzktRUs2ZTNaN2lNcU5OcERrelhR0gGHAUFVX3lxTE9tbWZXOWQ5Z2ttSGpUcWx0Nm5mNlY3R3NPczRRVEpEYk1WMjBOM2MtNzV2SE54a3VHbUtlaHNkVzJ3eURRT20yOHRmdmVkRC1vekhqSFJMZkRuSlE5aExRQzEtYzRDSU0xTEtPWmlPMHV5Y2xMRlRQcGxpUXBVdm1RNE80WVZBWQ?oc=5",
+    "title": "Prediction markets push OpenAI IPO expectations later into 2027",
+    "source": "CNBC",
+    "summary": "OpenAI's expected IPO date has slipped from earlier 2027 projections into later in the year, according to prediction market activity tracking investor sentiment on the company's public debut. That means everyone who bet on Q1 or Q2 IPO timing just got burned, while the late-2027 crowd can breathe a little easier.",
+    "pub_iso": "2026-11-25T17:08:03+00:00",
+    "pub_display": "Nov 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWnM4ck50b2lMb2JCQTlOeUNHQWJOZEx6dWJCclNyaEo5X3pGLXM2bUdaSm9xMlFZT1hQdEtBT1VtWEloOGFRX1drdXhyQkdEVDUtWmlOdjJtdHU4cFVJUXZ5X2VWSHFCQTJxWURjbUhqQV9nT1czZTJXWHVkT2hwMlN5MlhZN2o2VWt0Ql8zZk14WWNtNGZZLXNR?oc=5",
+    "title": "Van Hollen Calls Senate Democratic Leader Race 'Wide Open' as Prediction Markets Favor Schumer",
+    "source": "Yahoo",
+    "summary": "Van Hollen is signaling that the Senate Democratic leadership race is genuinely competitive, contradicting the market consensus that heavily favors Schumer to stay on top. If Van Hollen's read is accurate, the odds-on favorite is way too tight, and anyone betting against Schumer just found a profitable contrarian angle.",
+    "pub_iso": "2026-11-25T01:30:00+00:00",
+    "pub_display": "Nov 25"
   }
 ]
