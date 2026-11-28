@@ -1,45 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXFBUmI1SlV2NTVNMTBTaFdWSVQxT1VCRWl1MnV0T2tuRE1ZU29PblJIWlNmS1B3ODFYaENYZDZSRllCaFNaYWZKaUJIcnoxVnppOTlud0M0Wkg4elVoYW44TDF2QkxvVmVNUFhGSENqeGpmQlFUWGZTU2ZuQ3dkZFRmMElRQ0EwWUJPVjhDT2hYSTdqLWo3cWtGTWo5UjFnM1ZJ?oc=5",
-    "title": "Polymarket Turns GPU Price Bets into a Compute Forward Curve",
-    "source": "Finance Magnates",
-    "summary": "Polymarket is letting traders bet on GPU prices in a way that essentially creates a forward curve for compute costs, turning sporadic price movements into a structured market signal. That's actually useful because it gives AI labs and crypto miners real-time price discovery for their biggest operational expense instead of relying on vendor quotes and spot market noise.",
-    "pub_iso": "2026-11-25T20:37:00+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRjR6Q3ZjX0RxLUFnTTZZMHQ5R1N3OGM1ZmszcElqSnVSY01Qd3BSUDhEM0dIWTVrVk1OZ2Y1dVJyZTlGOEpPcGxZRTZqNzNYeEtFbl9sOUFVbUFkWlZ3eW85bkhVTjkyV3pNTUE4NG5YaW5yWGpvVnNPejZCdEM4Yjl2dWxHd01DV2FSWjRJSjA3eWFodjRLaDYzM28wbVU5QXU2UExJUW5TZzZySU16WFYzUmlVMWtaOUE?oc=5",
-    "title": "Young New Yorkers are losing money on prediction markets. That's not a reason to ban them.",
-    "source": "Reason Magazine",
-    "summary": "Young New Yorkers are dumping money into prediction markets and predictably getting wrecked, sparking the usual regulatory hand-wringing from people who think banning things solves problems. The real story is whether regulators actually listen to the \"let people lose their own money\" argument, or if we're headed for another round of restrictions that'll just push the action offshore.",
-    "pub_iso": "2026-11-25T18:24:21+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMzJ2WF82SzVtTzdYdkVDclJnd2lpdG50ejdDMkgwVm81UzBNdlJJWHZoS2J4czc3azdLYkNETDFxcHh3c0o3TXR3U01SWnBaWWxkd0JhdDVqVG1RNUJJWW1SR3NqSEpxODI0emNIczdUNEhyQlRnNVUwaWVlV05POVpuaFVlTkFtaklaajUxdERQdw?oc=5",
-    "title": "Underdog CEO predicts Kalshi\u2019s market share will fall to 50%",
-    "source": "NEXTPredict",
-    "summary": "Kalshi's dominance in sports betting prediction markets is about to get a reality check, according to some upstart CEO convinced he can muscle in on the turf. If he's right that the market leader's share drops to 50%, it reshuffles a space that's been surprisingly concentrated and probably signals better odds and features are finally coming for bettors who got bored waiting.",
-    "pub_iso": "2026-11-26T12:35:26+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVUdlZXl1TkVZanVjcGpfaUpMZ1Y0Y0w3bHlmZlhha2R2dDdZbXhTY2dQMlRpOWNjbjZjb01aU0dWZFhxREFfc2dHRGFzSExlU3lUdUVoQVBCemdCdUZqRWhEcVN0WFJmd3BIckNtRXJ1NUhuZHBINzZkM0lmSWVIcVJ4LUt2VEtva0tzMTVEcDJxTW9DMUdwMG5kMkpVWEc0cUJ3V1ViV2c?oc=5",
-    "title": "Opinion | Kalshi\u2019s sports bets are everywhere. They\u2019re also illegal.",
-    "source": "The Washington Post",
-    "summary": "Kalshi, the prediction markets platform, is getting slapped with legal pushback over sports betting offerings that regulators say violate federal law. If the feds actually enforce this, it could crater the entire regulatory gray zone that lets prediction markets operate in the US.",
-    "pub_iso": "2026-11-26T12:03:04+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sYWI4WlhUeFpMWmx0ZWcyaU04Q2h2SXhNbTdOVFloNU5YMVVQTGhBb2c2VGNFOVBRTml1RGx6aGtKclpaQ01MRDB5aEc5SWVlNV9TNzg2SQ?oc=5",
-    "title": "Is Tickmill Launching Prediction Markets?",
-    "source": "Cryptonews.net",
-    "summary": "Tickmill, a forex and CFD broker, is apparently exploring entry into prediction markets, potentially expanding beyond traditional derivatives trading. If they actually launch, it's another data point showing institutional money is finally taking PM liquidity seriously instead of treating it like a Vegas sideshow.",
-    "pub_iso": "2026-11-26T11:05:37+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONWRRUC1kWUU1VGQ2WUx4SUZROENFYllQWURJeWw1YURGU3dIV0Z3WldKQmFZZ01VSDJ3SDZaQ29NNDBZVVhoYWtnYko1VW5PZGV2elV3c3Npci1DR0tZV1hJSG16Y3dYeGtZUWR4SHhPRUpkb3QteGd5eDBxbWx0aGV0X2FrbnZLcF9lTDRsQlc2SVZWaGJZ?oc=5",
     "title": "Kalshi stops operations in Utah after facing charges",
     "source": "USA Today",
@@ -398,5 +358,45 @@
     "summary": "Van Hollen is signaling that the Senate Democratic leadership race is genuinely competitive, contradicting the market consensus that heavily favors Schumer to stay on top. If Van Hollen's read is accurate, the odds-on favorite is way too tight, and anyone betting against Schumer just found a profitable contrarian angle.",
     "pub_iso": "2026-11-25T01:30:00+00:00",
     "pub_display": "Nov 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFppVC1yUVVMMzYyd2dzNXhzamVzeTV5TzNENGRiUXlXeWV0c181TFEtRFRjUXV5dUc1UTNONXFfUXRhb292Uy1tZkdKbkVxRDVsZmVFT2ZUeFNRS3hMTHJaTmMxcTUzbF9CdjFDd3llTXFINk4tSFJZTDRmT3hSOE9oOHd0Q1dSUmhkc0J0Q2l4UmpUS1RtUDlnM21UdnVk?oc=5",
+    "title": "Anthony Davis Trade Market Trending Up on Kalshi",
+    "source": "Sports Illustrated",
+    "summary": "Anthony Davis is apparently available in the trade market, and Kalshi traders are bullish enough on a deal happening that volume is spiking on the contracts. If the Pels actually move their best player, it reshuffles the entire Western Conference hierarchy and blows up half the NBA betting slates you've already locked in.",
+    "pub_iso": "2026-11-28T14:00:00+00:00",
+    "pub_display": "Nov 28"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXNsVU1kTHVDQkJTaGZNTnJfek5wN3dRNFVSMTlSZjFjZVhyWGhXYl9wTEJDV2h0NVUtOEFUUzlGSE9BX2hMTk9lY1JxLVRtVXFBWnZ2TFZKSW9BakQ4TGdWeEp1LWV2YTVDcUdfc1NSbzY2TDlMMkQ2QjNNYmJidml0VjViQ0J4TXRPX2p6MWIyTWc?oc=5",
+    "title": "CoreWeave Eyes $4.5B Loan, but Bankruptcy Odds Rise to 21% on Prediction Markets",
+    "source": "Yahoo Finance",
+    "summary": "CoreWeave, an AI infrastructure company, is seeking a massive $4.5B loan even as prediction markets price in a 21% chance the company goes bankrupt. That disconnect between aggressive growth financing and meaningful bankruptcy odds suggests either the market's deeply mispricing the company's risk, or CoreWeave's lenders are ignoring signals that bettors are already pricing in.",
+    "pub_iso": "2026-11-27T18:30:08+00:00",
+    "pub_display": "Nov 27"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEFSRzg3TDVWM3ZLa2J0bmlKSVFmc2VFaUZqSl9mTmpIcEdqMnJxT3F4ODd1WldwVXVzWS0yd3lkRlNGTS13LTNZSHB3eFcwV0tuRWV5N1BTQW5XdHE4eTlQcXlLT1hDT0VyYUFSa1pudUcxYjhfdUJtRGE1dTg1TkJka3F1bDA?oc=5",
+    "title": "Most Polymarket users lost money betting on the U.S. midterms, report finds",
+    "source": "CBS News",
+    "summary": "Most Polymarket traders ate losses on midterm bets, which tracks because retail prediction market users are generally worse at forecasting than they think. When the crowd's confidence gets punished this visibly, it either kills the market or makes it more efficient next cycle.",
+    "pub_iso": "2026-11-25T21:17:00+00:00",
+    "pub_display": "Nov 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjFtWGJ0TlhlN3FCQzlFRkxUeURkNUE5OGNOdHBZT21aNGVpS2lscFVONFJWUDFYU3BjWm1ITjNNNV9yYXg5bUtWMDBJai1ibFZqaHV0eXlPRnVDSVEzRm1FRDU4SEY2eldMNnd6WjFiTGUxbDlWM3pGMlg3aVFvZ21mRlVDUmJaaEllTFpndnBPbFdkWDd4ZDRnQm4ycTBBYXBPZk05R3lrOTR1TlJZ?oc=5",
+    "title": "Gold drops below $3,500; prediction markets price moderate year-end targets (XAUUSD:CUR:Commodity)",
+    "source": "Seeking Alpha",
+    "summary": "Gold just dropped below the $3,500 level, and prediction markets are now pricing in a pretty tame finish to the year instead of the moon-shot scenarios everyone was pricing in a few months ago. If you've got gold exposure in your portfolio or you're betting on inflation hedges, this means the market's basically saying \"yeah, we're not getting a currency crisis by December.\"",
+    "pub_iso": "2026-11-25T14:59:13+00:00",
+    "pub_display": "Nov 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQlZLa2cwVVBteGFDXzhFNy0zSHd2UFJjbnZyaWQyV1BHcGRCTlBEWDRqWjBaSFdESk96T094U0Y0NFN5OC00ZWY4WlBxb0pHSVV0QmRhMExVWHVmekgxRGdYWlE0MnBuX0lnWGJ5VnY1aXc0RHdzR291RkpKUUg0cFhFRXRPY0x1WFlkV3hScEVsOGw0R0tHUmFzTDZGc2dFWFhPTkkzR0pKU0l3WlNz?oc=5",
+    "title": "How Luana Lopes Lara built Kalshi into a $40 billion prediction market giant that overtook Polymarket",
+    "source": "Fortune",
+    "summary": "Luana Lopes Lara transformed Kalshi from a scrappy startup into a $40B behemoth that dethroned Polymarket as the prediction market leader. If a formerly second-tier exchange can leapfrog the category king, every prediction market's moat just got a lot thinner.",
+    "pub_iso": "2026-11-23T07:21:00+00:00",
+    "pub_display": "Nov 23"
   }
 ]
