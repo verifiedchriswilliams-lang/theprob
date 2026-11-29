@@ -1,61 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc2M1QWV3cG1NenhqbzN3WTMzX2NKTFpHUGc2akNuVFBDd3Itd2dGZThUMXRQOXVvUzdjd01MbEtKeU1rdnM3YUxrVGxFWGg4T1kzcUNsNE0wVk5vRkQ2MGRWYUE2ZmgxeHV6UGlLaTlSSVJwNEp6U3VyWmtZU1dxVm5fNUJyYkh0dnFDS1Y2RXRtLXNNaF9pQTh5b3N2eTN5ZEpnUEs4b1NtOHlDSmZKMGVJNUdhWEljdm5kb2x4OUxRaEZ2MnphNzg5cmJOdHJCSU5VU0dIdlRNeEQwWEY0Zg?oc=5",
-    "title": "'Dancing with the Stars' Prediction Market: Ezra Frech Wins S35",
-    "source": "TheLines.com",
-    "summary": "Ezra Frech, a Paralympic athlete with no prior dance experience, won season 35 of Dancing with the Stars, defying the typical pattern where professional dancers or entertainment celebrities dominate the competition. The upset win signals that prediction markets may have been systematically undervaluing outsider contestants and overweighting celebrity status and dance background as predictive factors.",
-    "pub_iso": "2026-11-26T15:02:53+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX3NibHYtSm90RTZGME1fazJXZ2VzQmtZVFE5SGJ3YTN5anRCTEFrTy1oVzFuaS1fdFdXb3ZWUTN4LUtiU3B4RGQ0aUdzRHNYdDg3dFZPUXljdWdFX3M4SGstU3diR0xuWHhYT280Z0RZQ3prQlpIakR4QkVMTEtfRE1ONjFBY2tNZ3R2RDBCRDhMZ3o4Q1E4R1RyeVR0Y0RJMzVLTndKSXNMQXlSQ3BITXR2dmFSLXM1MFJ5Z1RpVnBRME83YlU2VTBHVjBQbjE0N3VtNXlEdWZUOENtQm16Z3ZMN3k4Slk?oc=5",
-    "title": "Kalshi, Polymarket asked to testify on deceptive marketing",
-    "source": "Bushwick Daily",
-    "summary": "The CFTC is apparently tired of watching prediction market platforms skate by with minimal regulatory friction, so they've summoned Kalshi and Polymarket to explain why their marketing doesn't match what the law actually allows them to do. If regulators start getting aggressive about what these platforms can claim, expect stricter guardrails on how prediction markets operate, who can trade on them, and possibly what events they're allowed to host.",
-    "pub_iso": "2026-11-27T04:34:12+00:00",
-    "pub_display": "Nov 27"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGgxZTRlYVdsWEF5WU44SlBrNTc5T21KQ0p1cGMwTmMyQVFMcldpOGdZTUNCU1lFUjA3Z1pNVmlYM2w5MjIySWVWUlkzeTl4YTViV21JT3pEdVgzX05UdWVlRmNrMXZwM1pfYnFxS0JVb05jaE5sR1lmWE1XNHVZcG16QzlGLWNQaDU2LXhvcW4yMlVpYlQ3ZmprT1lUMmFYVllBLXhTUDU3Q0RCdjdIdFhtaXM?oc=5",
-    "title": "What is Betr, the Jake Paul app Tony Romo joined? Is it legal, and is it gambling?",
-    "source": "Nacionale",
-    "summary": "Betr is a sports betting app that's somehow convinced both Jake Paul and Tony Romo to lend their names to what appears to be a legal gray area between gambling and fantasy sports. The regulatory ambiguity matters because if regulators crack down, it could reshape how the entire prediction markets ecosystem operates around celebrity-endorsed platforms.",
-    "pub_iso": "2026-11-27T02:35:07+00:00",
-    "pub_display": "Nov 27"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNc3ltdmFlLTNSWmtFZFFRMVhOZFZ6dEc4QnBlaEdSRjlKYXRWN0lnT25QRGZObUdCVVF4Sk0wNHM0RV9PZmpDQ2ZMaG9UX1RYaXFEMFhjaFlxU3ZOMGZMT1VXVDlESDQyZDhvck9XV0EzS1VGRjdOclNKVzFzbHhaUl9VRGdHSDIwX04yZmhoY3VNbDhmVFdDY2tGR2ZYeVZKWFYwdk1BYllxQXJYUXJDRFhic3JYQWRzSEFkWU0zcHdvNm8?oc=5",
-    "title": "Polymarket code \u201cSILIVE\u201d enhances $25 referral promo for Thanksgiving night football",
-    "source": "SILive.com",
-    "summary": "Polymarket is running a Thanksgiving night football promo with a $25 referral bonus, sweetened by the code \"SILIVE\" that apparently boosts the deal. The timing coincides with peak sports betting season, so they're clearly gunning to poach liquidity from competitors right when casual bettors are most likely to sign up.",
-    "pub_iso": "2026-11-27T00:45:00+00:00",
-    "pub_display": "Nov 27"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk0tVHNkWFhxV0FNYkpmMXRKa3VtRFpUUEpwMjY5dTdrUmtieDFxZUNJejJrVUdKaEd4STNZNlQ3QUFwTllNYk5XLVRoZTMteExNNXRKWVN6aVJqSEc5WGNsWV9oSUJ0MktZWGM4d1ZnOG1VM1YzOGZfb2VraV9KMl9xTlpTTTVlZkpZUWxnYmpleFZtdzNRb2M4NTVQUk9za3J2LVRRQ1pxaC0xS19BUWZvMzJEYlBDMEE?oc=5",
-    "title": "5 Stocks Poised to Benefit as Prediction Markets Gain Traction",
-    "source": "TradingView",
-    "summary": "Prediction markets are finally going mainstream, and a handful of publicly traded companies are positioned to capture the upside as betting volumes explode. If these stocks actually move, it's the first real signal that the market is pricing in a genuine shift in how Americans will gamble and speculate over the next decade.",
-    "pub_iso": "2026-11-26T16:48:00+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa01MQWxFSW1xa3lKZDJMeFhzMF9aMmNQeEZEOHdBbjVPTUphdmlnZWdSUVE4eC1PWmhYb1RVOGlONjhlcDRxWm1ZVlRoaTYtZVFqbC1fYTEzWS16b1B3d0pOTVE1T3FQT1NLSWJwSU9lekFIcmU4NFJKa0RrTF9uaXk5UjBaQQ?oc=5",
-    "title": "Is Tickmill Launching Prediction Markets?",
-    "source": "Finance Magnates",
-    "summary": "Tickmill, a retail forex and CFD broker, is apparently considering entry into the prediction markets space. If they launch, they're bringing an established brokerage infrastructure and retail customer base into a market that's been fragmented between crypto platforms and traditional betting sites.",
-    "pub_iso": "2026-11-26T08:22:38+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeW1fVjdkNHBHYkNoNFpHUUp4LVdCTGNHWGQtSElITFFrNE9oY3VWclNLaXpOWmJmXzYzT3BxVklqM2RaU092YTA5TWVsWkZ1WEJTYzBXaVFkOXZlYl9rQjR4Z184bndqTXc0Q0NJY3lWZmN2MnYtbHZfM1dWMnd2N2Y2WGJSeWZ5S3Fod2hMVEJIaW93UVV6eU9RSEROc3loZ0d4WVhObEVMM1o5U2Q4aHhmcTY3YkNCbVBXc3QtXzBiZHRLQ0t5WHRxY0hsclpTV2lDLS14dmI4S1M0VGhRRm9tRG40SFlCM2RodnA4WEx3VUFPOFdyWXoyMA?oc=5",
-    "title": "Federal judge orders Kalshi to block sports betting on tribal lands",
-    "source": "Santa Fe New Mexican",
-    "summary": "A federal judge has ordered Kalshi, the prediction markets platform, to stop offering bets on sporting events occurring on tribal lands. The ruling creates a messy jurisdictional headache for anyone trying to build a scalable prediction market in the US, since tribal sovereignty arguments could now torpedo bets on any event remotely connected to Native American territories.",
-    "pub_iso": "2026-11-26T05:45:00+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVclpaS2NYa3kzdXRSTExCTE8yOTIwZWpoYWJzQVUwdW5mQjJsMDRJZ0VPM3ZCMUtERFFWMnBHNlR6bVBaeUNneVZOVEZEdkFHZzQ2UUpuWEdYOFcxM1lUeC1KajFCSW1LeDJDSWhuYzk1SHFkeVZGWWMxaw?oc=5",
     "title": "Danny McBride is the insufferable Thanksgiving uncle in Kalshi\u2019s new ad",
     "source": "Ad Age",
@@ -398,5 +342,61 @@
     "summary": "A New York legislator is pushing a bill that would bring prediction markets under state regulation and slap them with taxes. If it passes, it sets a template for how other states might squeeze an industry that's been operating in legal gray space.",
     "pub_iso": "2026-11-23T15:05:00+00:00",
     "pub_display": "Nov 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTFrX1dCTW9YUndUZ0dwZndjSnM5Y2dRVHh4RV9mS1ZpaDFnS0otTGdGU0JESTlDeUxMTUl6Y01hUnR0dmJMdWxFclphQ19zOXRkTHhZYzFYcEdFaXBRUDhmX2tWTmwyRGh2Z3owSm1IcDY3YllNZUxyRTJHY1k5UnFHcURqelVQZVNQNHIzREFKeklCVTFKdUJueG9XN1V6Zkw5ZVlCZ0xscXozVnFQeA?oc=5",
+    "title": "OPINION: Rolling the dice on prediction markets: North Carolina\u2019s warning for Indiana",
+    "source": "CDC Gaming",
+    "summary": "North Carolina apparently took a regulatory swing at prediction markets, and Indiana's watching to see if they should do the same. If states start cracking down on these platforms, the entire domestic prediction market ecosystem gets way smaller and way riskier for everyone betting on them.",
+    "pub_iso": "2026-11-29T18:29:07+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGJhUHFMaGt5RkNfSVdPMkNxdjFuWnlQWlhwTjRHNlNUS0RLVVN0Qm9EdFBfbnRwR3RxdFVEaFNlaDFJa2xuN2JLZzMwalFveXlVV2lId3FPSVdrU0ZZbzkxQmtyYkQ5RHRaY0tBdnBpWHVLR1pMMjVTUV9fdTRTajJOQTYxLVJoalFCWXQ0Z2ZwS2hfRU1jcExPMUNOcGFj?oc=5",
+    "title": "SNF Prediction Markets: Props for Fernando Mendoza and Deshaun Watson",
+    "source": "WTOP News",
+    "summary": "Fernando Mendoza and Deshaun Watson have prop markets live for Sunday Night Football, giving bettors fresh angles on what should be a competitive matchup. Prop markets tend to get sharper as game time approaches, so early action here could reveal where smart money expects the game to actually go.",
+    "pub_iso": "2026-11-29T17:45:38+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdE9ydXdfSm01S0xrOUVVd0pjLXVGNXlzWlpTUEJKcU9HdUdqOG9KOVM0TUdpQXVuNk1fbW40clNSMFlMdG16aGRTNnBVRFc0U0s2Ry1FWWlUVnF0RW1QcEVmaVd2U2lpalpXNi1NVzI3Z2RwbEtZVndIWUtQNXhtWFZMa01IMDAyZ3pmQTlfWjNjZW9xN3dYLTVma19JNnhkVkdtbVVB?oc=5",
+    "title": "Best NFL prediction market promos for NFL Week 12: Get up to $590",
+    "source": "AL.com",
+    "summary": "Week 12 is prime time for sportsbooks to throw cash at new bettors, and they're stacking incentives up to $590 to make you sign up. If you're hitting the prediction markets this weekend, you should absolutely know what's actually worth claiming versus the promo padding that only looks good on paper.",
+    "pub_iso": "2026-11-29T17:00:00+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZaFFFSVl0R01Kb0FfX29adGlwdGV4dzZDRHZWWUlIalVKdVpyRnZRd0lEbkUyOU1jckFWUkJwLWtRa1NsZnlMWXdLNk5TZV95M3BhWGVzcXo4d0x4U0JZcEFfYzNRXy0ycVdQRk1XWHI2MlhJS2tPMDctSWlIdw?oc=5",
+    "title": "Prediction markets are eating into states' gambling revenues\u2014but a push to tax them faces high hurdles",
+    "source": "Fortune",
+    "summary": "Prediction markets are quietly stealing market share from traditional state gambling operations, and politicians are scrambling to figure out how to tax them before the revenue bleeding gets worse. If states successfully slap taxes on prediction markets, bettors face higher fees and operators face lower margins, which could either slow growth or just shift volume offshore to unregulated platforms.",
+    "pub_iso": "2026-11-29T17:00:00+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzFvYTZIOWRZQ0hkekV3dDMxMUZ6TWpyRzFLMkdtNmRqNkp6dWdJVnM5Q3lDOHNNTU5obldhTmYxSFc1S2RtU3h2OWg3UUd4X0VmcFpoNjNrYllyTDMwVjhGbVpZMUk2Wnd1SjhtcTFsc0dfcHFfTXJrcHU2dFFxVWoteG14R0U3MDF4SjkyX3BFTXdJN1N6c2t1b3h4TW93TV9uX2xWRU81VWoy?oc=5",
+    "title": "Polymarket US Limits Utah Users to Close-Only Trading",
+    "source": "RG.org",
+    "summary": "Polymarket, the crypto prediction market platform, is restricting Utah users to closing existing positions only, effectively locking them out of new trades. The move signals that major prediction market platforms are tightening US compliance rather than fighting regulatory pressure state by state.",
+    "pub_iso": "2026-11-29T14:58:18+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc252RWxNN3k5bEl6RnJrY1FZLUQwdFphNkxCQmpMcTBqZU96R3NpZjBqZ1VCYXNoa0M1RVBnTVZwQW5Yc0VlX2s5YWFHWHd0b2ZuUW1mWWRWRHJRa3k0Q1FpczM5Z0JRaU1HQWlLcmpCVktway12OHUzQ2VOQUJyVnlHMWstUTdRUmZzSWVxamd0ZktQMGRrNHlsajBwVnZQZjltQ2FOU05kYmNNQ0EyTzMwOThvdXVrdWpwdVpYb2VVS2JMbkh4Nm4xVQ?oc=5",
+    "title": "Fernando Mendoza Losing Ground in NFL Offensive Rookie of the Year Kalshi Market",
+    "source": "Sports Illustrated",
+    "summary": "Fernando Mendoza's odds for NFL Offensive Rookie of the Year are tanking on Kalshi, suggesting the backup QB's window of opportunity is closing faster than expected. When a favorite's odds crater this hard in a prediction market, it usually means fresh information just hit (injury, playing time, competition) that smart money is pricing in before the casual crowd catches on.",
+    "pub_iso": "2026-11-29T14:00:03+00:00",
+    "pub_display": "Nov 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObF84TlRTbHVaRmtnNEVZdWRFZDEycnNMZzJ0ZWQySXlCSlYxclFLZU51c0ZCaEZ4V1BjanJTOHl2ZWwtQkpGd2ozWl9RWWh0cHZuQWxyaUVoWmNaS0swNm10LVRRYzYwMW1kUC1RVVU5NklvUk1rank4M2VfZkRUMnVRUEVDbFZsbTdxNzN1bFdVbjJvcS12UFhMUXdTcnI2NEZLXzRnWQ?oc=5",
+    "title": "Winklevoss Twins, Gemini Sued Over Sports Prediction Markets",
+    "source": "Bloomberg Law News",
+    "summary": "The Winklevoss twins and their crypto exchange Gemini are facing legal action related to sports prediction markets, likely over regulatory compliance or customer protection issues. If Gemini loses, it could set precedent for how prediction market operators need to handle sports betting oversight, potentially forcing the whole industry to tighten up or shut down certain offerings.",
+    "pub_iso": "2026-11-27T20:07:00+00:00",
+    "pub_display": "Nov 27"
   }
 ]
