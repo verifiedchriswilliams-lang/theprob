@@ -3054,11 +3054,12 @@ def compute_spread(poly_markets: list, kalshi_markets: list) -> list:
     SPREAD_MAX_RESULTS = 8
 
     def _norm(title: str) -> str:
+        # Keep year tokens — "2026 champion" vs "2027 champion" are different markets
         stopwords = {
             "will", "the", "a", "an", "be", "is", "are", "was", "were",
             "in", "on", "at", "by", "to", "of", "for", "with", "and",
             "or", "not", "it", "its", "this", "that", "which", "who",
-            "than", "2024", "2025", "2026", "2027",
+            "than",
         }
         t = title.lower()
         t = re.sub(r"[^\w\s]", " ", t)
@@ -3106,6 +3107,15 @@ def compute_spread(poly_markets: list, kalshi_markets: list) -> list:
 
         if best_score < MATCH_THRESHOLD or best_km is None:
             continue
+
+        # Reject matches where end dates differ by more than 90 days
+        try:
+            poly_end   = datetime.strptime(pm.get("end_date_raw", ""), "%Y-%m-%d")
+            kalshi_end = datetime.strptime(best_km.get("end_date_raw", ""), "%Y-%m-%d")
+            if abs((poly_end - kalshi_end).days) > 90:
+                continue
+        except (ValueError, TypeError):
+            pass  # If dates are missing or unparseable, allow the match
 
         kalshi_prob  = best_km["prob"]
         gap          = abs(poly_prob - kalshi_prob)

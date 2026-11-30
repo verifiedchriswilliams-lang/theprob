@@ -218,6 +218,67 @@ def estimate_read_time(markets: dict, news: dict) -> str:
     minutes = max(2, round(word_count / 200))
     return f"{minutes} min read"
 
+def generate_mover_takes(movers: list) -> dict:
+    """
+    Call Claude once with all movers, return dict of {question -> one-line trade implication}.
+    Falls back to empty string per mover on failure.
+    """
+    if not ANTHROPIC_API_KEY or not movers:
+        return {}
+    lines = []
+    for i, m in enumerate(movers):
+        q = m.get("question", "")
+        p = m.get("prob", 50)
+        c = m.get("change_pts", 0)
+        v = m.get("volume_fmt", "")
+        direction = "up" if c > 0 else "down"
+        lines.append(f"{i+1}. \"{q}\" — now {p}%, moved {direction} {abs(c):.1f}pts today, volume {v}")
+    prompt = (
+        "These are today's biggest prediction market movers. "
+        "For each one, write a single punchy sentence: the trade implication for a bettor RIGHT NOW. "
+        "Lead with whether to bet YES or NO and why. Be direct and opinionated. "
+        "No hedging. No em dashes. Under 20 words per line. "
+        "Reply with ONLY a numbered list matching the input numbering.\n\n"
+        + "\n".join(lines)
+    )
+    try:
+        r = requests.post(
+            "https://api.anthropic.com/v1/messages",
+            headers={
+                "x-api-key": ANTHROPIC_API_KEY,
+                "anthropic-version": "2023-06-01",
+                "content-type": "application/json",
+            },
+            json={
+                "model": "claude-haiku-4-5",
+                "max_tokens": 300,
+                "system": (
+                    "You write for The Prob, a prediction markets newsletter. "
+                    "Sharp, confident, trader-focused. No em dashes. Short sentences. "
+                    "Always give a clear directional opinion."
+                ),
+                "messages": [{"role": "user", "content": prompt}],
+            },
+            timeout=20,
+        )
+        r.raise_for_status()
+        text = r.json()["content"][0]["text"].strip()
+        result = {}
+        for line in text.split("\n"):
+            line = line.strip()
+            m_obj = re.match(r"^(\d+)\.\s*(.+)$", line)
+            if m_obj:
+                idx = int(m_obj.group(1)) - 1
+                if 0 <= idx < len(movers):
+                    q = movers[idx].get("question", "")
+                    take = m_obj.group(2).strip().replace("—", ",").replace(" -- ", ", ")
+                    result[q] = take
+        return result
+    except Exception as e:
+        print(f"  [WARN] mover takes failed: {e}")
+        return {}
+
+
 def generate_subtitle(hero: dict, movers: list, daily_take: dict) -> str:
     q      = hero.get("question", "")
     prob   = hero.get("prob", 50)
@@ -685,6 +746,8 @@ def build_html(markets, news, subject, with_footer=True):
     )
 
     # ── MOVERS ──
+    mover_takes = generate_mover_takes(movers)
+
     mover_cards = ""
     for m in movers:
         p      = m.get("prob", 50)
@@ -694,6 +757,7 @@ def build_html(markets, news, subject, with_footer=True):
         # 3px top-accent color: green for up, red for down
         accent = "#059669" if c > 0 else "#E11D48"
         bar_w  = max(2, min(98, p))
+        take   = mover_takes.get(m.get("question", ""), "")
         mover_cards += (
             '    <table width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;'
             'border:1px solid rgba(11,14,20,.08);border-radius:12px;overflow:hidden;'
@@ -730,7 +794,16 @@ def build_html(markets, news, subject, with_footer=True):
             '          <div style="height:100%;width:' + str(bar_w) + '%;background:' + p_col
             + ';border-radius:9999px;"></div>\n'
             '        </div>\n'
-            '      </td></tr>\n'
+            + (
+                '        <div style="margin-top:10px;padding:8px 12px;background:#F8F9FA;'
+                'border-left:3px solid #3A2BD4;border-radius:4px;">'
+                '<span style="font-family:\'Courier New\',monospace;font-size:9px;'
+                'letter-spacing:0.12em;text-transform:uppercase;color:#3A2BD4;">% The Take</span> '
+                '<span style="font-family:Arial,Helvetica,sans-serif;font-size:12px;color:#2D3748;">'
+                + take + '</span></div>\n'
+                if take else ""
+            )
+            + '      </td></tr>\n'
             '    </table>\n'
         )
 

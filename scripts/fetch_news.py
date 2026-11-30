@@ -326,17 +326,20 @@ def summarize_article(title: str, description: str) -> str:
         prompt = (
             f"Article title: {title}\n\n"
             f"Article snippet: {description}\n\n"
-            "Write exactly 2 sentences summarizing this article for The Prob newsletter. "
-            "Sentence 1: what happened. Sentence 2: why it matters for prediction markets or bettors. "
-            "No em dashes. No quotes. No intro phrases like 'This article' or 'The piece'. Just the two sentences."
+            "Write exactly 2 short sentences for The Prob newsletter. "
+            "Sentence 1: the most surprising or specific fact from this story, with a number if one exists. Lead with the news, not background. "
+            "Sentence 2: the direct trading implication — what this means for someone betting on a prediction market right now. "
+            "Be opinionated. If there is an obvious trade, say it. No hedging. No em dashes. No 'This article' opener. "
+            "Example of good output: 'Kalshi hit $2B in volume this month, up 40% from October. '
+            'If that pace holds, sports contracts will dominate by Q1 — load up on NBA Finals markets now.'"
         )
     else:
         prompt = (
             f"Article title: {title}\n\n"
-            "Based only on this headline, write exactly 2 sentences for The Prob newsletter. "
-            "Sentence 1: what the story is about (infer from the title). "
-            "Sentence 2: why it likely matters for prediction markets or bettors. "
-            "Be confident. No hedging. No em dashes. No 'This article' opener. Just the two sentences."
+            "Based only on this headline, write exactly 2 short sentences for The Prob newsletter. "
+            "Sentence 1: the core news in plain terms, with any implied number or change. "
+            "Sentence 2: the direct trading implication for prediction market bettors. "
+            "Be opinionated. If there is an obvious trade, say it. No hedging. No em dashes. No 'This article' opener."
         )
 
     try:
