@@ -575,75 +575,66 @@ def _eyebrow(label):
     )
 
 
-def build_dec1_countdown() -> str:
-    """Banner counting down to Dec 1, then Experiment 3 launch announcement for Dec 1+."""
+def build_experiment3_launch() -> str:
+    """Prominent Experiment 3 launch section — shown Nov 30 (eve) and Dec 1-7 (live)."""
     from datetime import date
     today = date.today()
     launch = date(2026, 12, 1)
     days_left = (launch - today).days
-
-    if days_left > 0:
-        # Pre-launch countdown
-        label = "Tomorrow" if days_left == 1 else f"{days_left} days"
-        sub = ("Full subscriber launch and new portfolio experiment begin tomorrow."
-               if days_left == 1 else
-               "Full subscriber launch and new portfolio experiment begin Dec 1.")
-        return (
-            '  <tr><td style="padding:0 24px 20px;">\n'
-            '    <table width="100%" cellpadding="0" cellspacing="0" style="'
-            'background:#FFF8E7;border:1px solid #F5A524;border-radius:6px;overflow:hidden;">\n'
-            '      <tr><td style="padding:16px 20px;">\n'
-            '        <table width="100%" cellpadding="0" cellspacing="0"><tr>\n'
-            '          <td style="vertical-align:middle;">\n'
-            "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-            'font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:#92400E;'
-            'margin-bottom:4px;">Launching Dec 1</div>\n'
-            "            <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
-            'font-size:16px;font-weight:700;color:#78350F;">'
-            + sub
-            + '</div>\n'
-            '          </td>\n'
-            '          <td style="vertical-align:middle;text-align:right;padding-left:16px;white-space:nowrap;">\n'
-            "            <div style=\"font-family:'Courier New',monospace;font-size:30px;"
-            'font-weight:700;color:#F5A524;line-height:1;">'
-            + label
-            + '</div>\n'
-            "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-            'letter-spacing:0.12em;text-transform:uppercase;color:#92400E;margin-top:2px;">to go</div>\n'
-            '          </td>\n'
-            '        </tr></table>\n'
-            '      </td></tr>\n'
-            '    </table>\n'
-            '  </td></tr>'
-        )
-
-    # Dec 1 or later: show Experiment 3 launch announcement for the first 7 days
     days_since = (today - launch).days
-    if days_since > 7:
-        return ""  # stop showing after a week
+
+    # Only show on Nov 30 (eve) and Dec 1-7 (live window)
+    if days_left > 1 or days_since > 7:
+        return ""
+
+    if days_left == 1:
+        # Nov 30 — launch eve
+        eyebrow = "Launching tomorrow"
+        headline = "The newsletter goes live tomorrow. And so does Experiment 3."
+        body = (
+            "Starting December 1st, every edition goes to the full subscriber list automatically. "
+            "And we're launching Experiment 3 at the same time: three models, $1,000 each, "
+            "running head-to-head for the month of December to figure out when crowd-following "
+            "works and when it doesn't. Scores will update every day on the portfolio page."
+        )
+        cta_text = "See the setup &#8594;"
+    else:
+        # Dec 1-7 — live
+        eyebrow = "Experiment 3 is live"
+        headline = "Three models. $1,000 each. December 2026."
+        body = (
+            "We ran two experiments. One returned +99.6%. One lost everything. "
+            "Same signal, different month. We still don't understand why. "
+            "Experiment 3 runs three fundamentally different hypotheses simultaneously "
+            "to find out which one holds up. Model A follows consensus. "
+            "Model B fades it. Model C only bets on high-volume markets. "
+            "Scores update daily."
+        )
+        cta_text = "Follow the experiment live &#8594;"
 
     return (
-        '  <tr><td style="padding:0 24px 20px;">\n'
+        '  <tr><td style="padding:0 24px 24px;">\n'
         '    <table width="100%" cellpadding="0" cellspacing="0" style="'
-        'background:#EFF6FF;border:1px solid #0077B6;border-radius:6px;overflow:hidden;">\n'
-        '      <tr><td style="padding:20px;">\n'
+        'background:#0B2A3D;border-radius:8px;overflow:hidden;">\n'
+        '      <tr><td style="padding:28px 28px 24px;">\n'
         "        <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-        'font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:#0077B6;'
-        'margin-bottom:6px;">Experiment 3 is live</div>\n'
+        'font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#5BB8F5;'
+        'margin-bottom:10px;">' + eyebrow + '</div>\n'
         "        <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
-        'font-size:17px;font-weight:700;color:#0B0E14;margin-bottom:8px;">'
-        'Three models. $1,000 each. December 2026.</div>\n'
+        'font-size:22px;font-weight:400;color:#FFFFFF;line-height:1.3;margin-bottom:14px;">'
+        + headline + '</div>\n'
         '        <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;'
-        'color:#4A5568;line-height:1.6;margin-bottom:12px;">'
-        'We ran two experiments. One crushed it (+99.6%). One failed completely. '
-        'We still don\'t know when crowd-following works and when it doesn\'t. '
-        'Experiment 3 runs three fundamentally different hypotheses head-to-head to find out. '
-        'Scores update every day.</div>\n'
-        '        <a href="' + SITE_URL + '/portfolio.html#experiment-3" '
-        'style="display:inline-block;background:#0077B6;color:#ffffff;'
+        'color:#94B8CC;line-height:1.7;margin-bottom:20px;">'
+        + body + '</div>\n'
+        '        <table cellpadding="0" cellspacing="0"><tr>\n'
+        '          <td style="background:#0077B6;border-radius:4px;">\n'
+        '            <a href="' + SITE_URL + '/portfolio.html#experiment-3" '
+        'style="display:inline-block;padding:12px 24px;'
         "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
-        'letter-spacing:0.1em;text-transform:uppercase;padding:10px 20px;'
-        'text-decoration:none;border-radius:4px;">Follow the experiment &#8594;</a>\n'
+        'letter-spacing:0.12em;text-transform:uppercase;color:#ffffff;'
+        'text-decoration:none;">' + cta_text + '</a>\n'
+        '          </td>\n'
+        '        </tr></table>\n'
         '      </td></tr>\n'
         '    </table>\n'
         '  </td></tr>'
@@ -958,8 +949,8 @@ def build_html(markets, news, subject, with_footer=True):
             '  </td></tr>'
         )
 
-    # ── DEC 1 COUNTDOWN ──
-    countdown_section = build_dec1_countdown()
+    # ── EXPERIMENT 3 LAUNCH SECTION ──
+    countdown_section = build_experiment3_launch()
 
     # ── CTA ──
     cta_section = (
@@ -1030,9 +1021,9 @@ def build_html(markets, news, subject, with_footer=True):
     )
 
     sections = [
-        header, hero_section, game5_html, movers_section,
+        header, countdown_section, hero_section, game5_html, movers_section,
         news_section, spread_html, take_section,
-        builder_html, countdown_section, cta_section,
+        builder_html, cta_section,
     ]
     if with_footer:
         sections.append(footer_section)
