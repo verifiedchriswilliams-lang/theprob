@@ -1270,10 +1270,11 @@ def send_via_resend(subject: str, html: str) -> bool:
                     "Content-Type":  "application/json",
                 },
                 json={
-                    "from":    FROM_ADDRESS,
-                    "to":      [email],
-                    "subject": subject,
-                    "html":    html,
+                    "from":     FROM_ADDRESS,
+                    "reply_to": "chris@theprob.ai",
+                    "to":       [email],
+                    "subject":  subject,
+                    "html":     html,
                     "headers": {
                         "List-Unsubscribe": "<mailto:newsletter@theprob.ai?subject=Unsubscribe>",
                     },
