@@ -3665,10 +3665,14 @@ def main():
 
     portfolio_summary = {
         "starting_balance": PORTFOLIO_START_BALANCE,
+        "active_experiment": portfolio.get("active_experiment", 3),
         "variants": {
             "a": _variant_summary(portfolio["variants"]["a"]),
             "b": _variant_summary(portfolio["variants"]["b"]),
             "c": _variant_summary(portfolio["variants"]["c"]),
+            "exp3_a": _variant_summary(portfolio["variants"]["exp3_a"]),
+            "exp3_b": _variant_summary(portfolio["variants"]["exp3_b"]),
+            "exp3_c": _variant_summary(portfolio["variants"]["exp3_c"]),
         },
     }
 

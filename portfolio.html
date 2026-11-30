@@ -211,9 +211,9 @@
 
 <!-- HERO -->
 <div class="page-hero">
-  <div class="page-eyebrow">2 Experiments Concluded &middot; Experiment 3 Launches Dec 1, 2026</div>
-  <h1 class="page-title">Two experiments down. Here's what we found.</h1>
-  <p class="page-subtitle">We ran two paper trading experiments on prediction markets. Experiment 1: The Crowd won. Experiment 2: every model lost. Experiment 3 starts Dec 1 with three cleaner hypotheses and a fresh $1,000 each. Full post-mortems and trade ledgers below.</p>
+  <div class="page-eyebrow">2 Experiments Concluded &middot; Experiment 3 Live Now &middot; December 2026</div>
+  <h1 class="page-title">Two experiments down. Experiment 3 is live.</h1>
+  <p class="page-subtitle">We ran two paper trading experiments on prediction markets. Experiment 1: The Crowd won. Experiment 2: every model lost. Experiment 3 is now live with three cleaner hypotheses and a fresh $1,000 each. Full post-mortems below, live trades updating daily.</p>
 
   <!-- FINAL SCOREBOARD -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;" id="scoreboard">
@@ -458,51 +458,87 @@
   </div>
 </div>
 
-<!-- EXPERIMENT 3 PREVIEW -->
+<!-- EXPERIMENT 3 LIVE -->
 <div class="section" id="experiment-3">
-  <div class="section-title">Experiment 3 &middot; December 2026 &middot; Launching Dec 1</div>
+  <div class="section-title">Experiment 3 &middot; December 2026 &middot; <span style="color:var(--yes);">&#9679; Live</span></div>
 
   <div style="background:linear-gradient(135deg,rgba(0,119,182,.06) 0%,rgba(0,119,182,.02) 100%);border:1px solid rgba(0,119,182,.2);border-radius:8px;padding:24px;margin-bottom:24px;">
     <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:8px;">What we're testing</div>
-    <p style="font-size:15px;line-height:1.7;margin-bottom:0;">Experiments 1 and 2 gave us one strong result and one complete failure using the same core signal. That gap means we do not yet understand when crowd-following works and when it does not. Experiment 3 runs three fundamentally different hypotheses simultaneously to find out.</p>
+    <p style="font-size:15px;line-height:1.7;margin-bottom:0;">Experiments 1 and 2 gave us one strong result and one complete failure using the same core signal. That gap means we do not yet understand when crowd-following works and when it does not. Experiment 3 runs three fundamentally different hypotheses simultaneously to find out. Scores update daily.</p>
   </div>
 
+  <!-- Live scoreboard for Experiment 3 -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;" class="experiment-grid" id="exp3-scoreboard">
+    <!-- filled by JS -->
+    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;min-height:140px;">
+      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:6px;">Model A &middot; The Crowd</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3a-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3a-ytd" style="color:var(--ink-2);">+0.0%</div>
+      <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
+        <span id="exp3a-rec">0&ndash;0 W-L</span>
+        <span id="exp3a-open">0 open</span>
+      </div>
+      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">YES &ge;65%, NO &le;35%</div>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;min-height:140px;">
+      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model B &middot; The Contrarian</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3b-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3b-ytd">+0.0%</div>
+      <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
+        <span id="exp3b-rec">0&ndash;0 W-L</span>
+        <span id="exp3b-open">0 open</span>
+      </div>
+      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">YES when crowd says NO (&le;35%)</div>
+    </div>
+    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;min-height:140px;">
+      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:6px;">Model C &middot; The Sharp Crowd</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3c-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3c-ytd">+0.0%</div>
+      <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
+        <span id="exp3c-rec">0&ndash;0 W-L</span>
+        <span id="exp3c-open">0 open</span>
+      </div>
+      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">65/35 gate + volume &gt;$50K only</div>
+    </div>
+  </div>
+
+  <!-- Strategy cards -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;" class="experiment-grid">
 
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:10px;">Model A &middot; The Crowd</div>
       <div style="font-weight:600;margin-bottom:10px;">Follow consensus</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
+      <ul style="font-size:13px;color:var(--ink-2);line-height:2;list-style:none;padding:0;">
         <li>&#9656; YES when prob &ge;65%</li>
         <li>&#9656; NO when prob &le;35%</li>
         <li>&#9656; Resolves within 14 days</li>
         <li>&#9656; $100 flat sizing</li>
       </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">The original signal. +99.6% in Exp 1, -66.4% in Exp 2. Can it hold up in December?</div>
+      <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">The original signal. +99.6% in Exp 1, -66.4% in Exp 2. Can it hold up in December?</div>
     </div>
 
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:10px;">Model B &middot; The Contrarian</div>
       <div style="font-weight:600;margin-bottom:10px;">Fade consensus</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
+      <ul style="font-size:13px;color:var(--ink-2);line-height:2;list-style:none;padding:0;">
         <li>&#9656; YES when crowd says NO (&le;35%)</li>
         <li>&#9656; NO when crowd says YES (&ge;65%)</li>
         <li>&#9656; Resolves within 14 days</li>
         <li>&#9656; $100 flat sizing</li>
       </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">The crowd overcorrects. If Model A loses in a volatile market, does the opposite win?</div>
+      <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">The crowd overcorrects. If Model A loses in a volatile market, does the opposite win?</div>
     </div>
 
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:10px;">Model C &middot; The Sharp Crowd</div>
       <div style="font-weight:600;margin-bottom:10px;">Follow high-volume consensus only</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
+      <ul style="font-size:13px;color:var(--ink-2);line-height:2;list-style:none;padding:0;">
         <li>&#9656; Same 65/35 gate as Model A</li>
         <li>&#9656; Only markets with volume &gt;$50K</li>
         <li>&#9656; Resolves within 14 days</li>
         <li>&#9656; $100 flat sizing</li>
       </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">More money in a market means more informed participants. Does the signal get cleaner?</div>
+      <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">More money in a market means more informed participants. Does the signal get cleaner?</div>
     </div>
 
   </div>
@@ -512,17 +548,23 @@
 <div class="section">
   <div class="section-title">Full Trade Ledger</div>
   <!-- Model tabs -->
-  <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:8px;">Experiment 2 &middot; Oct 2026</div>
+  <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--brand);margin-bottom:8px;">Experiment 3 &middot; Dec 2026 &middot; <span style="color:var(--yes);">&#9679; Live</span></div>
   <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;" id="ledger-tabs">
-    <button onclick="switchLedger('a2')" id="tab-a2" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--brand);background:var(--brand)22;color:var(--brand);">A &middot; The Crowd</button>
-    <button onclick="switchLedger('d')" id="tab-d" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text-muted);">D &middot; Sharp Crowd</button>
-    <button onclick="switchLedger('e')" id="tab-e" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text-muted);">E &middot; Momentum</button>
+    <button onclick="switchLedger('exp3_a')" id="tab-exp3_a" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--brand);background:var(--brand)22;color:var(--brand);" class="active-tab">A &middot; The Crowd</button>
+    <button onclick="switchLedger('exp3_b')" id="tab-exp3_b" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">B &middot; Contrarian</button>
+    <button onclick="switchLedger('exp3_c')" id="tab-exp3_c" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">C &middot; Sharp Crowd</button>
   </div>
-  <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-muted);margin-top:16px;margin-bottom:8px;">Experiment 1 Archive &middot; Mar&ndash;Jun 2026</div>
+  <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-2);margin-top:16px;margin-bottom:8px;">Experiment 2 Archive &middot; Oct 2026</div>
+  <div style="display:flex;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+    <button onclick="switchLedger('a2')" id="tab-a2" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">A2 &middot; The Crowd</button>
+    <button onclick="switchLedger('d')" id="tab-d" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">D &middot; Sharp Crowd</button>
+    <button onclick="switchLedger('e')" id="tab-e" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">E &middot; Momentum</button>
+  </div>
+  <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-2);margin-top:16px;margin-bottom:8px;">Experiment 1 Archive &middot; Mar&ndash;Jun 2026</div>
   <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;">
-    <button onclick="switchLedger('a')" id="tab-a" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text-muted);">A &middot; The Crowd</button>
-    <button onclick="switchLedger('b')" id="tab-b" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text-muted);">B &middot; Contrarian</button>
-    <button onclick="switchLedger('c')" id="tab-c" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--text-muted);">C &middot; The Arb</button>
+    <button onclick="switchLedger('a')" id="tab-a" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">A &middot; The Crowd</button>
+    <button onclick="switchLedger('b')" id="tab-b" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">B &middot; Contrarian</button>
+    <button onclick="switchLedger('c')" id="tab-c" style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--ink-2);">C &middot; The Arb</button>
   </div>
   <div id="trade-container">
     <div class="empty-state">
@@ -573,12 +615,13 @@
 
 <script>
   const MARKETS_URL = 'data/markets.json';
-  const TAB_COLORS  = { a: 'var(--brand)', b: 'var(--red)', c: 'var(--amber)', a2: 'var(--brand)', d: '#7C5CBF', e: '#1A8A6E' };
+  const TAB_COLORS  = { a: 'var(--brand)', b: 'var(--red)', c: 'var(--amber)', a2: 'var(--brand)', d: '#7C5CBF', e: '#1A8A6E', exp3_a: 'var(--brand)', exp3_b: 'var(--red)', exp3_c: '#7C5CBF' };
   const EXP2_KEYS   = ['a2', 'd', 'e'];
   const EXP2_NAMES  = { a2: 'The Crowd', d: 'Sharp Crowd', e: 'Momentum' };
+  const EXP3_KEYS   = ['exp3_a', 'exp3_b', 'exp3_c'];
   const EXP2_LAUNCH = new Date('2026-10-01T00:00:00-04:00');
   let allVariants   = {};
-  let activeTab     = 'a';
+  let activeTab     = 'exp3_a';
 
   function truncate(str, n) { return str.length > n ? str.slice(0, n-1) + '\u2026' : str; }
 
@@ -647,15 +690,18 @@
 
   function switchLedger(key) {
     activeTab = key;
-    const tabGroup = EXP2_KEYS.includes(key) ? EXP2_KEYS : ['a','b','c'];
+    let tabGroup;
+    if (EXP3_KEYS.includes(key))      tabGroup = EXP3_KEYS;
+    else if (EXP2_KEYS.includes(key)) tabGroup = EXP2_KEYS;
+    else                               tabGroup = ['a','b','c'];
     tabGroup.forEach(k => {
       const btn = document.getElementById('tab-' + k);
       if (!btn) return;
       const isActive = k === key;
       const col = TAB_COLORS[k];
-      btn.style.border     = isActive ? '1px solid ' + col : '1px solid var(--border)';
+      btn.style.border     = isActive ? '1px solid ' + col : '1px solid var(--line)';
       btn.style.background = isActive ? col + '22' : 'transparent';
-      btn.style.color      = isActive ? col : 'var(--text-muted)';
+      btn.style.color      = isActive ? col : 'var(--ink-2)';
     });
     renderTradeTable(allVariants[key]);
   }
@@ -704,6 +750,26 @@
   }
   function showVoteConfirm(key) { /* poll concluded \u2014 no-op */ }
 
+  function updateExp3Scoreboard(variants) {
+    const map = { exp3_a: 'exp3a', exp3_b: 'exp3b', exp3_c: 'exp3c' };
+    Object.entries(map).forEach(([vk, prefix]) => {
+      const v = variants[vk];
+      const bal = v ? (v.current_balance ?? 1000) : 1000;
+      const ytd = v ? (v.ytd_return_pct ?? 0)     : 0;
+      const wins  = v ? (v.win_count  ?? 0) : 0;
+      const losses= v ? (v.loss_count ?? 0) : 0;
+      const open  = v ? (v.open_count ?? 0) : 0;
+      const balEl = document.getElementById(prefix + '-bal');
+      const ytdEl = document.getElementById(prefix + '-ytd');
+      const recEl = document.getElementById(prefix + '-rec');
+      const opnEl = document.getElementById(prefix + '-open');
+      if (balEl) { balEl.textContent = fmtBal(bal); balEl.style.color = ytd > 0 ? 'var(--yes)' : ytd < 0 ? 'var(--no)' : 'var(--ink)'; }
+      if (ytdEl) { ytdEl.textContent = fmtYtd(ytd); ytdEl.style.color = ytd > 0 ? 'var(--yes)' : ytd < 0 ? 'var(--no)' : 'var(--ink-2)'; }
+      if (recEl) recEl.textContent = fmtRec(wins, losses) + ' W-L';
+      if (opnEl) opnEl.textContent = open + ' open';
+    });
+  }
+
   // ── Main load ─────────────────────────────────────────────────────────────
   async function loadPortfolio() {
     try {
@@ -713,6 +779,7 @@
       const vars = p.variants || {};
       allVariants = vars;
       updateScoreboard(vars);
+      updateExp3Scoreboard(vars);
       renderTradeTable(vars[activeTab]);
       renderExp2Scoreboards(vars);
     } catch(e) {

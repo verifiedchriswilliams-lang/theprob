@@ -576,46 +576,74 @@ def _eyebrow(label):
 
 
 def build_dec1_countdown() -> str:
-    """Banner counting down to Dec 1 full subscriber launch + new portfolio experiment."""
-    from datetime import date, timezone
+    """Banner counting down to Dec 1, then Experiment 3 launch announcement for Dec 1+."""
+    from datetime import date
     today = date.today()
     launch = date(2026, 12, 1)
     days_left = (launch - today).days
 
-    if days_left <= 0:
-        return ""   # Dec 1 has arrived — stop showing the banner
+    if days_left > 0:
+        # Pre-launch countdown
+        label = "Tomorrow" if days_left == 1 else f"{days_left} days"
+        sub = ("Full subscriber launch and new portfolio experiment begin tomorrow."
+               if days_left == 1 else
+               "Full subscriber launch and new portfolio experiment begin Dec 1.")
+        return (
+            '  <tr><td style="padding:0 24px 20px;">\n'
+            '    <table width="100%" cellpadding="0" cellspacing="0" style="'
+            'background:#FFF8E7;border:1px solid #F5A524;border-radius:6px;overflow:hidden;">\n'
+            '      <tr><td style="padding:16px 20px;">\n'
+            '        <table width="100%" cellpadding="0" cellspacing="0"><tr>\n'
+            '          <td style="vertical-align:middle;">\n'
+            "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
+            'font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:#92400E;'
+            'margin-bottom:4px;">Launching Dec 1</div>\n'
+            "            <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
+            'font-size:16px;font-weight:700;color:#78350F;">'
+            + sub
+            + '</div>\n'
+            '          </td>\n'
+            '          <td style="vertical-align:middle;text-align:right;padding-left:16px;white-space:nowrap;">\n'
+            "            <div style=\"font-family:'Courier New',monospace;font-size:30px;"
+            'font-weight:700;color:#F5A524;line-height:1;">'
+            + label
+            + '</div>\n'
+            "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
+            'letter-spacing:0.12em;text-transform:uppercase;color:#92400E;margin-top:2px;">to go</div>\n'
+            '          </td>\n'
+            '        </tr></table>\n'
+            '      </td></tr>\n'
+            '    </table>\n'
+            '  </td></tr>'
+        )
 
-    if days_left == 1:
-        label = "Tomorrow"
-        sub = "Full subscriber launch and new portfolio experiment begin tomorrow."
-    else:
-        label = f"{days_left} days"
-        sub = f"Full subscriber launch and new portfolio experiment begin Dec 1."
+    # Dec 1 or later: show Experiment 3 launch announcement for the first 7 days
+    days_since = (today - launch).days
+    if days_since > 7:
+        return ""  # stop showing after a week
 
     return (
         '  <tr><td style="padding:0 24px 20px;">\n'
         '    <table width="100%" cellpadding="0" cellspacing="0" style="'
-        'background:#FFF8E7;border:1px solid #F5A524;border-radius:6px;overflow:hidden;">\n'
-        '      <tr><td style="padding:16px 20px;">\n'
-        '        <table width="100%" cellpadding="0" cellspacing="0"><tr>\n'
-        '          <td style="vertical-align:middle;">\n'
-        "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-        'font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:#92400E;'
-        'margin-bottom:4px;">Launching Dec 1</div>\n'
-        "            <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
-        'font-size:16px;font-weight:700;color:#78350F;">'
-        + sub
-        + '</div>\n'
-        '          </td>\n'
-        '          <td style="vertical-align:middle;text-align:right;padding-left:16px;white-space:nowrap;">\n'
-        "            <div style=\"font-family:'Courier New',monospace;font-size:30px;"
-        'font-weight:700;color:#F5A524;line-height:1;">'
-        + label
-        + '</div>\n'
-        "            <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-        'letter-spacing:0.12em;text-transform:uppercase;color:#92400E;margin-top:2px;">to go</div>\n'
-        '          </td>\n'
-        '        </tr></table>\n'
+        'background:#EFF6FF;border:1px solid #0077B6;border-radius:6px;overflow:hidden;">\n'
+        '      <tr><td style="padding:20px;">\n'
+        "        <div style=\"font-family:'Courier New',monospace;font-size:9px;"
+        'font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:#0077B6;'
+        'margin-bottom:6px;">Experiment 3 is live</div>\n'
+        "        <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
+        'font-size:17px;font-weight:700;color:#0B0E14;margin-bottom:8px;">'
+        'Three models. $1,000 each. December 2026.</div>\n'
+        '        <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;'
+        'color:#4A5568;line-height:1.6;margin-bottom:12px;">'
+        'We ran two experiments. One crushed it (+99.6%). One failed completely. '
+        'We still don\'t know when crowd-following works and when it doesn\'t. '
+        'Experiment 3 runs three fundamentally different hypotheses head-to-head to find out. '
+        'Scores update every day.</div>\n'
+        '        <a href="' + SITE_URL + '/portfolio.html#experiment-3" '
+        'style="display:inline-block;background:#0077B6;color:#ffffff;'
+        "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
+        'letter-spacing:0.1em;text-transform:uppercase;padding:10px 20px;'
+        'text-decoration:none;border-radius:4px;">Follow the experiment &#8594;</a>\n'
         '      </td></tr>\n'
         '    </table>\n'
         '  </td></tr>'
