@@ -3431,7 +3431,11 @@ def main():
     else:
         hero_direction = "NO_PLAY"
 
-    # Generate takes for trending slots 2 and 3 (hero_top3[0] == hero, skip it)
+    # Propagate hero take back to hero_top3[0] (hero is a copy, so set it explicitly)
+    if hero and hero_top3 and hero_top3[0].get("slug") == hero.get("slug"):
+        hero_top3[0]["prob_take"] = hero.get("prob_take", "")
+
+    # Generate takes for trending slots 2 and 3
     for m in hero_top3[1:]:
         try:
             t = generate_hero_take(m)
