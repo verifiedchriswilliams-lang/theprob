@@ -58,7 +58,9 @@ JUNK_DOMAINS = {
 JUNK_TITLE_PATTERNS = [
     r"promo code",
     r"bonus code",
-    r"\$\d+\s*(bonus|credit)",
+    r"referral code",
+    r"referral promo",
+    r"\$\d+\s*(bonus|credit|referral)",
     r"opens up or down",
     r"up or down.{0,30}\d+ minutes",
     r"up or down.{0,30}\d+ hours",
@@ -75,10 +77,18 @@ JUNK_TITLE_PATTERNS = [
 
 def is_junk_article(a: dict) -> bool:
     """Return True if article is SEO/affiliate/promo content, not real journalism."""
-    title = a.get("title", "").lower()
-    url   = a.get("url",   "").lower()
+    title  = a.get("title",  "").lower()
+    url    = a.get("url",    "").lower()
+    source = a.get("source", "").lower()
+    # Check URL (works for non-Google-redirected links)
     for domain in JUNK_DOMAINS:
         if domain in url:
+            return True
+    # Check source name — Google News wraps URLs in redirects so domain
+    # never appears in the URL string; source name is extracted from the title
+    for domain in JUNK_DOMAINS:
+        domain_root = domain.split(".")[0]  # "oregonlive" from "oregonlive.com"
+        if domain_root in source:
             return True
     for pattern in JUNK_TITLE_PATTERNS:
         if re.search(pattern, title, re.IGNORECASE):
