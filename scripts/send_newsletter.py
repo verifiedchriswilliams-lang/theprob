@@ -309,49 +309,105 @@ def generate_subject(hero: dict, daily_take: dict, movers: list = None, articles
     prob   = hero.get("prob", 50)
     change = hero.get("change_pts", 0)
     take_headline = daily_take.get("headline", "") if daily_take else ""
-
-    # Gather extra signals to give Claude more hooks to work with
-    top_mover_line = ""
-    if movers:
-        m = movers[0]
-        mc = m.get("change_pts", 0)
-        top_mover_line = f"Biggest mover today: {m.get('question','')} ({'+' if mc>0 else ''}{mc} pts)\n"
-
-    news_line = ""
-    if articles:
-        news_line = f"Top news headline: {articles[0].get('title','')}\n"
-
     chg_str = f"{'+' if change > 0 else ''}{change} pts"
 
-    prompt = (
-        f"You write subject lines for The Prob, a prediction markets newsletter.\n\n"
-        f"TODAY'S DATA:\n"
-        f"- Top market: {q}\n"
-        f"- Current probability: {prob}%\n"
-        f"- 24h swing: {chg_str}\n"
-        + (f"- Editorial take: {take_headline}\n" if take_headline else "")
-        + top_mover_line
-        + news_line
-        + "\n"
-        "GOAL: Write ONE subject line that gets opened. Max 55 characters.\n\n"
-        "FORMATS THAT WORK (pick whichever fits the data best):\n"
-        '- Specific odds + stakes: "The crowd says 73%. Here\'s why that matters."\n'
-        '- Sharp move: "Down 18 pts overnight. The crowd just changed its mind."\n'
-        '- Counterintuitive read: "Everyone thinks this is 90%. The smart money disagrees."\n'
-        '- News hook: "After today\'s headlines, the odds shifted hard."\n'
-        '- Low-probability tension: "Only 12%. But $2M says it happens."\n'
-        '- Simple provocation: "The crowd is pricing this wrong."\n\n'
-        "RULES:\n"
-        "- No em dashes. No quotes around the subject. No 'The Prob:' prefix.\n"
-        "- Do not start with 'I' or 'We'.\n"
-        "- Sound like insider intel, not a headline writer.\n"
-        "- Output ONLY the subject line. Nothing else."
-    )
-    subject = claude(prompt, max_tokens=80)
-    if not subject:
+    mover_lines = ""
+    if movers:
+        for m in movers[:3]:
+            mc = m.get("change_pts", 0)
+            mover_lines += f"  - {m.get('question','')} — {m.get('prob',50)}%, {'+' if mc>0 else ''}{mc} pts\n"
+
+    news_lines = ""
+    if articles:
+        for a in articles[:3]:
+            news_lines += f"  - {a.get('title','')}\n"
+
+    # Load recent subjects to avoid repetition
+    recent_subjects = ""
+    try:
+        with open("newsletter/latest-subject.txt") as f:
+            recent_subjects = f.read().strip()
+    except Exception:
+        pass
+
+    prompt = f"""You write subject lines for The Prob, a prediction markets intelligence newsletter.
+
+The Prob sells intelligence, not headlines. Readers open because they think there's something that might help them make a better trading decision, spot a mispriced market, or avoid a losing position.
+
+TODAY'S DATA:
+- Hero market: {q}
+- Probability: {prob}%
+- 24h change: {chg_str}
+- Editorial take: {take_headline or '(none)'}
+- Other movers:
+{mover_lines or '  (none)'}
+- Top news:
+{news_lines or '  (none)'}
+
+RECENT SUBJECT LINES (avoid repeating these constructions):
+{recent_subjects or '  (none)'}
+
+STEP 1 — Before writing, identify:
+1. What happened?
+2. What is the market currently pricing?
+3. Why should a prediction-market participant care?
+4. Is there a potential mispricing, overreaction, developing catalyst, or unexpected shift?
+5. What is the strongest editorial angle? Choose one:
+   - MISPRICING: The market may be getting this wrong
+   - MOVEMENT: A significant probability shift just happened
+   - UNEXPECTED: An unlikely outcome is becoming more plausible
+   - RISK/WARNING: The market may be overlooking something
+   - INTELLIGENCE: An interesting discrepancy or market dynamic
+
+STEP 2 — Write 5 candidate subject lines. Vary the construction naturally:
+- Provocative question
+- Strong declarative statement
+- Probability-led headline
+- Contrarian opinion
+- Opportunity-oriented or warning headline
+
+RULES:
+- Prioritize the trading implication over what happened in the news
+- Numbers are powerful when they communicate probability, movement, or volume — not mandatory
+- Make obscure markets understandable without dumbing them down
+- Never imply a profitable trade exists unless the data supports it
+- Do not use "smart money" unless actual volume/order-flow evidence supports it
+- Aim for 35–65 characters. Do not sacrifice clarity for length
+- No em dashes. No quotes around the subject. No "The Prob:" prefix. Do not start with I or We.
+- Avoid generic endings like "Here's Why" unless it genuinely adds intrigue
+
+STEP 3 — Select the strongest candidate based on: clarity, curiosity, trading intelligence value, accuracy, and distinctiveness from recent sends.
+
+Output format:
+CANDIDATES:
+1. [subject line]
+2. [subject line]
+3. [subject line]
+4. [subject line]
+5. [subject line]
+
+SELECTED: [the best one]
+ANGLE: [which angle you chose]"""
+
+    response = claude(prompt, max_tokens=400)
+    if not response:
         direction = "up" if change > 0 else "down"
-        subject = f"The crowd moved {abs(change)} pts {direction} on this one"
-    return subject
+        return f"The crowd moved {abs(change)} pts {direction} on this one"
+
+    # Extract the SELECTED line
+    for line in response.split("\n"):
+        if line.strip().upper().startswith("SELECTED:"):
+            subject = line.split(":", 1)[1].strip().strip('"').strip("'")
+            if subject:
+                return subject
+
+    # Fallback: take first candidate
+    for line in response.split("\n"):
+        m = re.match(r"^1\.\s*(.+)$", line.strip())
+        if m:
+            return m.group(1).strip().strip('"')
+
+    return response.split("\n")[0].strip()[:80]
 
 # ── GLOBAL STYLES (injected into <head>) ─────────────────────────────────────
 

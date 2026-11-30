@@ -9,6 +9,7 @@ Sends via Resend Audiences API. Writes newsletter/latest*.html + archive.
 """
 
 import os
+import re
 import json
 import requests
 from datetime import datetime, timezone, timedelta
@@ -139,14 +140,53 @@ def generate_story_copy(story: dict) -> dict:
 
 def generate_subject(stories: list) -> str:
     headlines = "\n".join(f"- {s.get('title','')}" for s in stories)
-    prompt = (
-        f"This week's 5 prediction markets stories:\n{headlines}\n\n"
-        "Write ONE punchy email subject line for The Prob's Sunday 5 newsletter. "
-        "Lead with the most provocative or surprising story. Max 55 characters. "
-        "No em dashes. No 'The Prob:' or 'Sunday 5:' prefix. No quotes. "
-        "Just the subject line, nothing else."
-    )
-    return claude(prompt, max_tokens=70) or "The Sunday 5: This Week in Prediction Markets"
+    prompt = f"""You write subject lines for The Prob's Sunday 5 newsletter, a weekly intelligence briefing on prediction markets.
+
+The Sunday 5 is a distinct editorial product from the daily newsletter. It should feel like a curated weekly briefing that helps prediction-market participants understand what mattered this week and what to watch next.
+
+THIS WEEK'S 5 STORIES:
+{headlines}
+
+Write 3 candidate subject lines. Each MUST begin with exactly "The Sunday 5:" followed by a hook that makes readers want to open it.
+
+The hook should communicate one of:
+- The most surprising or counterintuitive story of the week
+- A potential market mispricing worth investigating
+- An unexpected shift in crowd expectations
+- A trading-relevant insight from the week's events
+
+Examples of good hooks after "The Sunday 5:":
+- "Five markets worth watching this week"
+- "Is the crowd getting this one wrong?"
+- "Where the market may be mispriced right now"
+- "The week's biggest odds shift, explained"
+
+RULES:
+- Must start with "The Sunday 5:" — this is non-negotiable brand identity
+- No em dashes. No quotes around the full subject.
+- Aim for 50–70 characters total (including "The Sunday 5: ")
+- The hook after the colon should stand alone as interesting
+
+Output format:
+1. [subject line]
+2. [subject line]
+3. [subject line]
+
+SELECTED: [the strongest one]"""
+
+    response = claude(prompt, max_tokens=250)
+    if response:
+        for line in response.split("\n"):
+            if line.strip().upper().startswith("SELECTED:"):
+                subject = line.split(":", 1)[1].strip().strip('"').strip("'")
+                if subject and subject.startswith("The Sunday 5:"):
+                    return subject
+        # Fallback: first candidate that starts correctly
+        for line in response.split("\n"):
+            m = re.match(r"^\d+\.\s*(The Sunday 5:.+)$", line.strip())
+            if m:
+                return m.group(1).strip()
+    return "The Sunday 5: This week in prediction markets"
 
 
 def generate_subtitle(stories: list) -> str:
