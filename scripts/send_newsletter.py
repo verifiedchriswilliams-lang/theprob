@@ -575,42 +575,12 @@ def _eyebrow(label):
     )
 
 
-def build_experiment3_launch() -> str:
-    """Prominent Experiment 3 launch section — shown Nov 30 (eve) and Dec 1-7 (live)."""
+def build_experiment3_launch(_today=None) -> str:
+    """Experiment 3 launch section — appears only in the Dec 1, 2026 send."""
     from datetime import date
-    today = date.today()
-    launch = date(2026, 12, 1)
-    days_left = (launch - today).days
-    days_since = (today - launch).days
-
-    # Only show on Nov 30 (eve) and Dec 1-7 (live window)
-    if days_left > 1 or days_since > 7:
+    today = _today or date.today()
+    if today != date(2026, 12, 1):
         return ""
-
-    if days_left == 1:
-        # Nov 30 — launch eve
-        eyebrow = "Launching tomorrow"
-        headline = "The newsletter goes live tomorrow. And so does Experiment 3."
-        body = (
-            "Starting December 1st, every edition goes to the full subscriber list automatically. "
-            "And we're launching Experiment 3 at the same time: three models, $1,000 each, "
-            "running head-to-head for the month of December to figure out when crowd-following "
-            "works and when it doesn't. Scores will update every day on the portfolio page."
-        )
-        cta_text = "See the setup &#8594;"
-    else:
-        # Dec 1-7 — live
-        eyebrow = "Experiment 3 is live"
-        headline = "Three models. $1,000 each. December 2026."
-        body = (
-            "We ran two experiments. One returned +99.6%. One lost everything. "
-            "Same signal, different month. We still don't understand why. "
-            "Experiment 3 runs three fundamentally different hypotheses simultaneously "
-            "to find out which one holds up. Model A follows consensus. "
-            "Model B fades it. Model C only bets on high-volume markets. "
-            "Scores update daily."
-        )
-        cta_text = "Follow the experiment live &#8594;"
 
     return (
         '  <tr><td style="padding:0 24px 24px;">\n'
@@ -619,20 +589,28 @@ def build_experiment3_launch() -> str:
         '      <tr><td style="padding:28px 28px 24px;">\n'
         "        <div style=\"font-family:'Courier New',monospace;font-size:9px;"
         'font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#5BB8F5;'
-        'margin-bottom:10px;">' + eyebrow + '</div>\n'
+        'margin-bottom:10px;">Launching today</div>\n'
         "        <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
         'font-size:22px;font-weight:400;color:#FFFFFF;line-height:1.3;margin-bottom:14px;">'
-        + headline + '</div>\n'
-        '        <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;'
-        'color:#94B8CC;line-height:1.7;margin-bottom:20px;">'
-        + body + '</div>\n'
+        'The Prob Paper Portfolio &mdash; Experiment 3</div>\n'
+        '        <div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;'
+        'color:#CBD5E0;line-height:1.7;margin-bottom:24px;">'
+        '3 models. $1,000 each. Running head-to-head for the month of December. '
+        'The goal: identify a prediction market system that yields reliable returns.</div>\n'
         '        <table cellpadding="0" cellspacing="0"><tr>\n'
-        '          <td style="background:#0077B6;border-radius:4px;">\n'
+        '          <td style="background:#0077B6;border-radius:4px;padding-right:8px;">\n'
         '            <a href="' + SITE_URL + '/portfolio.html#experiment-3" '
-        'style="display:inline-block;padding:12px 24px;'
+        'style="display:inline-block;padding:12px 22px;'
         "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
         'letter-spacing:0.12em;text-transform:uppercase;color:#ffffff;'
-        'text-decoration:none;">' + cta_text + '</a>\n'
+        'text-decoration:none;">See the setup &#8594;</a>\n'
+        '          </td>\n'
+        '          <td style="padding-left:8px;">\n'
+        '            <a href="' + SITE_URL + '/portfolio.html" '
+        'style="display:inline-block;padding:12px 22px;border:1px solid #4A6FA5;border-radius:4px;'
+        "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
+        'letter-spacing:0.12em;text-transform:uppercase;color:#94B8CC;'
+        'text-decoration:none;">Exp 1 &amp; 2 results &#8594;</a>\n'
         '          </td>\n'
         '        </tr></table>\n'
         '      </td></tr>\n'
@@ -641,7 +619,7 @@ def build_experiment3_launch() -> str:
     )
 
 
-def build_html(markets, news, subject, with_footer=True):
+def build_html(markets, news, subject, with_footer=True, **kwargs):
     hero       = markets.get("hero", {})
     trade      = markets.get("trade") or {}
     movers     = [m for m in markets.get("movers", []) if abs(m.get("change_pts", 0)) >= 5][:5]
@@ -950,7 +928,7 @@ def build_html(markets, news, subject, with_footer=True):
         )
 
     # ── EXPERIMENT 3 LAUNCH SECTION ──
-    countdown_section = build_experiment3_launch()
+    countdown_section = build_experiment3_launch(_today=kwargs.get("_today"))
 
     # ── CTA ──
     cta_section = (
