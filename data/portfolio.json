@@ -15581,7 +15581,7 @@
       "win_count": 0,
       "loss_count": 0,
       "open_count": 0,
-      "last_updated": null,
+      "last_updated": "2026-12-01",
       "trades": []
     },
     "exp3_b": {
@@ -15598,7 +15598,7 @@
       "win_count": 0,
       "loss_count": 0,
       "open_count": 0,
-      "last_updated": null,
+      "last_updated": "2026-12-01",
       "trades": []
     },
     "exp3_c": {
@@ -15614,9 +15614,28 @@
       "ytd_return_pct": 0.0,
       "win_count": 0,
       "loss_count": 0,
-      "open_count": 0,
-      "last_updated": null,
-      "trades": []
+      "open_count": 1,
+      "last_updated": "2026-12-01",
+      "trades": [
+        {
+          "trade_id": "7b1e04f8",
+          "market_id": "ucl-bvb-int-2026-12-09-exact-score-any-other",
+          "question": "Exact Score: Any Other Score?",
+          "url": "https://polymarket.com/event/ucl-bvb-int-2026-12-09-exact-score",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 23.0,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-01",
+          "end_date_raw": "2026-12-09T20:00:00Z",
+          "end_date": "Dec 9",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        }
+      ]
     }
   },
   "legacy_test_1": {
