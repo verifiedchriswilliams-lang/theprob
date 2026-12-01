@@ -1315,9 +1315,14 @@ def main():
 
     print("\nGenerating subject line and subtitle...")
     filtered_movers = [m for m in markets.get("movers", []) if abs(m.get("change_pts", 0)) >= 5][:5]
-    subject  = generate_subject(hero, daily_take, movers=filtered_movers, articles=news.get("articles", [])[:3])
+    subject_override = os.environ.get("SUBJECT_OVERRIDE", "").strip()
+    if subject_override:
+        subject = subject_override
+        print(f"  Subject:  {subject} (OVERRIDE)")
+    else:
+        subject = generate_subject(hero, daily_take, movers=filtered_movers, articles=news.get("articles", [])[:3])
+        print(f"  Subject:  {subject}")
     subtitle = generate_subtitle(hero, markets.get("movers", []), daily_take)
-    print(f"  Subject:  {subject}")
     print(f"  Subtitle: {subtitle}")
 
     print("\nBuilding newsletter HTML...")
