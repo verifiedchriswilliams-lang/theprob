@@ -330,8 +330,7 @@ def summarize_article(title: str, description: str) -> str:
             "Sentence 1: the most surprising or specific fact from this story, with a number if one exists. Lead with the news, not background. "
             "Sentence 2: the direct trading implication — what this means for someone betting on a prediction market right now. "
             "Be opinionated. If there is an obvious trade, say it. No hedging. No em dashes. No 'This article' opener. "
-            "Example of good output: 'Kalshi hit $2B in volume this month, up 40% from October. '
-            'If that pace holds, sports contracts will dominate by Q1 — load up on NBA Finals markets now.'"
+            "Example of good output: 'Kalshi hit $2B in volume this month, up 40% from October. If that pace holds, sports contracts will dominate by Q1 — load up on NBA Finals markets now.'"
         )
     else:
         prompt = (
