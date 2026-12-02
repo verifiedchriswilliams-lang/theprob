@@ -1,8 +1,17 @@
 {
-  "updated": "Dec 2, 2026 \u00b7 10:23 AM ET",
-  "updated_iso": "2026-12-02T15:23:16.808112+00:00",
+  "updated": "Dec 2, 2026 \u00b7 1:03 PM ET",
+  "updated_iso": "2026-12-02T18:03:54.119378+00:00",
   "homepage_count": 3,
   "articles": [
+    {
+      "title": "How long could MLB lockout last? Here\u2019s what a prediction market says - The Athletic",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjhrUkg3bFphWnNvNjZCY2VONHdGR1dxb3ZwQy1DZFZtTDUyMWJHbzlMS2JieGpyVHJNdFNjMGdzSDRoZmFGZXhCM3BVWGt5X2hrbHI3MGltOE5lZUxCTHR6Y3gxS2t1XzNXaktUaWdkd05oY3B1c2NFM1RLLVdpaUF0M0tIN293dWdSbWVSWGc4NjdYWllMQg?oc=5",
+      "source": "The New York Times",
+      "pub_iso": "2026-12-02T16:54:49+00:00",
+      "description": "",
+      "summary": "Prediction markets are pricing in a specific lockout duration that's apparently worth debating, which means the market still hasn't settled on when baseball actually starts. If you think the owners and players cave faster than the consensus is betting, the \"lockout ends by X date\" contracts are mispriced to the upside.",
+      "pub_display": "Dec 2"
+    },
     {
       "title": "Prediction markets provide businesses a clearer view of the economy",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjdoMnhPai11MEszQUlPXzRHbU0zX1JtbzBEOWxXT1huQmhqbm1KbDVueTlPc1hKcTdjY2kzMWFiU2lvT3JJdUF3cUswRDhnU2UyejExTFJ4c2EzYnVldlZicXVvSktkMjFXMV8zeDFmYmhGTEkzOHgxZm83enhFU092NWxHXzMyYXRMVWRR?oc=5",
@@ -16,28 +25,10 @@
       "title": "Can Polymarket Help AI Companies Hedge Their GPU Costs?",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZVRnNk0taUlmdHZKVDhfQTdheHVUcTdfUktPQ1VwNk9saXFZNnc0aUc2X1cxVWxsQXRVdDA4aWJia0NUdlViVTFGUlNIVVFDZWIxMndTVnVkQlNCU0lMZGpJTHFraUE2dlV3amF0WWZOZW5qTWVucjFOUHdJR015Ti1PQQ?oc=5",
       "source": "HackerNoon",
-      "pub_iso": "2026-12-02T10:40:50+00:00",
+      "pub_iso": "2026-12-02T10:39:07+00:00",
       "description": "",
       "summary": "GPU costs are eating AI companies' lunch, and Polymarket could let them lock in prices ahead of time instead of gambling on whether chips get cheaper or scarcer. If this catches on, volume on GPU-shortage contracts explodes, and you should be long anything betting on sustained chip supply constraints through 2025.",
       "pub_display": "Dec 2"
-    },
-    {
-      "title": "Is Kalshi Legal in California? December 2026 Status",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHTkNWWmlVYVlTQjBWNVhPbGxWRl94X250T2pkQ19HbHpFNDNHRk5mSzc5ZWFtX25kQk01UDBRdWtxRHNFUVZ0UnBpMDNfTTJvVC1QWnBRVHRXVVNMTWhwbHFTNFJ3OWszMTI4Qw?oc=5",
-      "source": "CBS Sports",
-      "pub_iso": "2026-12-02T08:24:06+00:00",
-      "description": "",
-      "summary": "Kalshi spent 2026 fighting California regulators and apparently lost, getting banned or severely restricted in the state that accounts for 12% of US GDP. If you're holding California-specific event contracts on Kalshi, you're about to learn what liquidity actually means.",
-      "pub_display": "Dec 2"
-    },
-    {
-      "title": "College Football Playoff odds: Here's what prediction markets say about Alabama, Iowa, USC making it",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQUpzeWd5Mm10d0I1LVhRLVFUMk5ra2RJejR4QzNJLXF5am5uc0l2U284d1JwQmNfQ3B3Zk0wajRsZ2xucHd6VUozYWNPUTU5Nl95U1ltZkFISEF0LU1YU3d6cU1DQ01ReWlDWHhWSkhUTTllc3VxSzZ2dkt2Q084dVlwaVczTGpmR0M4NWlyM0x6ZWh0WWI3cGtOS3JWWjQwRzdybkQ5WVZJbTFpYjNudFdfUHRfNTBrcm1Va1BSY1A3T083OXQtbC0xdEJoRDlpOWh0ZjRB?oc=5",
-      "source": "CBS Sports",
-      "pub_iso": "2026-12-01T22:23:00+00:00",
-      "description": "",
-      "summary": "The prediction markets are repricing three traditional powerhouses, with Alabama, Iowa, and USC's playoff odds all shifting based on the latest chaos. If you're holding positions on any of these teams, now's the time to check whether the market overreacted to week-to-week noise or finally got honest about their actual chances.",
-      "pub_display": "Dec 1"
     },
     {
       "title": "Prediction-Market Traders Are Still Guessing on Taxes",
@@ -67,12 +58,30 @@
       "pub_display": "Dec 1"
     },
     {
+      "title": "Sean Maloney: shutting down prediction markets would threaten a new financial market and a public good",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1ByWHN5bjVjeTI1ZUJXNGVjd1VVZnFRaE1za0h1UjBUdkcxajdxZElKaDI2SlBfa1pkLWQ3NGIxUnBGMUpTM3VRdFQwN0ZlUEliZWd6ekpqcWFlQ19EelN3ZFdOX2h6WDl4SzZTcElYanJUMWhDOFJ3RTA4RDdzN01PVkhYVW1kcmhpYk9FNVgzYS1lM3BTYm9DMkU2TjZlOHpzbTFpbGVlM2JwbDNQUkV3c3JuVF84UVZpTmdn?oc=5",
+      "source": "Fortune",
+      "pub_iso": "2026-12-01T13:30:00+00:00",
+      "description": "",
+      "summary": "Congressman Sean Maloney is warning that banning prediction markets would kill off a nascent $2B+ industry that actually helps the public make better decisions. If you're holding positions in prediction market platforms, this is the kind high-profile political defense that moves regulatory risk metrics, and you should be paying attention to whether his voice gains traction in Congress.",
+      "pub_display": "Dec 1"
+    },
+    {
       "title": "Tom Lee Expects Crypto to Recover in 2027, but Polymarket Bettors See a Longer Road to $100,000 Bitcoin",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBSMEJfZzJYZGh5NXNxMldUREUwMjZWeHREeVFwaW8ySFVSS0NGcHdrU0o0MHNzS2Q5WkhNQzhDTVBfRkN2Q2tZVU1MTkN0OThneENEUkladGZQd1E0MWY0d2dSS0NmWjNmQldaQnZaOUlwdmVMbjNXZTg2eTd1NHNhMkpzNGNZazJEeTRIOVY2WlM5NzJRVUZSbw?oc=5",
       "source": "Yahoo Finance",
       "pub_iso": "2026-12-01T09:29:05+00:00",
       "description": "",
       "summary": "Tom Lee's calling a crypto recovery by 2027, but the actual money on Polymarket is betting Bitcoin takes even longer to hit $100K, suggesting Wall Street optimism is running ahead of where traders actually put their cash. If you're fading retail FOMO, shorting the \"2027 recovery\" narrative on prediction markets looks like free money.",
+      "pub_display": "Dec 1"
+    },
+    {
+      "title": "New MLB Lockout Markets on Kalshi",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFYk9Wd2pzNTE0M0oxaUE5a3NyN0RkMVd1cjVEVF9abGx5SG1waVVITm1RTUdfdWJJV1JwdENVTGRUN1RsU3NMVjhpRFh1aUYzRTR0alRkRGI0X2lVaEs3TG12Ym5SLXp5a09ETDh0R3haUQ?oc=5",
+      "source": "WTOP News",
+      "pub_iso": "2026-12-01T08:00:00+00:00",
+      "description": "",
+      "summary": "Kalshi just added betting markets on whether MLB games get cancelled due to a labor lockout, giving degenerates a way to monetize their hot takes on league dysfunction. If you think owners and players actually negotiate in good faith before Opening Day, you're probably not the person who should be betting against cancellations.",
       "pub_display": "Dec 1"
     },
     {
@@ -92,15 +101,6 @@
       "description": "",
       "summary": "Kalshi is trying to tap Michigan's self-exclusion registry to verify gamblers have opted out of betting, which would let the prediction market operate legally in a state that's otherwise hostile to online wagering. If this works, it's a playbook for cracking other states, which means Kalshi's regulatory moat just got wider and the company's valuation probably deserves to move up.",
       "pub_display": "Dec 1"
-    },
-    {
-      "title": "The Tragedy of Prediction Markets",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYTF5ZDJUaVI5NDBUcUd1NzA2cWpTcy1WSTMwS2lMSFNsSGdpaVg5VWZRNUwzODdrQzE2ZzRYZzFsaG9lRXMtZFlKZFV5V3RTV29tOEtqU3R5ejR3aHNMcUdvTGUtV0VxV3Z1STA2dkZyOHFyOUlaLTVaMTg1ZmNnTVJISTlObnVObjJaZFA1U0k?oc=5",
-      "source": "The Atlantic",
-      "pub_iso": "2026-11-29T12:00:00+00:00",
-      "description": "",
-      "summary": "Prediction markets keep running into the same wall: regulatory crackdowns, liquidity droughts, and the persistent inability to scale beyond a few thousand degenerate traders and crypto bros. Without mainstream adoption and real money flowing in, these markets remain fascinating experiments rather than the economic truth machines everyone promised.",
-      "pub_display": "Nov 29"
     }
   ]
 }

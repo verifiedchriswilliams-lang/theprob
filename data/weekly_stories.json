@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcE56ZGdGUmNQSFBmMmM3SW1qQ3l0X3Z3d3l6SG5JVjFqMURNdlQzTktBMEIzSUFtY2NMWF96WWxENXZoaE55OFhZbEJsbGVMNl9IMkNpV185U0tmbUwwWVlVcVEtak13c0JwekYzcFNIeWc2bENkcWVqbWltcnBJdVFGWkpiYnlmbEhZdw?oc=5",
-    "title": "Use Kalshi and Polymarket to Trade on Chiefs vs Bills",
-    "source": "Saturday Down South",
-    "summary": "The NFL playoff matchup between Kansas City and Buffalo is now tradeable on two major prediction markets, giving bettors a regulated option on Kalshi and an offshore alternative on Polymarket. Volume on these platforms tends to spike during high-profile sports events, making this the kind of liquidity test that determines whether U.S. regulated prediction markets can actually compete with their shadier cousins.",
-    "pub_iso": "2026-11-26T19:09:00+00:00",
-    "pub_display": "Nov 26"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ3hLSUZtRDRRRkd1VFhBRkVaTjk0UVRNb2VUaTh5X2FacDlIdHpfaXMyRWp2aFkzZDRhblNDZmFkVndKU2FZMVIxS2hNTjhJZlY3a3NGYjlzODlPWmM1QjRKc1ZXOVJQTWpGUzlfcHRnTE5SdExsVlhZSC1vSjBDcExkM05XTVpRTGxXX0pZem9FMnZMTzN1UjlQVHh2d1JzS1lGUWNpSUVmS29kWUNYcEVhRGdvNTh3c0l0NmdoYVNGX0ZmYmpwYmhB?oc=5",
-    "title": "LA Lakers announce deal with Kalshi, signaling sports leagues\u2019 growing embrace of prediction markets",
-    "source": "Fortune",
-    "summary": "The LA Lakers just inked a deal with Kalshi, the CFTC-regulated prediction market platform, marking the first major U.S. sports league partnership with a legal prediction market operator. This blows open the mainstream credibility door for prediction markets, suggesting the regulatory and cultural gatekeepers are finally accepting that these platforms aren't just crypto gambling dens.",
-    "pub_iso": "2026-11-25T17:41:00+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWliNGU2cHltX1Y0ckE0bjB3b1VyR3JkTzBFSUdxVWhuMnh2LXRac0p0dmtLelRFUVMybGNYOGo2eVZ1SVZlMkRuVXRjSlBHS1pSbnlvMXBDWEctcXFVelZhN3h1ZGhJLTlPbGl0aDRzOThDclNlRlVDNXRUVDNnTTNPVVpPbTJwS2lvSUxESXFaSmRiV2Y4QVdJanBGMWRJSkRYcWtKSlQ1Y04wMmVGNTA0OVB2SkpaS0lEYVQyTnNXaXM?oc=5",
     "title": "Polymarket updates new $25 referral code \u201cOREGON\u201d for Warriors-Trail Blazers NBA",
     "source": "OregonLive.com",
@@ -77,14 +61,6 @@
     "source": "Front Office Sports",
     "summary": "Sports leagues are finally taking official positions on whether Kalshi and Polymarket, two major prediction market platforms, should exist. If regulators follow their lead, the market infrastructure that's quietly become central to how degens make real money could face serious headwinds.",
     "pub_iso": "2026-11-25T18:51:34+00:00",
-    "pub_display": "Nov 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1QtdE95dUdaZ2Y1R1hLV3FidmtBRmdPWnlUdEU0MVRDSFNjU0xZa20wczZMVU16eVBqOEhjbG1pMHJaN0ZvMUJ3WV9EQXJMYU1aaFZPYlZ2T21SemMzNm9XRl9RVElEVTNKNmRJXzktRUs2ZTNaN2lNcU5OcERrelhR0gGHAUFVX3lxTE9tbWZXOWQ5Z2ttSGpUcWx0Nm5mNlY3R3NPczRRVEpEYk1WMjBOM2MtNzV2SE54a3VHbUtlaHNkVzJ3eURRT20yOHRmdmVkRC1vekhqSFJMZkRuSlE5aExRQzEtYzRDSU0xTEtPWmlPMHV5Y2xMRlRQcGxpUXBVdm1RNE80WVZBWQ?oc=5",
-    "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-    "source": "CNBC",
-    "summary": "OpenAI's expected IPO date has slipped from earlier 2027 projections into later in the year, according to prediction market activity tracking investor sentiment on the company's public debut. That means everyone who bet on Q1 or Q2 IPO timing just got burned, while the late-2027 crowd can breathe a little easier.",
-    "pub_iso": "2026-11-25T17:08:03+00:00",
     "pub_display": "Nov 25"
   },
   {
@@ -397,6 +373,30 @@
     "source": "The Detroit News",
     "summary": "Kalshi is trying to tap Michigan's self-exclusion registry to verify gamblers have opted out of betting, which would let the prediction market operate legally in a state that's otherwise hostile to online wagering. If this works, it's a playbook for cracking other states, which means Kalshi's regulatory moat just got wider and the company's valuation probably deserves to move up.",
     "pub_iso": "2026-12-01T00:00:00+00:00",
+    "pub_display": "Dec 1"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjhrUkg3bFphWnNvNjZCY2VONHdGR1dxb3ZwQy1DZFZtTDUyMWJHbzlMS2JieGpyVHJNdFNjMGdzSDRoZmFGZXhCM3BVWGt5X2hrbHI3MGltOE5lZUxCTHR6Y3gxS2t1XzNXaktUaWdkd05oY3B1c2NFM1RLLVdpaUF0M0tIN293dWdSbWVSWGc4NjdYWllMQg?oc=5",
+    "title": "How long could MLB lockout last? Here\u2019s what a prediction market says - The Athletic",
+    "source": "The New York Times",
+    "summary": "Prediction markets are pricing in a specific lockout duration that's apparently worth debating, which means the market still hasn't settled on when baseball actually starts. If you think the owners and players cave faster than the consensus is betting, the \"lockout ends by X date\" contracts are mispriced to the upside.",
+    "pub_iso": "2026-12-02T16:54:49+00:00",
+    "pub_display": "Dec 2"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM1ByWHN5bjVjeTI1ZUJXNGVjd1VVZnFRaE1za0h1UjBUdkcxajdxZElKaDI2SlBfa1pkLWQ3NGIxUnBGMUpTM3VRdFQwN0ZlUEliZWd6ekpqcWFlQ19EelN3ZFdOX2h6WDl4SzZTcElYanJUMWhDOFJ3RTA4RDdzN01PVkhYVW1kcmhpYk9FNVgzYS1lM3BTYm9DMkU2TjZlOHpzbTFpbGVlM2JwbDNQUkV3c3JuVF84UVZpTmdn?oc=5",
+    "title": "Sean Maloney: shutting down prediction markets would threaten a new financial market and a public good",
+    "source": "Fortune",
+    "summary": "Congressman Sean Maloney is warning that banning prediction markets would kill off a nascent $2B+ industry that actually helps the public make better decisions. If you're holding positions in prediction market platforms, this is the kind high-profile political defense that moves regulatory risk metrics, and you should be paying attention to whether his voice gains traction in Congress.",
+    "pub_iso": "2026-12-01T13:30:00+00:00",
+    "pub_display": "Dec 1"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFYk9Wd2pzNTE0M0oxaUE5a3NyN0RkMVd1cjVEVF9abGx5SG1waVVITm1RTUdfdWJJV1JwdENVTGRUN1RsU3NMVjhpRFh1aUYzRTR0alRkRGI0X2lVaEs3TG12Ym5SLXp5a09ETDh0R3haUQ?oc=5",
+    "title": "New MLB Lockout Markets on Kalshi",
+    "source": "WTOP News",
+    "summary": "Kalshi just added betting markets on whether MLB games get cancelled due to a labor lockout, giving degenerates a way to monetize their hot takes on league dysfunction. If you think owners and players actually negotiate in good faith before Opening Day, you're probably not the person who should be betting against cancellations.",
+    "pub_iso": "2026-12-01T08:00:00+00:00",
     "pub_display": "Dec 1"
   }
 ]
