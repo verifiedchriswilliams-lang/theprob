@@ -28,6 +28,7 @@ Mobile-first design implementing 26 best practices:
 """
 
 import os
+import re
 import json
 import requests
 from datetime import datetime, timezone, timedelta
