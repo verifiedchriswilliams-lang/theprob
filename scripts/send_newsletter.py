@@ -374,7 +374,7 @@ RULES:
 - Never imply a profitable trade exists unless the data supports it
 - Do not use "smart money" unless actual volume/order-flow evidence supports it
 - Aim for 35–65 characters. Do not sacrifice clarity for length
-- No em dashes. No quotes around the subject. No "The Prob:" prefix. Do not start with I or We.
+- No em dashes. No quotes around the subject. No "The Prob:" prefix. Do not start with I or We. No markdown — no asterisks, no bold, no formatting characters of any kind.
 - Avoid generic endings like "Here's Why" unless it genuinely adds intrigue
 
 STEP 3 — Select the strongest candidate based on: clarity, curiosity, trading intelligence value, accuracy, and distinctiveness from recent sends.
@@ -395,10 +395,14 @@ ANGLE: [which angle you chose]"""
         direction = "up" if change > 0 else "down"
         return f"The crowd moved {abs(change)} pts {direction} on this one"
 
+    def clean_subject(s: str) -> str:
+        """Strip markdown formatting characters from a subject line."""
+        return re.sub(r'[*_`#]', '', s).strip().strip('"').strip("'")
+
     # Extract the SELECTED line
     for line in response.split("\n"):
         if line.strip().upper().startswith("SELECTED:"):
-            subject = line.split(":", 1)[1].strip().strip('"').strip("'")
+            subject = clean_subject(line.split(":", 1)[1])
             if subject:
                 return subject
 
@@ -406,7 +410,7 @@ ANGLE: [which angle you chose]"""
     for line in response.split("\n"):
         m = re.match(r"^1\.\s*(.+)$", line.strip())
         if m:
-            return m.group(1).strip().strip('"')
+            return clean_subject(m.group(1))
 
     return response.split("\n")[0].strip()[:80]
 
