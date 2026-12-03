@@ -4,13 +4,13 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1000'%3E%3Crect width='1000' height='1000' rx='230' fill='%230077B6'/%3E%3Cg fill='%23F2EFE8' fill-rule='evenodd'%3E%3Cpath d='M 320,150 a 170,170 0 1,0 0,340 a 170,170 0 1,0 0,-340 M 320,235 a 85,85 0 1,1 0,170 a 85,85 0 1,1 0,-170 Z'/%3E%3Cpath d='M 680,510 a 170,170 0 1,0 0,340 a 170,170 0 1,0 0,-340 M 680,595 a 85,85 0 1,1 0,170 a 85,85 0 1,1 0,-170 Z'/%3E%3Cpath d='M 205,795 L 253,843 L 795,301 L 747,253 Z'/%3E%3C/g%3E%3C/svg%3E">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Prob Paper Portfolio — Experiment Results &amp; What We Learned</title>
-  <meta name="description" content="Two prediction market paper trading experiments concluded. Experiment 1: Model A +99.6%. Experiment 2: all models lost. Full post-mortems, trade ledgers, and Experiment 3 launching Dec 1.">
+  <title>The Prob Paper Portfolio — Experiment 3 Live · December 2026</title>
+  <meta name="description" content="Experiment 3 is live. 3 models, $1,000 each, running head-to-head for December 2026. Live scoreboard, trade ledger, and full post-mortems from Experiments 1 and 2.">
   <meta name="keywords" content="prediction market portfolio, Kalshi trading results, Polymarket trading experiment, prediction market returns, prediction market strategy, paper trading prediction markets, Kalshi newsletter, Polymarket newsletter">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://theprob.ai/portfolio.html">
-  <meta property="og:title" content="The Prob Experiment 1 Results — Model A Wins. Here's What We Learned.">
-  <meta property="og:description" content="Experiment 1 concluded. Model A (The Crowd) returned +99.6% in 83 days. Full post-mortem on all 3 models and what comes next.">
+  <meta property="og:title" content="The Prob Paper Portfolio — Experiment 3 Live">
+  <meta property="og:description" content="3 models. $1,000 each. Running head-to-head for December. Live scores update daily.">
   <meta property="og:url" content="https://theprob.ai/portfolio.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="The Prob">
@@ -19,18 +19,18 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@theprob">
-  <meta name="twitter:title" content="The Prob Experiment 1: Model A +99.6% in 83 Days">
-  <meta name="twitter:description" content="3 models. 83 days. 600 trades. The Crowd beat The Contrarian. Full post-mortem, trade ledger, and what comes next.">
+  <meta name="twitter:title" content="The Prob Paper Portfolio — Experiment 3 Live · December 2026">
+  <meta name="twitter:description" content="3 models. $1,000 each. Running head-to-head for December. Live scores update daily.">
   <meta name="twitter:image" content="https://theprob.ai/theprob_og_1200x630.jpg">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "The Prob Experiment 1 Results — Model A Wins. Here's What We Learned.",
-    "description": "Experiment 1 concluded. Model A (The Crowd) returned +99.6% in 83 days. Full post-mortem on 3 prediction market trading models.",
+    "headline": "The Prob Paper Portfolio — Experiment 3 Live · December 2026",
+    "description": "3 models. $1,000 each. Running head-to-head for the month of December. Live scores update daily.",
     "url": "https://theprob.ai/portfolio.html",
-    "datePublished": "2026-06-08",
-    "dateModified": "2026-06-10",
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
     "author": { "@type": "Organization", "name": "The Prob", "url": "https://theprob.ai" },
     "publisher": { "@type": "Organization", "name": "The Prob", "url": "https://theprob.ai", "logo": "https://theprob.ai/theprob_og_1200x630.jpg" },
     "isPartOf": { "@type": "WebSite", "name": "The Prob", "url": "https://theprob.ai/" },
@@ -211,300 +211,55 @@
 
 <!-- HERO -->
 <div class="page-hero">
-  <div class="page-eyebrow">2 Experiments Concluded &middot; Experiment 3 Live Now &middot; December 2026</div>
-  <h1 class="page-title">Two experiments down. Experiment 3 is live.</h1>
-  <p class="page-subtitle">We ran two paper trading experiments on prediction markets. Experiment 1: The Crowd won. Experiment 2: every model lost. Experiment 3 is now live with three cleaner hypotheses and a fresh $1,000 each. Full post-mortems below, live trades updating daily.</p>
+  <div class="page-eyebrow"><span style="color:var(--yes);">&#9679;</span> Experiment 3 &middot; December 2026 &middot; Live Now</div>
+  <h1 class="page-title">Experiment 3 is live.</h1>
+  <p class="page-subtitle">3 models. $1,000 each. Running head-to-head for the month of December. The goal: find a prediction market system that yields reliable returns. Scores update daily.</p>
 
-  <!-- FINAL SCOREBOARD -->
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;" id="scoreboard">
-
-    <div style="background:var(--surface);border:2px solid var(--brand);border-top:3px solid var(--brand);border-radius:8px;padding:24px;position:relative;">
-      <div style="position:absolute;top:14px;right:14px;font-family:var(--font-mono);font-size:9px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;background:var(--brand);color:var(--bg);padding:3px 8px;border-radius:3px;">WINNER</div>
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:6px;">Model A &middot; Final</div>
-      <div style="font-size:18px;font-weight:700;margin-bottom:4px;">The Crowd</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">Follow consensus: YES &ge;65%, NO &le;35%</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--brand);" id="sb-a-bal">$1,995.94</div>
-      <div style="display:flex;gap:16px;margin-top:8px;">
-        <div><div style="font-size:11px;color:var(--text-muted);">Return</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--brand);" id="sb-a-ytd">+99.6%</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Record</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--amber);" id="sb-a-rec">383&ndash;65</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Trades</div><div style="font-family:var(--font-mono);font-size:14px;" id="sb-a-open">505</div></div>
-      </div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model B &middot; Final</div>
-      <div style="font-size:18px;font-weight:700;margin-bottom:4px;">The Contrarian</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">Fade longshots: always NO when crowd says &le;30%</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;" id="sb-b-bal" class="green">$1,931.37</div>
-      <div style="display:flex;gap:16px;margin-top:8px;">
-        <div><div style="font-size:11px;color:var(--text-muted);">Return</div><div style="font-family:var(--font-mono);font-size:14px;" id="sb-b-ytd" class="green">+93.1%</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Record</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--amber);" id="sb-b-rec">69&ndash;2</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Trades</div><div style="font-family:var(--font-mono);font-size:14px;" id="sb-b-open">80</div></div>
-      </div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--border);border-radius:8px;padding:24px;opacity:0.7;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;">Model C &middot; Inconclusive</div>
-      <div style="font-size:18px;font-weight:700;margin-bottom:4px;">The Arb</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">Trade Poly vs Kalshi gaps when they diverge &ge;10pts</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--text-muted);" id="sb-c-bal">$1,000.00</div>
-      <div style="display:flex;gap:16px;margin-top:8px;">
-        <div><div style="font-size:11px;color:var(--text-muted);">Return</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--text-muted);" id="sb-c-ytd">0.0%</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Record</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--text-muted);" id="sb-c-rec">0&ndash;0</div></div>
-        <div><div style="font-size:11px;color:var(--text-muted);">Trades</div><div style="font-family:var(--font-mono);font-size:14px;color:var(--text-muted);" id="sb-c-open">6</div></div>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-<!-- POST-MORTEM -->
-<div class="section">
-  <div class="section-title">Post-Mortem</div>
-
-  <!-- Model A -->
-  <div style="border:1px solid var(--brand)44;border-left:3px solid var(--brand);border-radius:8px;padding:24px;margin-bottom:16px;background:var(--surface);">
-    <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);">Model A &middot; The Crowd</div>
-      <div style="font-family:var(--font-mono);font-size:9px;font-weight:700;letter-spacing:0.12em;background:var(--brand);color:var(--bg);padding:2px 7px;border-radius:3px;">WINNER</div>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;">
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Final Balance</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--brand);">$1,995.94</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Return</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--green);">+99.6%</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Win Rate</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;">85.5%</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Trades</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;">513</div></div>
-    </div>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">The Crowd won because it traded volume. 513 trades across 83 days. 69% of them were sports markets, where conviction is cleanest: favorites at 83% average entry probability win 86% of the time. The math checks out.</p>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">The edge here is real but narrow. Average win was $19.57 on a $100 bet. The conviction gate (65/35) filters out the noise. What's left is a steady drip of small, high-probability wins, punctuated by occasional $100 losses when the favorite collapses.</p>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">What to watch in Test 2:</strong> We tighten the gate to 75/25 as the new challenger. Fewer trades, higher confidence. Does stricter selection improve the return-per-trade, or does it just cut volume without improving quality?</p>
-  </div>
-
-  <!-- Model B -->
-  <div style="border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;margin-bottom:16px;background:var(--surface);">
-    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:14px;">Model B &middot; The Contrarian</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;">
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Final Balance</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;">$1,931.37</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Return</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--green);">+93.1%</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Win Rate</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;">97.2%</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Trades</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;">81</div></div>
-    </div>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">97% win rate sounds better than it is. At an average entry of 13.9% probability, Model B was risking $100 to win $16. Every trade. The two losses wiped out the gains from 12 wins each. That's the structural trap of fading longshots with flat sizing.</p>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">The thesis isn't wrong. Crowds do overprice unlikely events. But you need position sizing that reflects the actual edge, not a flat $100 regardless of odds. Betting $100 to win $16 at 13.9% probability has almost zero expected edge above breakeven.</p>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">What to watch in Test 2:</strong> Model B gets retired as a standalone model. The insight lives on in a new variant that pairs the contrarian signal with Kelly-adjusted sizing instead of flat bets.</p>
-  </div>
-
-  <!-- Model C -->
-  <div style="border:1px solid var(--line);border-left:3px solid var(--border);border-radius:8px;padding:24px;background:var(--surface);opacity:0.75;">
-    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:14px;">Model C &middot; The Arb &middot; Inconclusive</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px;">
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Final Balance</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--text-muted);">$1,000.00</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Return</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--text-muted);">0.0%</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Win Rate</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--text-muted);">N/A</div></div>
-      <div><div style="font-size:10px;color:var(--text-muted);margin-bottom:4px;">Trades</div><div style="font-family:var(--font-mono);font-size:18px;font-weight:700;color:var(--text-muted);">6</div></div>
-    </div>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">The Arb never had enough to work with. The strategy requires Polymarket and Kalshi to disagree on the same market by 10+ points. That happens, but rarely. The Spread surfaces 1 to 5 qualifying pairs per day on a good day, zero on most days.</p>
-    <p style="font-size:14px;color:var(--text-muted);line-height:1.7;">6 trades placed, all still open, all in long-duration political markets that never approached resolution. The concept is valid. The data coverage wasn't there. Model C is inconclusive, not disproven. We'll revisit when Kalshi coverage improves.</p>
-  </div>
-</div>
-
-<!-- EXPERIMENT CONTEXT -->
-<div class="section">
-  <div class="section-title">Experiment 1 &middot; The 3 Models</div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:32px;">
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:10px;">Model A &middot; The Crowd</div>
-      <div style="font-weight:600;margin-bottom:10px;">Follow the conviction</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
-        <li>&#9656; Markets resolving within 14 days</li>
-        <li>&#9656; YES when prob &ge;65%</li>
-        <li>&#9656; NO when prob &le;35%</li>
-        <li>&#9656; $100 flat sizing</li>
-      </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">The thesis: smart money has already priced it in.</div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:10px;">Model B &middot; The Contrarian</div>
-      <div style="font-weight:600;margin-bottom:10px;">Sell the longshots</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
-        <li>&#9656; Markets resolving within 14 days</li>
-        <li>&#9656; Always NO when prob &le;30%</li>
-        <li>&#9656; Pick the most liquid qualifying market</li>
-        <li>&#9656; $100 flat sizing</li>
-      </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">The thesis: crowds overprice unlikely events. Sell the expensive tickets.</div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;">Model C &middot; The Arb</div>
-      <div style="font-weight:600;margin-bottom:10px;">Trade the disagreement</div>
-      <ul style="font-size:13px;color:var(--text-muted);line-height:2;list-style:none;padding:0;">
-        <li>&#9656; Only when Poly and Kalshi gap &ge;10pts</li>
-        <li>&#9656; YES on the lagging (cheaper) platform</li>
-        <li>&#9656; Up to 30-day resolution window</li>
-        <li>&#9656; $100 flat sizing</li>
-      </ul>
-      <div style="margin-top:14px;font-size:12px;color:var(--text-muted);font-style:italic;">The thesis: when two liquid markets disagree by 10+ points, one is wrong.</div>
-    </div>
-
-  </div>
-</div>
-
-<!-- EXPERIMENT LOG -->
-<div class="section">
-  <div class="section-title">Experiment Log</div>
-  <div style="border:1px solid var(--line);border-radius:8px;overflow:hidden;">
-    <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Mar 11, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Test 1 (single model) begins.</div>
-        <div style="font-size:13px;color:var(--text-muted);">$1,000 starting balance. 65/35 conviction gate. Short-duration only (&le;14 days). Flat $100/trade.</div>
-      </div>
-    </div>
-    <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Mar 17, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">3-model experiment launches.</div>
-        <div style="font-size:13px;color:var(--text-muted);">Test 1 archived (1W/0L, +$6.50). Three models start simultaneously at $1,000 each: Model A (Crowd), Model B (Contrarian), Model C (Arb). Each follows a distinct strategy. Results reviewed Apr 17, 2026.</div>
-      </div>
-    </div>
-    <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Jun 8, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Experiment 1 concluded. Model A wins.</div>
-        <div style="font-size:13px;color:var(--text-muted);">83 days. 600 trades. Final: Model A +99.6% ($1,996), Model B +93.1% ($1,931), Model C 0% ($1,000 inconclusive). Full post-mortem published. Test 2 launches Jun 15.</div>
-      </div>
-    </div>
-    <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Oct 1, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Experiment 2 launches. The Crowd defends against two challengers.</div>
-        <div style="font-size:13px;color:var(--text-muted);">Model A2 (Control, unchanged from Exp 1). Model D (tighter 75/25 gate). Model E (65/35 + momentum confirmation). $1,000 each. New trades stop Oct 31.</div>
-      </div>
-    </div>
-    <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Oct 31, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Experiment 2 concluded. All three models lost.</div>
-        <div style="font-size:13px;color:var(--text-muted);">Final: Model D -13.5% ($865), Model E -27.7% ($723), Model A2 -66.4% ($336). The 65/35 gate that worked in June failed in October. Market context matters. Full post-mortem below.</div>
-      </div>
-    </div>
-    <div style="padding:16px 20px;background:rgba(0,119,182,.04);display:flex;gap:16px;align-items:baseline;">
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--brand);white-space:nowrap;">Dec 1, 2026</div>
-      <div>
-        <div style="font-size:14px;font-weight:600;margin-bottom:4px;color:var(--brand);">Experiment 3 launches. Three models, fresh hypotheses.</div>
-        <div style="font-size:13px;color:var(--text-muted);">Model A (The Crowd), Model B (The Contrarian), Model C (The Sharp Crowd, high-volume only). $1,000 each. December 2026.</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- EXPERIMENT 2 POST-MORTEM -->
-<div class="section" id="experiment-2">
-  <div class="section-title">Experiment 2 Post-Mortem &middot; October 2026 &middot; Concluded</div>
-
-  <!-- Final scoreboard -->
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;" class="experiment-grid">
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:6px;">Model D &middot; Best Result</div>
-      <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Sharp Crowd</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">YES &ge;75%, NO &le;25% &middot; $100 flat</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$865.00</div>
-      <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-13.5%</div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #1A8A6E;border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#1A8A6E;margin-bottom:6px;">Model E</div>
-      <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Momentum Crowd</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">65/35 gate + 3pt momentum &middot; $100 flat</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$722.66</div>
-      <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-27.7%</div>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model A2 &middot; Worst Result</div>
-      <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Crowd (Control)</div>
-      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">Same rules as Experiment 1 &middot; $100 flat</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$336.21</div>
-      <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-66.4%</div>
-    </div>
-
-  </div>
-
-  <!-- Post-mortem writeups -->
-  <div style="display:flex;flex-direction:column;gap:20px;">
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:14px;">Model D &middot; The Sharp Crowd &middot; -13.5%</div>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">The tighter 75/25 gate did what it was supposed to: it filtered out lower-conviction trades and placed fewer bets. That discipline limited the damage to -13.5%, the best result of the three. But it did not prevent losses.</p>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">What we learned:</strong> High conviction does not equal high accuracy in October 2026 markets. When the market environment shifts, even high-probability calls fail in clusters. Tighter filters slow the bleeding but do not fix the underlying signal problem.</p>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#1A8A6E;margin-bottom:14px;">Model E &middot; The Momentum Crowd &middot; -27.7%</div>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">Adding a momentum filter (3+ point move in the trade direction) was supposed to confirm that conviction was fresh and directional. It did reduce total trade count. But October 2026 saw sharp, short-lived reversals, and momentum signals were often stale by the time the pipeline ran.</p>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">What we learned:</strong> Momentum confirmation requires near-real-time data to have edge. A pipeline that runs once daily cannot capture intraday momentum accurately. This is a data latency problem, not a strategy flaw. Worth revisiting with faster data.</p>
-    </div>
-
-    <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:28px;">
-      <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:14px;">Model A2 &middot; The Crowd (Control) &middot; -66.4%</div>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">This was the same exact ruleset that returned +99.6% in Experiment 1. It lost 66.4% of its value in October 2026. The strategy did not change. The market did.</p>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:10px;">October 2026 was a high-volatility news cycle. Markets priced in high-probability outcomes that reversed quickly due to breaking news. The 65/35 crowd-following signal, which thrived in stable June markets, amplified losses in a choppy environment.</p>
-      <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">What we learned:</strong> A single month of strong results does not validate a strategy. Market context is everything. Experiment 1's win may have been timing as much as edge. Experiment 3 will test whether any of these models can hold up across different environments.</p>
-    </div>
-
-  </div>
-</div>
-
-<!-- EXPERIMENT 3 LIVE -->
-<div class="section" id="experiment-3">
-  <div class="section-title">Experiment 3 &middot; December 2026 &middot; <span style="color:var(--yes);">&#9679; Live</span></div>
-
-  <div style="background:linear-gradient(135deg,rgba(0,119,182,.06) 0%,rgba(0,119,182,.02) 100%);border:1px solid rgba(0,119,182,.2);border-radius:8px;padding:24px;margin-bottom:24px;">
-    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:8px;">What we're testing</div>
-    <p style="font-size:15px;line-height:1.7;margin-bottom:0;">Experiments 1 and 2 gave us one strong result and one complete failure using the same core signal. That gap means we do not yet understand when crowd-following works and when it does not. Experiment 3 runs three fundamentally different hypotheses simultaneously to find out. Scores update daily.</p>
-  </div>
-
-  <!-- Live scoreboard for Experiment 3 -->
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;" class="experiment-grid" id="exp3-scoreboard">
-    <!-- filled by JS -->
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;min-height:140px;">
+  <!-- EXP 3 LIVE SCOREBOARD -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;" class="experiment-grid" id="exp3-scoreboard">
+    <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:6px;">Model A &middot; The Crowd</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3a-bal">$1,000.00</div>
-      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3a-ytd" style="color:var(--ink-2);">+0.0%</div>
+      <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Follow consensus</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">YES &ge;65%, NO &le;35%</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;" id="exp3a-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-top:4px;margin-bottom:8px;" id="exp3a-ytd">+0.0%</div>
       <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
         <span id="exp3a-rec">0&ndash;0 W-L</span>
         <span id="exp3a-open">0 open</span>
       </div>
-      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">YES &ge;65%, NO &le;35%</div>
     </div>
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;min-height:140px;">
+    <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--red);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model B &middot; The Contrarian</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3b-bal">$1,000.00</div>
-      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3b-ytd">+0.0%</div>
+      <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Fade consensus</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">YES when crowd says NO (&le;35%)</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;" id="exp3b-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-top:4px;margin-bottom:8px;" id="exp3b-ytd">+0.0%</div>
       <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
         <span id="exp3b-rec">0&ndash;0 W-L</span>
         <span id="exp3b-open">0 open</span>
       </div>
-      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">YES when crowd says NO (&le;35%)</div>
     </div>
-    <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;min-height:140px;">
+    <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid #7C5CBF;border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:6px;">Model C &middot; The Sharp Crowd</div>
-      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;margin-bottom:4px;" id="exp3c-bal">$1,000.00</div>
-      <div style="font-family:var(--font-mono);font-size:14px;margin-bottom:12px;" id="exp3c-ytd">+0.0%</div>
+      <div style="font-size:14px;font-weight:600;margin-bottom:4px;">Follow high-volume consensus</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">65/35 gate + volume &gt;$50K only</div>
+      <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;" id="exp3c-bal">$1,000.00</div>
+      <div style="font-family:var(--font-mono);font-size:14px;margin-top:4px;margin-bottom:8px;" id="exp3c-ytd">+0.0%</div>
       <div style="display:flex;gap:16px;font-family:var(--font-mono);font-size:11px;color:var(--ink-2);">
         <span id="exp3c-rec">0&ndash;0 W-L</span>
         <span id="exp3c-open">0 open</span>
       </div>
-      <div style="margin-top:12px;font-size:12px;color:var(--ink-2);font-style:italic;">65/35 gate + volume &gt;$50K only</div>
     </div>
   </div>
+</div>
 
-  <!-- Strategy cards -->
+<!-- EXP 3 SETUP -->
+<div class="section">
+  <div style="background:linear-gradient(135deg,rgba(0,119,182,.06) 0%,rgba(0,119,182,.02) 100%);border:1px solid rgba(0,119,182,.2);border-radius:8px;padding:24px;margin-bottom:24px;">
+    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:8px;">What we're testing</div>
+    <p style="font-size:15px;line-height:1.7;margin-bottom:0;">Experiments 1 and 2 gave us one strong result and one complete failure using the same core signal. That gap means we do not yet understand when crowd-following works and when it does not. Experiment 3 runs three fundamentally different hypotheses simultaneously to find out. Scores update daily.</p>
+  </div>
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;" class="experiment-grid">
-
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:10px;">Model A &middot; The Crowd</div>
       <div style="font-weight:600;margin-bottom:10px;">Follow consensus</div>
@@ -516,7 +271,6 @@
       </ul>
       <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">The original signal. +99.6% in Exp 1, -66.4% in Exp 2. Can it hold up in December?</div>
     </div>
-
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:10px;">Model B &middot; The Contrarian</div>
       <div style="font-weight:600;margin-bottom:10px;">Fade consensus</div>
@@ -528,7 +282,6 @@
       </ul>
       <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">The crowd overcorrects. If Model A loses in a volatile market, does the opposite win?</div>
     </div>
-
     <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;">
       <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:10px;">Model C &middot; The Sharp Crowd</div>
       <div style="font-weight:600;margin-bottom:10px;">Follow high-volume consensus only</div>
@@ -540,7 +293,6 @@
       </ul>
       <div style="margin-top:14px;font-size:12px;color:var(--ink-2);font-style:italic;">More money in a market means more informed participants. Does the signal get cleaner?</div>
     </div>
-
   </div>
 </div>
 
@@ -592,6 +344,134 @@
       <div class="how-num">03</div>
       <div class="how-title">P&amp;L closes when the market resolves.</div>
       <div class="how-body">When a market resolves YES or NO, the trade closes automatically. Wins scale with the odds. A bold call at 70% pays less than a contrarian call at 30%. Losses are capped at $100. The goal: find systematic edge, not luck.</div>
+    </div>
+  </div>
+</div>
+
+<!-- PREVIOUS EXPERIMENTS DIVIDER -->
+<div class="section" style="padding-top:0;">
+  <div style="display:flex;align-items:center;gap:16px;margin-bottom:32px;">
+    <div style="flex:1;height:1px;background:var(--line);"></div>
+    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-muted);white-space:nowrap;">Previous Experiments</div>
+    <div style="flex:1;height:1px;background:var(--line);"></div>
+  </div>
+
+  <!-- EXPERIMENT 2 POST-MORTEM -->
+  <div style="margin-bottom:48px;" id="experiment-2">
+    <div class="section-title" style="margin-bottom:4px;">Experiment 2 &middot; October 2026 &middot; Concluded</div>
+    <div style="font-size:13px;color:var(--text-muted);margin-bottom:20px;">All three models lost. The same signal that returned +99.6% in Experiment 1 lost -66.4% in a volatile October.</div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;" class="experiment-grid">
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #7C5CBF;border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:6px;">Model D &middot; Best Result</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Sharp Crowd</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">YES &ge;75%, NO &le;25% &middot; $100 flat</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$865.00</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-13.5%</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid #1A8A6E;border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#1A8A6E;margin-bottom:6px;">Model E</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Momentum Crowd</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">65/35 gate + 3pt momentum &middot; $100 flat</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$722.66</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-27.7%</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model A2 &middot; Worst Result</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:4px;">The Crowd (Control)</div>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:16px;">Same rules as Experiment 1 &middot; $100 flat</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--red);">$336.21</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--red);margin-top:4px;">-66.4%</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:16px;">
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#7C5CBF;margin-bottom:12px;">Model D &middot; -13.5%</div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:8px;">The tighter 75/25 gate did what it was supposed to: fewer bets, limited damage. But high conviction did not equal high accuracy in October's market environment.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">Takeaway:</strong> Tighter filters slow the bleeding but do not fix the underlying signal problem when market context shifts.</p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:#1A8A6E;margin-bottom:12px;">Model E &middot; -27.7%</div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:8px;">Momentum signals were stale by the time the pipeline ran. October saw sharp intraday reversals that a once-daily pipeline cannot catch.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">Takeaway:</strong> Momentum confirmation requires near-real-time data. This is a data latency problem, not a strategy flaw.</p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Model A2 &middot; -66.4%</div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:8px;">The same exact ruleset that returned +99.6% in Experiment 1 lost 66.4% in October. The strategy did not change. The market did.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">Takeaway:</strong> A single month of strong results does not validate a strategy. Market context is everything.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIMENT 1 POST-MORTEM -->
+  <div style="margin-bottom:48px;" id="experiment-1">
+    <div class="section-title" style="margin-bottom:4px;">Experiment 1 &middot; Mar–Jun 2026 &middot; Concluded</div>
+    <div style="font-size:13px;color:var(--text-muted);margin-bottom:20px;">83 days. 600 trades. Model A won by following crowd conviction in short-duration markets.</div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:28px;" class="experiment-grid">
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--brand);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:6px;">Model A &middot; Winner</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:16px;">The Crowd</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--brand);">$1,995.94</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--green);margin-top:4px;">+99.6%</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:6px;">Model B</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:16px;">The Contrarian</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;">$1,931.37</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--green);margin-top:4px;">+93.1%</div>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--border);border-radius:8px;padding:24px;opacity:0.7;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;">Model C &middot; Inconclusive</div>
+        <div style="font-size:17px;font-weight:700;margin-bottom:16px;">The Arb</div>
+        <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;color:var(--text-muted);">$1,000.00</div>
+        <div style="font-family:var(--font-mono);font-size:14px;color:var(--text-muted);margin-top:4px;">0.0% (6 trades, all open)</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:16px;">
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--brand);margin-bottom:12px;">Model A &middot; +99.6%</div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:8px;">513 trades. 69% sports markets, where favorites at 83% average entry win 86% of the time. The math checks out. The edge is real but narrow — average win of $19.57 on a $100 bet.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">Key question for Experiment 3:</strong> Was this genuine edge, or was it June's stable market environment? The control runs again to find out.</p>
+      </div>
+      <div style="background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;">
+        <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--red);margin-bottom:12px;">Model B &middot; +93.1%</div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;margin-bottom:8px;">97% win rate sounds better than it is. At 13.9% average entry, risking $100 to win $16 every trade. Two losses wiped the gains from 12 wins each. Structural trap of fading longshots with flat sizing.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">Reborn in Experiment 3</strong> as a true contrarian: fades the crowd at both ends, not just the longshots.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPERIMENT LOG -->
+  <div>
+    <div class="section-title">Experiment Log</div>
+    <div style="border:1px solid var(--line);border-radius:8px;overflow:hidden;">
+      <div style="padding:14px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Mar 11</div>
+        <div style="font-size:13px;color:var(--text-muted);">Test 1 (single model) begins. $1,000 starting balance. 65/35 gate, flat $100/trade.</div>
+      </div>
+      <div style="padding:14px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Mar 17</div>
+        <div style="font-size:13px;color:var(--text-muted);">3-model experiment launches. Models A, B, C start at $1,000 each.</div>
+      </div>
+      <div style="padding:14px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Jun 8</div>
+        <div style="font-size:13px;color:var(--text-muted);">Experiment 1 concluded. Model A +99.6%, Model B +93.1%, Model C 0% (inconclusive).</div>
+      </div>
+      <div style="padding:14px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Oct 1</div>
+        <div style="font-size:13px;color:var(--text-muted);">Experiment 2 launches. Models A2 (control), D (75/25 gate), E (momentum). $1,000 each.</div>
+      </div>
+      <div style="padding:14px 20px;border-bottom:1px solid var(--border);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);white-space:nowrap;">Oct 31</div>
+        <div style="font-size:13px;color:var(--text-muted);">Experiment 2 concluded. All three models lost. Model D -13.5%, Model E -27.7%, Model A2 -66.4%.</div>
+      </div>
+      <div style="padding:14px 20px;background:rgba(0,119,182,.04);display:flex;gap:16px;align-items:baseline;">
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--brand);white-space:nowrap;">Dec 1</div>
+        <div style="font-size:13px;color:var(--text-muted);">Experiment 3 launches. Models A (Crowd), B (Contrarian), C (Sharp Crowd). $1,000 each. December 2026.</div>
+      </div>
     </div>
   </div>
 </div>

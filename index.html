@@ -1254,80 +1254,81 @@
 
     <div style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);">
 
-      <!-- Experiment 3 Upcoming banner -->
-      <div style="background:linear-gradient(135deg,rgba(0,119,182,.08) 0%,rgba(0,119,182,.03) 100%);border-bottom:1px solid rgba(0,119,182,.15);padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-        <div>
-          <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--brand);margin-bottom:5px;">&#9654; Experiment 3 &middot; Dec 1&ndash;31 2026 &middot; Upcoming</div>
-          <div style="font-size:18px;font-weight:700;line-height:1.2;">Three models. Fresh $1,000 each. Who wins December?</div>
-          <div style="font-size:13px;color:var(--ink-2);margin-top:4px;">Model A (The Crowd) vs. Model B (The Contrarian) vs. Model C (The Sharp Crowd)</div>
-        </div>
-        <div id="exp3-countdown" style="text-align:right;">
-          <div style="font-family:var(--font-mono);font-size:28px;font-weight:700;line-height:1;color:var(--brand);">--</div>
-          <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-top:2px;">days until launch</div>
-        </div>
+      <!-- Experiment 3 Live header -->
+      <div style="background:linear-gradient(135deg,rgba(0,119,182,.08) 0%,rgba(0,119,182,.03) 100%);border-bottom:1px solid rgba(0,119,182,.15);padding:16px 24px;">
+        <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--yes);margin-bottom:5px;">&#9679; Experiment 3 &middot; Dec 2026 &middot; Live Now</div>
+        <div style="font-size:18px;font-weight:700;line-height:1.2;">Three models. $1,000 each. Running live all December.</div>
+        <div style="font-size:13px;color:var(--ink-2);margin-top:4px;">Scores update daily. <a href="portfolio.html" style="color:var(--brand);">Full ledger &#8599;</a></div>
       </div>
 
-      <!-- Experiment 2 Results -->
-      <div style="padding:14px 20px 10px;border-bottom:1px solid var(--line);">
-        <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px;">Experiment 2 &middot; Oct 2026 &middot; Concluded</div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;">
+      <!-- Experiment 3 Live scoreboard -->
+      <div style="padding:16px 20px;border-bottom:1px solid var(--line);">
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;" id="idx-exp3-grid">
 
-          <div style="padding:0 16px 10px 0;border-right:1px solid var(--line);">
-            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px;">Model D &middot; Sharp Crowd</div>
-            <div style="font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--ink);">$865.00</div>
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--no);margin-top:1px;">-13.5%</div>
+          <div style="padding:0 16px 4px 0;border-right:1px solid var(--line);">
+            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--brand);margin-bottom:4px;">A &middot; The Crowd</div>
+            <div style="font-family:var(--font-mono);font-size:20px;font-weight:700;" id="idx-exp3a-bal">$1,000.00</div>
+            <div style="font-family:var(--font-mono);font-size:12px;margin-top:2px;" id="idx-exp3a-ytd">+0.0%</div>
+            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-top:4px;" id="idx-exp3a-rec">0&ndash;0</div>
           </div>
 
-          <div style="padding:0 16px 10px;border-right:1px solid var(--line);">
-            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px;">Model E &middot; Momentum</div>
-            <div style="font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--ink);">$722.66</div>
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--no);margin-top:1px;">-27.7%</div>
+          <div style="padding:0 16px 4px;border-right:1px solid var(--line);">
+            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--no);margin-bottom:4px;">B &middot; The Contrarian</div>
+            <div style="font-family:var(--font-mono);font-size:20px;font-weight:700;" id="idx-exp3b-bal">$1,000.00</div>
+            <div style="font-family:var(--font-mono);font-size:12px;margin-top:2px;" id="idx-exp3b-ytd">+0.0%</div>
+            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-top:4px;" id="idx-exp3b-rec">0&ndash;0</div>
           </div>
 
-          <div style="padding:0 0 10px 16px;">
-            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px;">Model A2 &middot; Crowd</div>
-            <div style="font-family:var(--font-mono);font-size:16px;font-weight:700;color:var(--ink);">$336.21</div>
-            <div style="font-family:var(--font-mono);font-size:11px;color:var(--no);margin-top:1px;">-66.4%</div>
+          <div style="padding:0 0 4px 16px;">
+            <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:#7C5CBF;margin-bottom:4px;">C &middot; Sharp Crowd</div>
+            <div style="font-family:var(--font-mono);font-size:20px;font-weight:700;" id="idx-exp3c-bal">$1,000.00</div>
+            <div style="font-family:var(--font-mono);font-size:12px;margin-top:2px;" id="idx-exp3c-ytd">+0.0%</div>
+            <div style="font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-top:4px;" id="idx-exp3c-rec">0&ndash;0</div>
           </div>
 
         </div>
       </div>
 
-      <!-- Experiment 1 Winner -->
-      <div class="pw-feature-panel" style="padding:16px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid rgba(58,43,212,.15);">
-        <div>
-          <div class="pw-eyebrow" style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:5px;">&#127942; Experiment 1 &middot; 83 Days &middot; Winner</div>
-          <div class="pw-title" style="font-size:17px;font-weight:700;line-height:1.2;">Model A. The Crowd &mdash; +99.6%</div>
-          <div class="pw-sub" style="font-size:12px;margin-top:3px;">$1,000 &#8594; $1,995.94 &middot; 448 trades &middot; 383&ndash;65</div>
-        </div>
-        <a href="portfolio.html" style="font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:inherit;text-decoration:none;white-space:nowrap;opacity:0.7;">Post-Mortem &#8599;</a>
+      <!-- Archive row: Exp 1 + Exp 2 condensed -->
+      <div style="padding:10px 20px;border-bottom:1px solid var(--line);display:flex;gap:24px;flex-wrap:wrap;align-items:center;">
+        <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:var(--ink-3);">Previous</div>
+        <div style="font-size:12px;color:var(--ink-3);">Exp 2 Oct 2026 &middot; All 3 models lost (best: D -13.5%)</div>
+        <div style="font-size:12px;color:var(--ink-3);">Exp 1 Jun 2026 &middot; Model A won +99.6%</div>
+        <a href="portfolio.html#experiment-2" style="font-family:var(--font-mono);font-size:10px;color:var(--ink-3);text-transform:uppercase;letter-spacing:0.1em;white-space:nowrap;">Post-mortems &#8599;</a>
       </div>
 
       <!-- CTA row -->
       <div style="padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;">
         <div style="font-size:12px;color:var(--ink-3);">Simulated paper trades only. No real money.</div>
-        <a href="portfolio.html" style="font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--brand);text-decoration:none;white-space:nowrap;">Full methodology &#8599;</a>
+        <a href="portfolio.html" style="font-family:var(--font-mono);font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--brand);text-decoration:none;white-space:nowrap;">Full ledger &#8599;</a>
       </div>
 
     </div>
   </section>
 
   <script>
-    // Dec 1 countdown for portfolio widget
+    // Populate Exp 3 live scoreboard on index from markets.json
     (function() {
-      var launch = new Date('2026-12-01T06:00:00-06:00');
-      var el = document.getElementById('exp3-countdown');
-      if (!el) return;
-      var diff = Math.ceil((launch - Date.now()) / 86400000);
-      if (diff > 0) {
-        el.querySelector('div').textContent = diff;
-      } else if (diff === 0) {
-        el.querySelector('div').textContent = 'TODAY';
-        el.querySelectorAll('div')[1].textContent = 'experiment live';
-      } else {
-        el.querySelector('div').textContent = 'LIVE';
-        el.querySelectorAll('div')[1].textContent = 'experiment running';
-      }
+      var MARKETS_URL = 'data/markets.json';
+      function fmtBal(n) { return '$' + n.toLocaleString('en-US', {minimumFractionDigits:2,maximumFractionDigits:2}); }
+      function fmtYtd(n) { return (n >= 0 ? '+' : '') + n.toFixed(1) + '%'; }
+      fetch(MARKETS_URL).then(function(r){ return r.json(); }).then(function(d) {
+        var ps = d.portfolio_summary || {};
+        [['a','idx-exp3a'],['b','idx-exp3b'],['c','idx-exp3c']].forEach(function(pair) {
+          var key = 'exp3_' + pair[0];
+          var pfx = pair[1];
+          var v = ps[key];
+          if (!v) return;
+          var bal = v.current_balance != null ? v.current_balance : 1000;
+          var ytd = v.ytd_return_pct != null ? v.ytd_return_pct : 0;
+          var balEl = document.getElementById(pfx + '-bal');
+          var ytdEl = document.getElementById(pfx + '-ytd');
+          var recEl = document.getElementById(pfx + '-rec');
+          if (balEl) { balEl.textContent = fmtBal(bal); balEl.style.color = bal >= 1000 ? 'var(--yes)' : 'var(--no)'; }
+          if (ytdEl) { ytdEl.textContent = fmtYtd(ytd); ytdEl.style.color = ytd >= 0 ? 'var(--yes)' : 'var(--no)'; }
+          if (recEl) recEl.textContent = (v.win_count||0) + '–' + (v.loss_count||0) + ' W–L';
+        });
+      }).catch(function(){});
     })();
   </script>
 
