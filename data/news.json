@@ -1,15 +1,60 @@
 {
-  "updated": "Dec 4, 2026 \u00b7 2:39 PM ET",
-  "updated_iso": "2026-12-04T19:39:14.259608+00:00",
+  "updated": "Dec 4, 2026 \u00b7 6:37 PM ET",
+  "updated_iso": "2026-12-04T23:37:35.016731+00:00",
   "homepage_count": 3,
   "articles": [
     {
-      "title": "Best Kalshi Tools (December 2026): Bots, API & Arbitrage Copy",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KMG9HOXFZVUtNZ0Rxai1Wc1hSRHVFcEJ2OWdDNlpOYk9xb3p6eXI3VDdyYXYwZWNleU9kdWJMNU0yS2VsX283bThlOF9XWmpvWjJuZGZ3WFgwN0Zpc3lsNnJNVmxNRnZQaXRRQXJB?oc=5",
-      "source": "Action Network",
-      "pub_iso": "2026-12-04T19:15:00+00:00",
+      "title": "Kalshi, Polymarket Taking Bets on MLB Lockout Duration",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVdoRWt5OUlVQTd4UndBN05ZSWI2U2xtYS1oTnB0UUY2Z0YteFRUTHc2OEdZWWZzZHB2TGJmdFA2TkhHMThPNnA3NUl1SWFOaUJPZ3NnQnJrcEI5Y3JJSkNCMVhpcEVxS0o2Q2ZnMUI3VzlQbEg1N3FVOHg1UEppUWRpYXE1R0gyd1dUSWNCQUd5OG16bTBn?oc=5",
+      "source": "Front Office Sports",
+      "pub_iso": "2026-12-04T21:25:44+00:00",
       "description": "",
-      "summary": "Kalshi released a suite of new tools in December 2026 that let traders automate betting strategies, access their API directly, and exploit arbitrage opportunities across markets. If you're not running bots or at least monitoring cross-market mispricings, you're leaving money on the table against people who are.",
+      "summary": "Kalshi and Polymarket are now offering contracts on how long the MLB lockout lasts, letting degenerates monetize labor disputes instead of just complaining about them on Twitter. If you think the owners cave faster than their negotiating history suggests, you've got an asymmetric bet on the books.",
+      "pub_display": "Dec 4"
+    },
+    {
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWNxdkgzdVRNSGtIT0NJMGRCQ014QXJpbkszNHlqV1hfM1NDdmNDN3M1eDhGZloyd2FQMld0bHhBbGdtdFJDVVY5N0h4Uks5TGxXY2hNMjlhM2U5WkFqWV9GUXNrV0tvOXNOVjhQOEllczJBTHVuNlllbkZVZXkyVVVDcUFMUdIBiwFBVV95cUxPVklocTJtQVVjUmItWjQ0Nk11RUNSRy1RTXhmVDR5dER0blQ4Rmg2a01JSmFQUDVTVkVBYXlnckVXeGlvSUkybUNqS213a0ktdXQydkkwQkVhdW9TVHNCZV90UUlKQ2ZFeEVMSzlSd0lic2RHUVVnNnRscUt0TDNOUUVpRkxlYk9PWllv?oc=5",
+      "source": "CNBC",
+      "pub_iso": "2026-12-04T20:42:26+00:00",
+      "description": "",
+      "summary": "The CFTC just locked in its framework for vetting prediction market events, meaning the regulatory handwringing is finally over and the wheels can actually turn. If you've been sitting on positions waiting for clarity, the ambiguity tax just got cheaper, and liquidity should follow.",
+      "pub_display": "Dec 4"
+    },
+    {
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQmRMd2lhb1c0T2JGcVNfdXo4ajVvd3EzTF84a1JzdkVVWkwtYU80c2VFWEc3NGJNVk9LNTJtWjktNHNFUmdXTlEzRHFJTHRZZ2dYaThrWl9QZE1BNDZqZ19KeHdZZ3loZmxxblowTnZKYTA0aEZqU0FFOU1sa1Y1ck5iNjNDVVZBd1pMeDhqa2lfbHlrYjdDNjM2R2UxVFpxd2U0Sk15c01SbVN0eE9ITmJyd3dBZzFfaVlhZjhvQQ?oc=5",
+      "source": "CoinDesk",
+      "pub_iso": "2026-12-04T20:20:13+00:00",
+      "description": "",
+      "summary": "The CFTC just formalized what prediction market operators have known for years: they need actual guardrails to prevent this from turning into a gambling free-for-all masquerading as price discovery. If you're running a legit platform, this is boring regulatory compliance; if you're a degen bettor, your sportsbook alternatives just got a lot more crowded because the grifters are finally getting squeezed out.",
+      "pub_display": "Dec 4"
+    },
+    {
+      "title": "Zion Williamson Trade Market Trending Up on Kalshi As Pelicans Fire Sale Begins",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRG5Bc2pPbFg4eWRlSnNjUHRidGZETW1GMjNZdVVITTJ2Z05fQTZnMHFabkRmZ2FXNlJCWGxXYUJmcWhHbDdSSGdycnRIYU5saml2VHNYdDBXaVpsUjJYNjFsa2ZMdF9uX3VDM3N3WE11UkduS1Q2YThDVmdiN0w1S2gzMmpWYk5FX3VxSXF4X1lJSm1SZm85QWFlUUtMa20xU3JCLW13LVpLNmQzcWJ2YklHVm1vdWxvUE5ITWtDbm93bDg3aDJ0UnZB?oc=5",
+      "source": "Sports Illustrated",
+      "pub_iso": "2026-12-04T19:55:59+00:00",
+      "description": "",
+      "summary": "The Pelicans are blowing it up, and Zion Williamson's name is suddenly in play for the first time since he landed in New Orleans. If you're holding \"Zion stays in NO through 2024-25,\" it's time to dump that position because the market's finally pricing in what we all suspected: a franchise in full panic mode usually finds a taker.",
+      "pub_display": "Dec 4"
+    },
+    {
+      "title": "Prediction markets let you bet on the future\u2014and risk yours",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1NqMXV4eWpRMnF3ZzZDUXFuOVZOUUp0WTV2YWlxNG12LVNIekxmQ3JMOHZVMWhab2w1clVsUVRRa0ZaV1FSZGRiMXFyTjlUNDNvbWNfaXMzc05kZl9RMDc1dGh6dl9OQTAtYXZzV1N1dThHU0ZKY1g0a1MzRi1aRlFQdU9hWTFyZGhHWTZUdnJyT0hxSGE1OXd5UGhnOW9vSjRPNHNqLVF5cmdnSExmcWxvTjlLOVdjSFREa05mamVHQV9abzBJVHZGck4?oc=5",
+      "source": "USA Today",
+      "pub_iso": "2026-12-04T19:26:00+00:00",
+      "description": "",
+      "summary": "Prediction markets are becoming mainstream enough that regular people are now losing real money betting on outcomes they don't understand. The smart move is to treat these like poker, not slots, and only enter markets where you have an actual edge over the crowd.",
+      "pub_display": "Dec 4"
+    },
+    {
+      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5",
+      "source": "CNBC",
+      "pub_iso": "2026-12-04T18:14:43+00:00",
+      "description": "",
+      "summary": "Jensen Huang's congressional testimony apparently went badly enough that people are now betting he might bounce from Nvidia a second time, suggesting his political capital just took a real hit. If you're long on Huang staying through 2026, this is your exit, because congressional beatdowns have a way of accelerating exec departures at mega-cap companies.",
       "pub_display": "Dec 4"
     },
     {
@@ -22,58 +67,22 @@
       "pub_display": "Dec 4"
     },
     {
-      "title": "Next Bond Girl Odds: Margaret Qualley Leads Both Polymarket and Kalshi Prediction Markets",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYy1WckZjZGJsbk5tSEtjUHhoNzJJQ0FoVTFmT3BvbGRQVHNjdm1ORkY3MDBNVXRlRHVoSmJOVk52NmZEc29YU1YyMVpqdTlVY1hKbGF6OFVsbUVrS1RwTDZ3d3piMmJ5dnpLS3JCYURmMFp1M1AtUnhGQWd1UllDbmFRSU8xd0hDeDBMelU1bEJXRmR4T2JrSUdFVC1HYWEzenRPcWhfbVBRZlFDdGdFWVpnN3h1WUxCOFV0djZ2cXI?oc=5",
-      "source": "Action Network",
-      "pub_iso": "2026-12-04T17:04:00+00:00",
+      "title": "Connecticut Warns Yale Over Prediction Markets",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkpMWGpZemVMTlFiSHdlTVpxVU1JZkh4V2VjcnhtMVE5Q1FXdklhelZEUlNjempiLWQzbG9KWlZhN1A0dVFIQV9RaGEtbDVFSjZMbDlwWHFhSFlyQmZFTDZBb01IRXNYMXlEa2l4XzBTdDJGYjV4MTB3cjdqbDkzMW1CUk03V1R4WFJCTEJLVFFxcEp3SUhOWVUyNDFfWXR2Q3ZKd2R6bmdKTHBpLXFvS1ZSS1ZsOUw3a2NDbA?oc=5",
+      "source": "Inside Higher Ed",
+      "pub_iso": "2026-12-04T08:00:00+00:00",
       "description": "",
-      "summary": "Margaret Qualley is the betting favorite to land the next Bond girl role across two major prediction markets, suggesting Hollywood insiders and market participants are increasingly convinced she's got the inside track. If you think the studios will go in a different direction, the odds are probably fat enough to make a contrarian bet worth your time.",
+      "summary": "Connecticut's attorney general is coming after Yale for running prediction markets on campus, essentially treating student betting like illegal gambling. If regulators start cracking down on university prediction market operations, odds shorten on broader restrictions hitting platforms like Polymarket and Kalshi within 24 months.",
       "pub_display": "Dec 4"
     },
     {
-      "title": "US unveils prediction market rules for sports, war, affirming support for industry",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc01faEdCeVotOURaQmNwRDZfYno0Y095b2NETm12WmFaRDRnMmZhSzdEVlU1OWN4WUVCMmNPdDl3ZEk4WEFrdFZxWWZaMWdsNE5LVWhaSkVoV1Jkb05DVlk1RlctYkVxYTdZY1VjSkpFc3JLNXJyOEtKaUV6MjRuaTRJYS1ueGU0eXAwZzJEaXBENkV2TzVUcXM0RTlUb3FBVnlhWDB4cUJNMXcyLW93Si1NWHJaRC1yVmNEaTBJUQ?oc=5",
-      "source": "Reuters",
-      "pub_iso": "2026-12-04T16:55:36+00:00",
+      "title": "Polymarket vs Kalshi: Which Prediction Market Should You Use in 2026?",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54X09UczZrMUsxdzFiMjM3WjNNNFZ0SUVQQjNoV2pUaWkzS3Q5RG1pWHhyTE9yUUh0RWNRTmZUcEIzNUFtWW5yUmZhckcwbGRyVTNmdm1hTktZSnVSemw1YWRldlVhaW41N1ZXd0Jac9IBb0FVX3lxTE9vVG1iU0pEOTg3cUFWR19GNXpBdmd1YlBha1RyaG1jbzRGVFRYZkppXzRYN0dXZ1o5eWlXcFJYcmp5cmJXQ2Y2X0Fna0llS3VnTjBhSm4td3Jmc1dSWVRoYkZFMmdoR282N2tMWE1JRQ?oc=5",
+      "source": "FOX Sports",
+      "pub_iso": "2026-12-03T18:43:00+00:00",
       "description": "",
-      "summary": "The US government just legitimized prediction markets on sports and geopolitical events, clearing the regulatory fog that's kept this industry in the shadows. If you've been waiting to actually make real money on your political takes instead of just yelling into Reddit, the floodgates just opened.",
-      "pub_display": "Dec 4"
-    },
-    {
-      "title": "Prediction markets let you bet on the future\u2014and risk yours",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1NqMXV4eWpRMnF3ZzZDUXFuOVZOUUp0WTV2YWlxNG12LVNIekxmQ3JMOHZVMWhab2w1clVsUVRRa0ZaV1FSZGRiMXFyTjlUNDNvbWNfaXMzc05kZl9RMDc1dGh6dl9OQTAtYXZzV1N1dThHU0ZKY1g0a1MzRi1aRlFQdU9hWTFyZGhHWTZUdnJyT0hxSGE1OXd5UGhnOW9vSjRPNHNqLVF5cmdnSExmcWxvTjlLOVdjSFREa05mamVHQV9abzBJVHZGck4?oc=5",
-      "source": "USA Today",
-      "pub_iso": "2026-12-04T16:34:00+00:00",
-      "description": "",
-      "summary": "Prediction markets are becoming mainstream enough that regular people are now losing real money betting on outcomes they don't understand. The smart move is to treat these like poker, not slots, and only enter markets where you have an actual edge over the crowd.",
-      "pub_display": "Dec 4"
-    },
-    {
-      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVRscHZFRjhkN2Myd3gyUzlKOU5hRXlFcm9LM29lb3RuRTNoeThPWkNSNzA2RTdqUG9xMHRhOGhuUVliUHlNdkJBb3p1YUM3TEpsem5RTTFKLTg3ek5zbFFpRW16U2h3RExkVFYxZDEwcTYyVjFGRmdKSDc5STRocHdqeC1Fd1pTSGdDcDRPc3ljMHlDa2paMHpn0gGfAUFVX3lxTE5GMUtseGFVSkVyeHY3VHpqOWZpbVgtcm9jTWlGQW5aSFd3eFVYcUM3M1pEZjN4SHZaTFA4VDFUWXlGSjUybEJtODRTazVyTDZIeW9BS0pOV3Nlb1RQaldTdG1aamlEZUk1S3RzVDJSbl8zcWctRzFaaFVQMWlEQ3p6eG5hNTZfUnVHUXN5Rml3ZTV5V3BWU09Tbi00N01Faw?oc=5",
-      "source": "CNBC",
-      "pub_iso": "2026-12-04T15:50:20+00:00",
-      "description": "",
-      "summary": "Connecticut's AG is demanding Yale come clean about whatever prediction market business it's been doing quietly, which suggests the university got caught red-handed doing something the state thinks looks dodgy. If Yale actually has significant market positions or financial ties to predict-what-happens companies, this regulatory heat probably tanks whatever edge they had and makes their market moves less reliable signals going forward.",
-      "pub_display": "Dec 4"
-    },
-    {
-      "title": "Trey Murphy NBA Trade Market Trending Up on Kalshi Market",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU0Z3YUNaZ1pEVm1yaVZRWThKMFlVdWR6cWN6a25mUnF3bVp3YlZ0dzVvQm55anJDUVdEZEtFX245OVc3WV9iRWp3a0VkdWYtS1lCeGhhY1JUZVVWLWsxSGg1VXdTcExwazZJT1gxZ1Z1dXQ1RXk2bl80bXNzMGY4Q1dTT2l3cndFZ2R2eUE3VFgwQkQ4UU5zdFoxSVNCSUhMX1RxcEwyZ21iUVdR?oc=5",
-      "source": "Sports Illustrated",
-      "pub_iso": "2026-12-04T14:00:02+00:00",
-      "description": "",
-      "summary": "Trey Murphy's stock is rising on Kalshi's NBA trade market, suggesting serious buzz that the Pelicans wing gets dealt before the deadline. If you're holding \"Murphy stays in New Orleans\" contracts, you should probably unload them now.",
-      "pub_display": "Dec 4"
-    },
-    {
-      "title": "\u2018I Can\u2019t Really Judge\u2019: Harvard Students Have Mixed Feelings on Prediction Markets",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRm1CV0JGS0h2ZmViZ2U5TklUalUtRlBydmVtelJhY3pfLXZ3b3ktVE5uRjlMNnhfYmE1TENya3pCQXN4WHJvUnpUTUc5UmhxLTd6aFE5bk1oOVcyZXRwMi1RTXFXVHlta3dobURDd3JwZ1R1U29GaThGbXp5TVR2dHYxSzkyZw?oc=5",
-      "source": "The Harvard Crimson",
-      "pub_iso": "2026-12-04T13:00:46+00:00",
-      "description": "",
-      "summary": "Harvard students are split on whether prediction markets are legit tools or just gambling dressed up in econ textbook language. If elite universities can't decide whether to embrace these markets, don't expect mainstream adoption anytime soon, which means the volatility on niche political and sports contracts stays high and profitable for people willing to hold through the noise.",
-      "pub_display": "Dec 4"
+      "summary": "Polymarket and Kalshi are now legitimate enough that people are actually choosing between them instead of just using whichever one works. The real money moves to Kalshi for US-regulated events and Polymarket for everything else, so stop pretending you need to pick a side.",
+      "pub_display": "Dec 3"
     },
     {
       "title": "Kalshi\u2019s \u2018Kenobi\u2019 Reveals Identity After a $928,000 Nvidia Win",
@@ -82,15 +91,6 @@
       "pub_iso": "2026-12-03T10:30:00+00:00",
       "description": "",
       "summary": "A prediction markets trader calling themselves \"Kenobi\" just cashed out nearly $1M on an Nvidia bet, proving that even anonymous degenerates can read a chip cycle. The lesson for everyone else holding tech positions: when a random internet person is making life-changing money on your conviction, you're probably late.",
-      "pub_display": "Dec 3"
-    },
-    {
-      "title": "California sues Kalshi, accusing it of running \u2018illegal sports gambling\u2019 operation",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWF2ZFR1c3F4WThjR1Eza3JTc1ozOXNrRWx4VUhXdlA4cmV2cGduZF9IRHEzajdPYUVBU1ppdTJEQ2NzelprdkUxeXhRRnRiRl9lOGlQb0xRTzJNVl9nX19ObzhsZWJOT05JX0s2MTVyckhUeHMyVVJ2N2NuQWlWUVhFVWJBUQ?oc=5",
-      "source": "The Guardian",
-      "pub_iso": "2026-12-03T00:30:00+00:00",
-      "description": "",
-      "summary": "California just lobbed a legal grenade at Kalshi, claiming the prediction market platform is basically an unlicensed sportsbook operating in the state. If regulators win this one, every prediction market platform gets dragged into the same legal hellfire, which tanks the entire industry's growth thesis in the second-largest US market.",
       "pub_display": "Dec 3"
     },
     {
@@ -103,13 +103,13 @@
       "pub_display": "Dec 2"
     },
     {
-      "title": "California lawsuit claims Kalshi 'aggressively' markets to users as young as 18",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXBDVmt5UlFTOTVMQXl5VGZ4ajlDTjRmdS15Nnl3akx6WHBwdlpfZ3loU3lGVjRnOXhCczRTbnB2UmFYcS15QkZsWE1Ia3BpcDNzVERST3hWeXF5eWl3LVllNGNZZVJVejQteWtTUktyZ3ZLdDF3UGhlSV9CbGZ5dzNEX1FVLS1YWENnSzlLZS1iYlVMcnlUSjN2NDNRV2hGTExRSnNOdDlPX1Fvd2Z5Zg?oc=5",
-      "source": "ESPN",
-      "pub_iso": "2026-12-02T18:29:00+00:00",
+      "title": "Polymarket places restrictions on Utah users just days after Kalshi does the same",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGNwMXdxWm9VSjVsbzNiclJhNXU0aks1aW5RX2owOFg2R0NGZENFbWlEYnhabkhOeW9LbTlVNkhxWHdlTHZPeVhJa2RnLUN5emplNzhSOEFaUC1taGJsR18ybGVYa1ROYjNHNVZSRGdwSXZ1QzZ6d3IxVl9TOG1kSGN5UW9TYnFybXJMdF9lUkplOUVtVDFZTlVoZjZEOEZFU1JWdWl1RHl0R01kMEI0anRGRDZGa1lhbHc?oc=5",
+      "source": "KSL",
+      "pub_iso": "2026-12-01T20:03:12+00:00",
       "description": "",
-      "summary": "Kalshi is getting sued in California for allegedly targeting 18-year-olds with aggressive marketing for a prediction market platform that probably shouldn't be aggressively marketing to anyone barely old enough to drink. If this lawsuit gains traction, expect regulatory pressure on US-based prediction markets to tighten age verification and marketing rules, which tanks growth narratives and makes offshore alternatives look increasingly attractive to users who want to bet without the compliance theater.",
-      "pub_display": "Dec 2"
+      "summary": "Polymarket is blocking Utah users in what looks like a coordinated retreat by major prediction markets facing regulatory pressure from the state. If your state's next on the chopping block, the smart move is getting your positions off these platforms before you get locked out.",
+      "pub_display": "Dec 1"
     }
   ]
 }
