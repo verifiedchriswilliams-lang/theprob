@@ -15760,7 +15760,7 @@
       "ytd_return_pct": 0.0,
       "win_count": 0,
       "loss_count": 0,
-      "open_count": 5,
+      "open_count": 6,
       "last_updated": "2026-12-05",
       "trades": [
         {
@@ -15884,6 +15884,24 @@
           "entry_date": "2026-12-05",
           "end_date_raw": "2026-12-07T02:30:00Z",
           "end_date": "Dec 7",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "a5e3a276",
+          "market_id": "government-shutdown-by-december-12",
+          "question": "Government shutdown by December 12?",
+          "url": "https://polymarket.com/event/government-shutdown-by",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 21.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-05",
+          "end_date_raw": "2026-12-13T04:59:00Z",
+          "end_date": "Dec 13",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
