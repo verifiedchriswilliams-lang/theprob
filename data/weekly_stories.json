@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2tZZEgwd2VVajdnUldxSnc1amE2c0Q3SFFLMzRfaDZKQ2JCbWJyQ3pmVkkzQy1pX1ZON0pGTG0tdzVvejZfMTBjVmlWY2laZy05WE5tVms5SFpFT01fU1I5MWxqWUJJLTZmMlJSMlJ1SUdzODF1QldCRkFfOWY3X3N1VkcxcU9tQ09MOEd3?oc=5",
-    "title": "Life's a Bet: The Rise of Prediction Markets",
-    "source": "The Cornell Daily Sun",
-    "summary": "Prediction markets are going mainstream as people realize betting on outcomes beats guessing about them. If you're not already trading where the smart money congregates, you're just making confident wrong calls at a bar instead of getting paid for them.",
-    "pub_iso": "2026-12-03T13:07:52+00:00",
-    "pub_display": "Dec 3"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlhQUlloVGJ1Ql9XSG9fUTJISktNWTBnTFFqZUtZYVdnbHBRNXFES210MlVxMkZzUGxxR0F0X2RMYnp1YnZKODdNZ3dCXzN3VzFpcmpKRzdwY2lpS3paQjJvQThvYUZEcmFRSGVSci1OdnBGeE5Dc0tyNFB3bVU0eFk5VmZpZHRRcXc1bFQwenU0bXJ4YjBtU0ltMDVIUENFTkdkS1lpS29OM2J5OTQ5YnVOdUJhUWZ3dkVyV1hoaC00d2s?oc=5",
     "title": "Polymarket Odds Today: TIME Person of the Year, Chiefs-Rams",
     "source": "RG.org",
@@ -398,5 +390,13 @@
     "summary": "A US regulator is quietly trying to ban prediction market bets it deems harmful to the public, which probably means anything too profitable or politically inconvenient. If they succeed, you're shorting the entire category, so exit your leveraged long positions and wait to buy the panic.",
     "pub_iso": "2026-12-04T17:50:00+00:00",
     "pub_display": "Dec 4"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSUFuM3ZwaHlmNHFGSl82R3VYd2tJVEM2bXgtalJBcHlDRkdHWlNKd0xpSXVJaHlLT1VjcDUta092QldkMGhXLTl4bnc5eUpyNjVETGtZTTE3ajkzVF9WaW8xYVFxLVdDdzNQdUFla25VcTZKVi12eDBKV0VDYVNyeVFwX2JpckY5R2hPVUtvU0xDWS1ZRDQ0ZGh3?oc=5",
+    "title": "Prediction markets face growing legal fight as states challenge sports contracts",
+    "source": "Washington Examiner",
+    "summary": "Prediction market platforms are getting sued by states over sports betting contracts, threatening the legal framework that lets them operate in the first place. If states win these cases, odds on prediction market stocks like Polymarket's parent company crater, so shorting them before ruling clarity shows up is the smarter play.",
+    "pub_iso": "2026-12-05T11:00:00+00:00",
+    "pub_display": "Dec 5"
   }
 ]
