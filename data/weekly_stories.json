@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDVLa1FGMWVIUzRlSlU1WFJSeFBrWHFMdEgyWUJFTVMwYi1aeHp3OXdEYjNmQTRUc3R4QVM1QmpQd001eDlyby14elNVMUtFcmJHbmFQLTI1MXVLN0dKeThCUXkxVEhwOWpJOU82aVp5VFkxS1pHUmFBa2dfZXIxRzdMLXMtOEtmYzlqdkYzX09UM3U0a0FwN0xHSEpGRzctUGcySEZzbXU1NkEwamdGOGtFTjVoTVJFcGVQWFl3MkpPYUpBUUdIVHp4RXc0ZVVRZE5Ca0RVa0ROZ3VnaGYybEhEQXR3UElpMVpB?oc=5",
-    "title": "Kalshi wants to use Michigan's problem gambler self-exclusion lists",
-    "source": "The Detroit News",
-    "summary": "Kalshi is trying to tap Michigan's self-exclusion registry to verify gamblers have opted out of betting, which would let the prediction market operate legally in a state that's otherwise hostile to online wagering. If this works, it's a playbook for cracking other states, which means Kalshi's regulatory moat just got wider and the company's valuation probably deserves to move up.",
-    "pub_iso": "2026-12-01T00:00:00+00:00",
-    "pub_display": "Dec 1"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjhrUkg3bFphWnNvNjZCY2VONHdGR1dxb3ZwQy1DZFZtTDUyMWJHbzlMS2JieGpyVHJNdFNjMGdzSDRoZmFGZXhCM3BVWGt5X2hrbHI3MGltOE5lZUxCTHR6Y3gxS2t1XzNXaktUaWdkd05oY3B1c2NFM1RLLVdpaUF0M0tIN293dWdSbWVSWGc4NjdYWllMQg?oc=5",
     "title": "How long could MLB lockout last? Here\u2019s what a prediction market says - The Athletic",
     "source": "The New York Times",
@@ -398,5 +390,13 @@
     "summary": "Polymarket and Kalshi are now legitimate enough that people are actually choosing between them instead of just using whichever one works. The real money moves to Kalshi for US-regulated events and Polymarket for everything else, so stop pretending you need to pick a side.",
     "pub_iso": "2026-12-03T18:43:00+00:00",
     "pub_display": "Dec 3"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83Y0dnMm03dDFvQlBYa0REX0IwemMwV0pIcFhMejFOd0Q1WXdraGthVy02YlAySHBLTXR1SlFwX0trTDBfWm4ycWh3bzEtYzZhZHVWcmlpNzlvUldKc2YwSmFmZTJPMGREQzN6UllR?oc=5",
+    "title": "New Yorkers under 21 barred from betting on sports through Kalshi as state lawsuit proceeds",
+    "source": "amNewYork",
+    "summary": "New York just blocked anyone under 21 from betting on sports through Kalshi while the state sues to shut down the platform entirely, effectively nuking the exchange's largest retail market. If Kalshi loses this fight, you're looking at a massive haircut on any YES positions betting the platform survives as a major player.",
+    "pub_iso": "2026-12-02T18:35:13+00:00",
+    "pub_display": "Dec 2"
   }
 ]
