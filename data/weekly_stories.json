@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQlhQUlloVGJ1Ql9XSG9fUTJISktNWTBnTFFqZUtZYVdnbHBRNXFES210MlVxMkZzUGxxR0F0X2RMYnp1YnZKODdNZ3dCXzN3VzFpcmpKRzdwY2lpS3paQjJvQThvYUZEcmFRSGVSci1OdnBGeE5Dc0tyNFB3bVU0eFk5VmZpZHRRcXc1bFQwenU0bXJ4YjBtU0ltMDVIUENFTkdkS1lpS29OM2J5OTQ5YnVOdUJhUWZ3dkVyV1hoaC00d2s?oc=5",
-    "title": "Polymarket Odds Today: TIME Person of the Year, Chiefs-Rams",
-    "source": "RG.org",
-    "summary": "The betting markets are pricing TIME's Person of the Year award and the Chiefs-Rams game, two events that couldn't be more different in their predictability. Skip the Person of the Year noise, but the Chiefs-Rams line is worth a look if the public's overweighting the Vegas point spread versus what these teams actually do on the field.",
-    "pub_iso": "2026-12-03T12:04:19+00:00",
-    "pub_display": "Dec 3"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZjE1VUx5U3pKNnRLNlVTbFN1TVhzS1IyYmJSUGtoZmRqcXYtY01BSFAxV19FT25RVUEtRFlBSm51M1l3TmI5bEg0cnJBRlYtblI0a3BOaWZHaGctSkd5MF9MYlpWWFRSSjNGVnJNTTdfQUN1LUI4NTRUbXZPTFkxLUtaX05KRENuaFJERnloUnNvYmV6cTNWYjUtQkhoZ2JiRHZhLVdldXQzdERmY2tnM3ZwMF9xaFp2S0xQNHFCU0RiSWV0MzVkUnBhVmVnUHlUYW04RkJ0OGJWUDdxRVZPUmREeTJ2UjQ3VlN4R3BUcmY3WHdsV3R5MHhKM1NkdVVMVUNz?oc=5",
     "title": "In defense of prediction markets: Opinion column by Charles Sauer",
     "source": "Tioga Publishing",
@@ -398,5 +390,13 @@
     "summary": "Prediction market platforms are getting sued by states over sports betting contracts, threatening the legal framework that lets them operate in the first place. If states win these cases, odds on prediction market stocks like Polymarket's parent company crater, so shorting them before ruling clarity shows up is the smarter play.",
     "pub_iso": "2026-12-05T11:00:00+00:00",
     "pub_display": "Dec 5"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTk1TN3NtZ2V6dl84VDJPR0tMejVOQ0I1T3FUUlIybmlKNEdLRG5QYm9xbWFxVXRkZ0N3UHJOSzBzSkJ6M21KeGFTU3pManRBd0hDLWRkRmpjMk0zM0hIMXNZaFBNTzdvU2lCazhtdVV6aFB6UVVBcGRnbkVYZWs5Mmg5Q1Qzelp6eU5jZVZtMmFXamx5WUJCMlVoWTg?oc=5",
+    "title": "Judge orders Kalshi to temporarily block users in New York under 21 from betting on sports events",
+    "source": "CNN",
+    "summary": "A judge just told Kalshi, the prediction markets platform, to block users under 21 in New York from betting on sports, which carves out a chunk of their retail userbase right when they're scaling. If the ruling sticks, it's a bearish signal for Kalshi's growth trajectory and suggests regulators are getting more aggressive about age-gating prediction markets in key states.",
+    "pub_iso": "2026-12-02T03:16:00+00:00",
+    "pub_display": "Dec 2"
   }
 ]
