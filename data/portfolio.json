@@ -15814,7 +15814,7 @@
       "ytd_return_pct": 0.0,
       "win_count": 0,
       "loss_count": 0,
-      "open_count": 8,
+      "open_count": 9,
       "last_updated": "2026-12-07",
       "trades": [
         {
@@ -16028,6 +16028,24 @@
           "entry_date": "2026-12-07",
           "end_date_raw": "2026-12-09T01:00:00Z",
           "end_date": "Dec 9",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "a26f6029",
+          "market_id": "por-por-ama-2026-12-13-exact-score-any-other",
+          "question": "Exact Score: Any Other Score?",
+          "url": "https://polymarket.com/event/por-por-ama-2026-12-13-exact-score",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 20.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-07",
+          "end_date_raw": "2026-12-13T20:30:00Z",
+          "end_date": "Dec 13",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
