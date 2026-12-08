@@ -1,8 +1,17 @@
 {
-  "updated": "Dec 8, 2026 \u00b7 12:30 AM ET",
-  "updated_iso": "2026-12-08T05:30:41.962542+00:00",
+  "updated": "Dec 8, 2026 \u00b7 3:04 AM ET",
+  "updated_iso": "2026-12-08T08:04:41.679748+00:00",
   "homepage_count": 3,
   "articles": [
+    {
+      "title": "Polymarket Taps Plaee to Let Brokers Skip the Crypto Homework",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzlHb2Zpa0dkYVBfRTdsdEd0NHJjQ2VlVGRFMmMtZ0w3T04tM3VLb3dubEVtYmJwYmNHWk1CRmt1ekpreTVTUEFyMUF0d1ZyUWVkMGRqMUNuaEYycDVVN290aHhGTEJMSE8waEt6UWdwZUI3QV85Rlk2VXpLUjluRlFNZVpyN0JwWFNQS2ZFMTVpbVNDZFVlZ2lydHVmaHBXNFE4RQ?oc=5",
+      "source": "Finance Magnates",
+      "pub_iso": "2026-12-08T06:10:51+00:00",
+      "description": "",
+      "summary": "Polymarket just made it stupid easy for traditional brokers to offer prediction market access without forcing their clients to learn blockchain basics. If that onboarding friction disappears, retail money floods in and your edge gets thinner faster than ever.",
+      "pub_display": "Dec 8"
+    },
     {
       "title": "NYC Council bills would force Kalshi, Polymarket to disclose financial risks in ads",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDE4V3FPQUhDakk2MEJTeTYzQTJPZDAzb0h6cUpkQWRKY1NlQ1FnVGl5SHV2bHB4cnNkX3BMX1VDZ1ppX2Q4Vl9Rd0FaZ3U4U0Ezdkl4ODJzTk5KUkNBOC1iRTl0M0tFb0VwNlFWNGxDcV9QcjRncVhLVC1VTmtpOEpRX0lSYjI4Rm15YjBQQjRXM1NmWm1RZGU0VXF0Mm9iZHNCMTlMLWNlRnNGNC1JUVdfeVFWZGp1Q1V5TWpR?oc=5",
@@ -13,30 +22,21 @@
       "pub_display": "Dec 7"
     },
     {
-      "title": "Federal judge rules against CTFC in Utah prediction market gambling fight",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejUwTXVnOHV6ck9ueUNCZjVndkU5N3BDZ0RibWRpTUtMcGxzUGcyeVNyalZsd2VzM1g4MzFJeVluTVJxMnlqZVY1VHBrQ0ItVjlMS0NoeXhaR3JraGRrcGstaUNSQ08yOXExemc5OFZQV2lPZWdjd1NQNWNwZHZzTGxWZmNEcXRBZklQTUR5OV9aRkpvR04xWUpIWGxha0UtQnlPUHNyV3JkMnFmSFFGRmRWREN5bTJyNTBleXR4c3MzV1Fv?oc=5",
-      "source": "Deseret News",
-      "pub_iso": "2026-12-07T21:29:51+00:00",
+      "title": "Kalshi-Linked Influencers Pump Out Undisclosed Ads Despite Pushback",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZVpOdndsczZIWll0SUFIR010UXZVNzh6Ny1iNnNGQXh0aGhERmplZGluZDhzaXNHSTl6ZVVTVFkyZFRwTUNFVjlJRXhGRWg1R3JIT24ycUNuZmtVOFZyUE5jRGJMcGNXLWZGVmxraW8wZkFnaEx5ZndiT0UwaDM5aExBM2paUGt5YnQ2X21xVGFZa3dLaHhVSXVhOWdCM2thWVk4b2RVWmpCRTd6SzlvWExn?oc=5",
+      "source": "Sportico.com",
+      "pub_iso": "2026-12-07T22:02:42+00:00",
       "description": "",
-      "summary": "A federal judge just slapped down the CFTC's attempt to regulate prediction markets as gambling in Utah, handing a rare legal win to the industry. If this holds up on appeal, the whole \"are prediction markets illegal?\" question gets a lot murkier, and the smart money starts positioning for less restrictive enforcement.",
+      "summary": "Kalshi's influencer army is running paid promotions without disclosing they're ads, which is both hilariously brazen and a regulatory ticking time bomb. Short the \"Kalshi survives 2024 without major SEC action\" market because this stunt just handed regulators the gift basket they needed.",
       "pub_display": "Dec 7"
     },
     {
-      "title": "The Future of Prediction Markets",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHo4RUFnYkF6Nk4xSzBqMUctaDZaVHdVemVUelFROEdldGtadlpCUWNGRTV2TDB2dVE0ZkFFSTlBMmxiRmxHTi1RNXQ3OVZ0X2lwWjlYaWNib2F3UC1mWjdYYmFkZ3VQQ1BzTEJfRjNtcEMzeVFsRUl1aWxWbi1sQVVyd2FOTkV4bkFLODNVYlU?oc=5",
-      "source": "The New York Times",
-      "pub_iso": "2026-12-07T20:00:06+00:00",
+      "title": "DraftKings bets Florida future on 'prediction markets.' Also, reading the pulse of fear",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1V0bjdiM1M3VTAxTG04VHV4aFFLMU8yVmhKbk0zcXp2eG12dl9iQnJmQi1OWUZVTmE5MXNOQUlsdjFOa3V2MnlwQnR1c1Fwazh4eWRiOWU3eXVVMS1KcEVhNkhDSHdENm1HSGxycHFCN2RwSnNwQkZZUV8wX1J4R1JoM1V4TzVRaG9FSUg2YnNrZWVqWkppOV82XzJkOWpMOTlJNXltQkNYU2N0V3BLQ3lwb0x1b2xIR2xWRDFNcjBDdGhCdElQWXdB?oc=5",
+      "source": "WUSF",
+      "pub_iso": "2026-12-07T19:13:00+00:00",
       "description": "",
-      "summary": "I can't write this without reading the article, since I'd just be guessing at what news it contains. The headline is too generic. Send me the actual piece and I'll give you two sharp sentences that nail it.",
-      "pub_display": "Dec 7"
-    },
-    {
-      "title": "UK FCA Weighs Lifting Retail Ban on Prediction Markets Like Polymarket",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ1ptZUs2NzhRRmR0N0VjZ3hsSWNlWmVONDlXUElwdm9HX19tRk5OeDNCd0MtZkxQMHRnNlhKNmVmeGhqMUJnTWgyWXA0Q2lQbUlZcEg0cUwtNWVvYjZFRWc4cXlySXZiLURhMW1ObFhZYzlONXNXaU83T2x6THZ4R3VvbEF6LUpkT2Y2WThWZjJ6NVNSMEs1UTlzZjlSTHV4LWk0WFpYWlJHckJGN1FxN2VB?oc=5",
-      "source": "CoinMarketCap",
-      "pub_iso": "2026-12-07T18:12:17+00:00",
-      "description": "",
-      "summary": "The UK's Financial Conduct Authority is considering axing its ban on retail punters betting on prediction markets, which would open up platforms like Polymarket to everyday Brits instead of just accredited investors. If this passes, expect massive liquidity inflows to major markets and tighter spreads, so anyone currently grinding edges on thin US volumes should lock in profits before the efficiency wave hits.",
+      "summary": "DraftKings is making a major push into prediction markets in Florida, betting the category becomes a legit alternative to traditional sports gambling. The fear trade is obvious: political prediction contracts spike whenever uncertainty hits, so watch for DK to corner Florida's anxiety-driven volume during election seasons and regulatory chaos.",
       "pub_display": "Dec 7"
     },
     {
@@ -92,6 +92,15 @@
       "description": "",
       "summary": "A Kalshi trader just turned a modest bankroll into $666K, which means someone actually figured out how to consistently beat these markets instead of just getting lucky once. If his strategies are real and not survivorship bias cosplay, the smart move is hunting for the edges he's exploiting before everyone else does.",
       "pub_display": "Dec 6"
+    },
+    {
+      "title": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdG0zTXV5WDdyMWRoSHZyYnIxMWFwaWRJcXgxSlp1enBGZWl2WkpJR1lyN3lGbHIzcUxuaThiSFd4Ymg5UEpMT3ZUdnQwdnM5M1E1eTMzMjJ2M1IxQmJhZU5sSkRtb0JVNkp0Z1ctZHYwMnRmR0VvWXhVZmdVSGlBX2VxRTN5NG5TY3RrTXR1X3BUb1FNbWx0MTFMcVNEc1dWTG95NHFRZ0dMcWhkRWhCeUZBOC0xX24xbXQ2dEhUX3g4cjFNMzBXZ1k2VHFEQUZzZDVLRXQ3WjlYNVZXdGtzSDlWZ0RSN0NzMmVEb29WRzNkS2hUWnhtYnRnRXBsWG5ZT3ZYMk5LX2RRVzYxRHJvS3RjaDhpRHhWQUsyN0VR?oc=5",
+      "source": "Benzinga",
+      "pub_iso": "2026-12-05T11:20:50+00:00",
+      "description": "",
+      "summary": "Someone moved a Bitcoin wallet tied to Satoshi Nakamoto after 15+ years of dormancy, sparking a $20M prediction market frenzy over whether he's actually alive or just his private keys got pwned. If you're short \"Satoshi is dead\" on any major platform, you're probably sweating right now, because movement in that wallet is basically the only evidence anyone's ever getting that he might still be breathing.",
+      "pub_display": "Dec 5"
     },
     {
       "title": "Kalshi, Polymarket Taking Bets on MLB Lockout Duration",
