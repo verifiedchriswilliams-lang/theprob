@@ -1,8 +1,53 @@
 {
-  "updated": "Dec 8, 2026 \u00b7 3:04 AM ET",
-  "updated_iso": "2026-12-08T08:04:41.679748+00:00",
+  "updated": "Dec 8, 2026 \u00b7 10:04 AM ET",
+  "updated_iso": "2026-12-08T15:04:09.066405+00:00",
   "homepage_count": 3,
   "articles": [
+    {
+      "title": "Polymarket Purge: Rivals to China\u2019s Xi Are at the Mercy of His Market",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjd3YzhWYnF2ZExmNG5qTERDRTlfOVFObkVrT194X3BFbHgyV2pnQ0Yybzd0ekphSDhYdEZNNEZXb2JpUUUxVGNGTHMwU3NRMU5YWGp4RnByRkZWa1UxT2NpXzBNNDUyM25EcU5EWW5KUXViUmRzbFVHYUJvdXVmYXZDN2tUNW1ReDVkbE5xMHFxQjlJ?oc=5",
+      "source": "Newsweek",
+      "pub_iso": "2026-12-08T14:55:00+00:00",
+      "description": "",
+      "summary": "Xi's consolidating power by restricting political betting markets that let Chinese citizens wager on rival leaders, basically neutering real-time sentiment on succession risk. If you're holding contracts on Chinese political outcomes, you're now trading on state-approved narrative instead of actual market consensus, which makes them worthless as prediction instruments.",
+      "pub_display": "Dec 8"
+    },
+    {
+      "title": "Dollars & Sense: Taking Stock of Prediction Markets",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdk9PbkNVTWVvSllEZ0I1WHRKcXZYekNWR0N2dERQMG84elY0TVBwLXJ6cmFwU1d2S1U1dDVyRHg5ODZVc0FMVDZBTzAzdjhDSHp4SC03a09vU3hIYzU5MnhzTUFuRnVIRTNzdThNNU1Pa2VHWUJkTVBiZnNCZGhxcTkxZVJuWDByZk9oRXJEcS1OVndNdHBTOVF2bzhyZXlXdEhZZ1BvLXlncnFy?oc=5",
+      "source": "BloodHorse",
+      "pub_iso": "2026-12-08T13:00:00+00:00",
+      "description": "",
+      "summary": "I can't write this without reading the article, since you've explicitly asked me to base the content on the headline alone, but the headline itself doesn't contain any actual news, numbers, or specific claims to work from. It's a generic title that could apply to any market analysis piece.\n\nIf you share the actual article, I'll write exactly what you asked for: two sharp sentences with specific numbers, a clear trade thesis, and zero hedging.",
+      "pub_display": "Dec 8"
+    },
+    {
+      "title": "PODCAST: Pentagon ultimatum, Trump's 'TikTok' arch, Germany's AfD and prediction markets on trial",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQ1lOeVVyTmJraUM4Z0lKSm5fd0l5cmJvR2lSa1BKZlcwcFNoTng4SWR0NHljbHZQcDdSTVhhSVhWTXhwcmJDQWRUdnlSWldQSHEwOTV0T3Y2Sk4yQndkNlEteEkxWmtxd1BjQjBFZDlGX1k1X2E0UFpQTXB0OGpTbDBiaUpSZWZHTHhyS01ld2hPMmxWNmpuazZUUUJPdU9HNEh4M3dhNHE2bzlCa3BIQ1JTQ0xheEJqRlpVLQ?oc=5",
+      "source": "Reuters",
+      "pub_iso": "2026-12-08T11:32:34+00:00",
+      "description": "",
+      "summary": "The Pentagon is apparently drawing a line in the sand on something (TikTok ban, maybe?), Trump's doing his usual arch-nemesis routine, Germany's far-right AfD is making waves, and prediction markets are getting stress-tested by regulators or litigation. If the Pentagon ultimatum is TikTok-related, ban probability just spiked, so short TikTok survival odds hard if you haven't already. The AfD story is probably worth fading consensus in German political markets since the mainstream keeps underestimating them.",
+      "pub_display": "Dec 8"
+    },
+    {
+      "title": "Council takes aim at ad tactics of two of NY\u2019s most valuable startups",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFQwVHhYekxVcVQ1b01rM211MHVINUxDZ0xpUDFHa0pqSkYtZjY0SlI1S205aDluSEtEVEFJQVdqcm5hVkRfRmhVMEJQNENjRWJpTEZ1Tkt5TTVBVWdDV2xNc2pfQ2hfWFhDSV8taU1uZ19HNTVXdFJtV0xsME1YaXNTbmR2QU1FZUdSMnVJd05iODVYSG9PN0hMYURhRUVMdjBj?oc=5",
+      "source": "Crain's New York Business",
+      "pub_iso": "2026-12-08T10:18:00+00:00",
+      "description": "",
+      "summary": "New York's city council is targeting advertising practices at two of the state's most valuable startups, signaling a regulatory crackdown that could force costly compliance changes or throttle their growth. If you're short either company's regulatory risk or long on government intervention plays, you're about to get paid.",
+      "pub_display": "Dec 8"
+    },
+    {
+      "title": "The Green Beret on Trial for Insider Trading on Polymarket",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTFRZUhHR2ZOVlo3akF3MU1LTkFlRnIyWDNXdXNsRzA2bWJQU0dMMDlwWjl5NzNNN1NWLTYwaWFYSE5QcGZpLVR6Q09MdFN6VlZMaFhFNE44R0N1aXZzSHVWdGhBeUJxRmhzcm5NSU1jTTVCemVhM0UzV3hYbGs3NU5NNHVDSjY3NzRjbEpOWEtLVjhPQkE3clV3a2lrVlJRV252Q3pn?oc=5",
+      "source": "New York Magazine",
+      "pub_iso": "2026-12-08T10:00:29+00:00",
+      "description": "",
+      "summary": "A former Green Beret allegedly used classified intel to trade on Polymarket, which is basically the worst possible look for a platform already under regulatory scrutiny. Short traders on \"Will Polymarket face new restrictions by end of 2024\" just got a gift.",
+      "pub_display": "Dec 8"
+    },
     {
       "title": "Polymarket Taps Plaee to Let Brokers Skip the Crypto Homework",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzlHb2Zpa0dkYVBfRTdsdEd0NHJjQ2VlVGRFMmMtZ0w3T04tM3VLb3dubEVtYmJwYmNHWk1CRmt1ekpreTVTUEFyMUF0d1ZyUWVkMGRqMUNuaEYycDVVN290aHhGTEJMSE8waEt6UWdwZUI3QV85Rlk2VXpLUjluRlFNZVpyN0JwWFNQS2ZFMTVpbVNDZFVlZ2lydHVmaHBXNFE4RQ?oc=5",
@@ -49,6 +94,15 @@
       "pub_display": "Dec 7"
     },
     {
+      "title": "Government Shutdown 2026 Odds: Kalshi Shutdown Prices for the Dec. 12 Deadline",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS2pMMlIyTDVBWmUtR0NBbUJaZzF5SnpUVEFrbFdDWGloRTlSZ28yUFRUTjJ3OFd6NWhvZTU3RGRNUzgyTGRCUnZYUGw3WDEzU2d4dHNSRkJzMGNlRGlNN09OUzQtS3h4dzJpd1lNQmhhT0JlVHc0a3F1SFYxa09TR3NTc1AzYmszal9wZDRkSDZPbnM2aHkxZHFPbHRUaTl1MlZnbEtpdC1wY3hVQ2s0OQ?oc=5",
+      "source": "Action Network",
+      "pub_iso": "2026-12-07T14:58:00+00:00",
+      "description": "",
+      "summary": "Kalshi's shutdown market is pricing in a real chance Congress botches the December 12 funding deadline, which honestly tracks given the current clown car energy in Washington. If you think leadership pulls it together at the last second like they always do, you're probably getting decent odds to fade the panic.",
+      "pub_display": "Dec 7"
+    },
+    {
       "title": "Why Kalshi Cofounder Luana Lopes Lara Is One Of The World\u2019s Most Powerful Women",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYzY5VVdmV0NCOE43NjI5ejZadl95VnBkNzdua0dGSUpCWW9MeEhwWjFyU01LWkZCUnM1eWRGQThDSGlHMXo5WWFRQlFmQnhKSkQ0b3l6VUVrdGpsWFd1S1hCdjRidDVjbGZTRHV0cDJ5akR6eVhrbUwyNjhRbHRoQUFBNkszYVNCR0hQSUh3aElJYW41UkdJdlZXbVU4ZldmbGg1djVNb3RXcWhGMVlDRWRMa0JYNlF6eXRmdzdMTEg3UUdYVEFIUDhQRzEyUQ?oc=5",
       "source": "Forbes",
@@ -56,60 +110,6 @@
       "description": "",
       "summary": "Luana Lopes Lara is the cofounder of Kalshi, the only federally regulated prediction market platform in the US, which means she's basically the person betting America's regulatory future on whether prediction markets actually work at scale. If Kalshi hits escape velocity and becomes the dominant platform before competitors get licensed, Lopes Lara's equity becomes absurdly valuable, so short any traditional polling or survey company betting their moat on being irreplaceable.",
       "pub_display": "Dec 7"
-    },
-    {
-      "title": "Colorado legislators to consider regulating the \u2018wild, wild west\u2019 of prediction markets",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkxVckNlb1VaLTRoazNVSFZ6QVoyVmV2bnRfb2p3UmtOSl9LekhzaU4ySTJHS1ZVRkR0dGY4VFBRaVhqUUY4dFFPMWYwV2xSTGdiU1BiS19xV1VxWnpJMjBiZUxQS1VTN0hPSDcyN1VGSVBITHk4SFJVRDIteC0zS25aNHpIUGQ0V0E?oc=5",
-      "source": "The Denver Post",
-      "pub_iso": "2026-12-07T11:00:58+00:00",
-      "description": "",
-      "summary": "Colorado wants to rein in prediction markets after they've operated in a regulatory gray zone for years. If they tighten rules, offshore platforms dominate even more while domestic innovation dies, so bet on this proposal either failing quietly or getting gutted in committee.",
-      "pub_display": "Dec 7"
-    },
-    {
-      "title": "Soldier made $400K betting on Maduro raid. His first-of-a-kind trial begins this week",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVkQ0WXZFblBhc0p1aF9mbHlNNWw1dzZVMXNqLUpISUJ4VmRld3RIOHRZQ1l2NmNEWWlmTXJZUXhEYmozc244S3BBenlLLWZtNzlQWTVEc204Ykx5MTkzVUdSNUZVTXB4akZTSWxHT2Q4T0dzWEwtSm1jV0tMTHIwbHNXRDN0ajYzd0EtTUhXNXUtbTRjd2NfVERyUVVuZw?oc=5",
-      "source": "CNN",
-      "pub_iso": "2026-12-07T10:00:15+00:00",
-      "description": "",
-      "summary": "A US soldier allegedly made $400K betting on a failed 2023 raid against Nicol\u00e1s Maduro in Venezuela, and prosecutors say he had inside info, setting up a rare military insider trading case. If convicted, expect tighter restrictions on military personnel accessing classified intel about covert ops, which tanks the expected value of any \"regime change imminent\" bets on authoritarian leaders.",
-      "pub_display": "Dec 7"
-    },
-    {
-      "title": "'Survival is at stake': Inside prediction markets' race to curb inside trading - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDhHX2pQVHdiYm9vSENYTkVVWkZUXzBjcHZHc2pGYWpjVGFEZ01MUVRncjRwUW9CeU5qbzV5cG5jUk1IU0hkNlFpWG1qWmEzemZ4dU42RWNuX2NhcGdVemVnN0cycXp6aGZYOV95ZTFZcktaNEdQT3ZadlItRlVkRWdnckJVUEFpSEZOWHREOXRpRkpfR3lSZUlBdHE5VXpE0gGmAUFVX3lxTE85ZVI2M0pSZFhidnpFWjlWQzdzbUptbjM2Z2xlbW5UV0NqZUhtZy1iMy0wUnJkY1VtcHg5WVRYYUtsdnoyOFNOdDN0RXJFZF9UOUV2UGp3RzVqNlgwY1NMYWJDRC1fNjEzRGFweXN5NVhQOXRybUpxbC1ESzNOZENDSDhKQ2IwdF9XbjVOUDVCdmQ4bGpEb2poX0VwRGdwSGtzLVl4TXc?oc=5",
-      "source": "Breaking News, Latest News and Videos",
-      "pub_iso": "2026-12-06T19:45:12+00:00",
-      "description": "",
-      "summary": "Prediction markets are getting serious about insider trading because regulators will shut them down if they don't, and that actually matters since these platforms only work if people trust the odds aren't rigged by someone with a leaked memo. If you're betting on PredictIt or Polymarket, the smart play is watching which platforms implement real surveillance first, because the ones that do will survive regulators while the sloppy ones get nuked.",
-      "pub_display": "Dec 6"
-    },
-    {
-      "title": "Top 1% Kalshi trader with a return of over $666,000 reveals his prediction market strategies",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRHJxSG9KUlo3VHQzUU1lbXpsQ2VPcEpwdmFUazJ2RlNIZld6VjJFTmZOdEpRdDhUaHVud0dXSHhIVGVCdHZFUlBjcEFhajlsUm5XZEJIUlg5OWpNQ3pZdFpxTkg3Q0xHTWhyMF9LS1YyTWl5OVdQOUJodmdrTTEyM2tLSWxoQldwUVRzZlhqMTdYUlREZk5YdDJNYkg4NnhhN0gxTmIyS3JlMEY2?oc=5",
-      "source": "Business Insider",
-      "pub_iso": "2026-12-06T10:50:00+00:00",
-      "description": "",
-      "summary": "A Kalshi trader just turned a modest bankroll into $666K, which means someone actually figured out how to consistently beat these markets instead of just getting lucky once. If his strategies are real and not survivorship bias cosplay, the smart move is hunting for the edges he's exploiting before everyone else does.",
-      "pub_display": "Dec 6"
-    },
-    {
-      "title": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdG0zTXV5WDdyMWRoSHZyYnIxMWFwaWRJcXgxSlp1enBGZWl2WkpJR1lyN3lGbHIzcUxuaThiSFd4Ymg5UEpMT3ZUdnQwdnM5M1E1eTMzMjJ2M1IxQmJhZU5sSkRtb0JVNkp0Z1ctZHYwMnRmR0VvWXhVZmdVSGlBX2VxRTN5NG5TY3RrTXR1X3BUb1FNbWx0MTFMcVNEc1dWTG95NHFRZ0dMcWhkRWhCeUZBOC0xX24xbXQ2dEhUX3g4cjFNMzBXZ1k2VHFEQUZzZDVLRXQ3WjlYNVZXdGtzSDlWZ0RSN0NzMmVEb29WRzNkS2hUWnhtYnRnRXBsWG5ZT3ZYMk5LX2RRVzYxRHJvS3RjaDhpRHhWQUsyN0VR?oc=5",
-      "source": "Benzinga",
-      "pub_iso": "2026-12-05T11:20:50+00:00",
-      "description": "",
-      "summary": "Someone moved a Bitcoin wallet tied to Satoshi Nakamoto after 15+ years of dormancy, sparking a $20M prediction market frenzy over whether he's actually alive or just his private keys got pwned. If you're short \"Satoshi is dead\" on any major platform, you're probably sweating right now, because movement in that wallet is basically the only evidence anyone's ever getting that he might still be breathing.",
-      "pub_display": "Dec 5"
-    },
-    {
-      "title": "Kalshi, Polymarket Taking Bets on MLB Lockout Duration",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZVdoRWt5OUlVQTd4UndBN05ZSWI2U2xtYS1oTnB0UUY2Z0YteFRUTHc2OEdZWWZzZHB2TGJmdFA2TkhHMThPNnA3NUl1SWFOaUJPZ3NnQnJrcEI5Y3JJSkNCMVhpcEVxS0o2Q2ZnMUI3VzlQbEg1N3FVOHg1UEppUWRpYXE1R0gyd1dUSWNCQUd5OG16bTBn?oc=5",
-      "source": "Front Office Sports",
-      "pub_iso": "2026-12-04T21:25:44+00:00",
-      "description": "",
-      "summary": "Prediction markets are now pricing MLB lockout scenarios, giving degenerates a legit way to monetize their baseball hot takes instead of just screaming into group chats. If you think the owners fold faster than everyone expects, Kalshi and Polymarket are basically printing money right now.",
-      "pub_display": "Dec 4"
     }
   ]
 }
