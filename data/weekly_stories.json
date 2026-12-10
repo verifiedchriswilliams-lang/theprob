@@ -1,77 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDhuTWJQSzVLTHZJZUhVeDN4aHBhVWMxWHRRNzRETmY1LXI5UGZhb0dBaVM1YUstTTRmcTdLTEZDR09JblZ2WlE3SkVLaGlDNExjMm9xZjNmeGJGMjBQcm51TTVHNDFQWFZxQ3hwcnpxMV9ZY2tQajJ1bU1rZ3J5SmF3WVNDNGdSbC1OM3FBVmc3bkM1akxYNE1URk1kaGVy?oc=5",
-    "title": "Colorado's Matt Ball Plans Prediction Market Bill",
-    "source": "RG.org",
-    "summary": "Colorado Rep. Matt Ball is pushing legislation to legitimize prediction markets in the state, potentially giving legal cover to a currently gray-market industry. If it passes, expect the probability of federal legalization to jump 5-10 points, since Colorado tends to signal a broader shift toward deregulation.",
-    "pub_iso": "2026-12-07T13:41:15+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnJzRElJeVh0OGFWUG54M0hMN2VMTjJhR2h3c2tGNWxieldjeVhSNmZxZFVDMzk0OTNCRUNtNFNEem9VTHdvVXVyTjFBQ0lwR0hfVDZfS3cyU2RBWmpkd3FmTUlWbG1PMFVrbG00RFpRcmJXaXZFdV9RU2VyMkxaTjBZckpnSGhqSmJrbkI1ZzRCeGQwSUtva2MtSXBHRXM?oc=5",
-    "title": "Kalshi Lists DC College Games Banned for DC Sportsbooks",
-    "source": "RG.org",
-    "summary": "Kalshi just got blocked from offering bets on DC college games, joining the growing list of restrictions that make operating a prediction market feel like navigating a minefield written by people who don't understand prediction markets. If you're holding any Kalshi contracts tied to Georgetown or Howard, you're holding dead weight now.",
-    "pub_iso": "2026-12-07T13:39:36+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelAwaWNkVVFoOE5DSFp4RGp1NGh5aUV3TVlqVFJmX2JHTDRVWWhQNEtMVnYweHZzSldycUdST1RjRWViTlJrUkROZGE4X2NxdThXYi03LS1zRU9DRnlrLUFYWXB5anlHVnQ0UGZkeVc2NWNUeFJQdXVucEpyUlk0cVJkcmtPaGg4Ym03TkUzWnh5NFEzcl9VUHg5eFRHSjlVUF9rMUVLWjd2MTlqTnFSZkpxaGtkZw?oc=5",
-    "title": "Polymarket-Betting Soldier Faces Gamble at Insider Trading Trial",
-    "source": "Bloomberg.com",
-    "summary": "A U.S. soldier allegedly traded on inside information about military operations on Polymarket, turning classified intelligence into crypto profits before getting caught. If convicted, expect regulators to tighten KYC rules on prediction markets and tank odds on any near-term crypto betting platforms going public.",
-    "pub_iso": "2026-12-07T11:30:00+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSkxVckNlb1VaLTRoazNVSFZ6QVoyVmV2bnRfb2p3UmtOSl9LekhzaU4ySTJHS1ZVRkR0dGY4VFBRaVhqUUY4dFFPMWYwV2xSTGdiU1BiS19xV1VxWnpJMjBiZUxQS1VTN0hPSDcyN1VGSVBITHk4SFJVRDIteC0zS25aNHpIUGQ0V0E?oc=5",
-    "title": "Colorado legislators to consider regulating the \u2018wild, wild west\u2019 of prediction markets",
-    "source": "The Denver Post",
-    "summary": "Colorado wants to rein in prediction markets after they've operated in a regulatory gray zone for years. If they tighten rules, offshore platforms dominate even more while domestic innovation dies, so bet on this proposal either failing quietly or getting gutted in committee.",
-    "pub_iso": "2026-12-07T11:00:58+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tS1lNMk03clhvaGJyZGNnMVBVXzd1c215aEpnemk1enExMDBfN1lYYks0eEMxNk95cWlpNmNQOUh2R3F0T0dyZW5iODhSNUFWZEdrQ0RfLVAtdm9GcFIxbXJOVm8?oc=5",
-    "title": "Robinhood Prediction Markets: 13.6B Contracts in Q2 2026",
-    "source": "Everything-PR",
-    "summary": "Robinhood's prediction markets hit 13.6B contracts in Q2 2026, which is frankly massive for a retail-first platform that didn't exist five years ago. If retail volume is this thick, the spreads are probably compressing and the smart money is definitely rotating from niche platforms into Robinhood's order flow.",
-    "pub_iso": "2026-12-07T08:00:00+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdG0zTXV5WDdyMWRoSHZyYnIxMWFwaWRJcXgxSlp1enBGZWl2WkpJR1lyN3lGbHIzcUxuaThiSFd4Ymg5UEpMT3ZUdnQwdnM5M1E1eTMzMjJ2M1IxQmJhZU5sSkRtb0JVNkp0Z1ctZHYwMnRmR0VvWXhVZmdVSGlBX2VxRTN5NG5TY3RrTXR1X3BUb1FNbWx0MTFMcVNEc1dWTG95NHFRZ0dMcWhkRWhCeUZBOC0xX24xbXQ2dEhUX3g4cjFNMzBXZ1k2VHFEQUZzZDVLRXQ3WjlYNVZXdGtzSDlWZ0RSN0NzMmVEb29WRzNkS2hUWnhtYnRnRXBsWG5ZT3ZYMk5LX2RRVzYxRHJvS3RjaDhpRHhWQUsyN0VR?oc=5",
-    "title": "$20 Million Prediction Market Fight Erupts Over Satoshi Nakamoto Bitcoin Wallet Move; Analytics Platform",
-    "source": "Benzinga",
-    "summary": "Satoshi's dormant Bitcoin wallet just moved $20M in coins for the first time in years, which either means the creator is alive and active or someone cracked the keys, and the crypto world is currently losing its mind over which outcome is true. If you're holding positions on \"Satoshi reveals himself by 2025,\" you should probably cash out now, because a wallet move proves nothing about identity and the market's already priced in the dopamine hit.",
-    "pub_iso": "2026-12-05T11:20:50+00:00",
-    "pub_display": "Dec 5"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDE4V3FPQUhDakk2MEJTeTYzQTJPZDAzb0h6cUpkQWRKY1NlQ1FnVGl5SHV2bHB4cnNkX3BMX1VDZ1ppX2Q4Vl9Rd0FaZ3U4U0Ezdkl4ODJzTk5KUkNBOC1iRTl0M0tFb0VwNlFWNGxDcV9QcjRncVhLVC1VTmtpOEpRX0lSYjI4Rm15YjBQQjRXM1NmWm1RZGU0VXF0Mm9iZHNCMTlMLWNlRnNGNC1JUVdfeVFWZGp1Q1V5TWpR?oc=5",
-    "title": "NYC Council bills would force Kalshi, Polymarket to disclose financial risks in ads",
-    "source": "New York Post",
-    "summary": "New York City wants to force prediction market platforms to slap warning labels on their ads about financial risks, a move that feels like treating gambling apps like actual gambling (because they are). If these bills pass, Kalshi and Polymarket either spend millions on compliance or get squeezed out of the NYC market, so short Polymarket's mainstream expansion timeline and go long on regulatory clarity pricing in.",
-    "pub_iso": "2026-12-07T23:51:00+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM1V0bjdiM1M3VTAxTG04VHV4aFFLMU8yVmhKbk0zcXp2eG12dl9iQnJmQi1OWUZVTmE5MXNOQUlsdjFOa3V2MnlwQnR1c1Fwazh4eWRiOWU3eXVVMS1KcEVhNkhDSHdENm1HSGxycHFCN2RwSnNwQkZZUV8wX1J4R1JoM1V4TzVRaG9FSUg2YnNrZWVqWkppOV82XzJkOWpMOTlJNXltQkNYU2N0V3BLQ3lwb0x1b2xIR2xWRDFNcjBDdGhCdElQWXdB?oc=5",
-    "title": "DraftKings bets Florida future on 'prediction markets.' Also, reading the pulse of fear",
-    "source": "WUSF",
-    "summary": "DraftKings is launching prediction markets in Florida, betting the regulated gambling market will embrace real-money wagering on events beyond sports. The move signals that prediction markets are finally shedding their regulatory pariah status, so anyone holding positions on \"Will the US legalize prediction markets by 2026?\" should lock in profits now.",
-    "pub_iso": "2026-12-07T19:13:00+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk83NVJPZHZfS0lLVy1pOXVLc0M0NDhiU0RwNmt5azlQODlxMzJYZmp0S2pjbWZxakZxeUN3c2p5YXV2bVAzeW1MMjJjUERQUWJRdWFuZGtHMTlJM0QyVHUtN2R3bWdrd1pRQWJLRUFLU0lGNkw1Zjl3cVp2OEo5aGVlQmUxUQ?oc=5",
-    "title": "Soldier Accused of Lucrative Betting on Maduro\u2019s Capture Goes on Trial",
-    "source": "The New York Times",
-    "summary": "A Venezuelan soldier allegedly bet big money that Hugo Maduro would be captured, then tried to profit from the bet by actually making it happen. If he's convicted, it proves regime change bets aren't just geopolitical gambles anymore, they're operational plans with skin in the game.",
-    "pub_iso": "2026-12-07T08:00:05+00:00",
-    "pub_display": "Dec 7"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPejUwTXVnOHV6ck9ueUNCZjVndkU5N3BDZ0RibWRpTUtMcGxzUGcyeVNyalZsd2VzM1g4MzFJeVluTVJxMnlqZVY1VHBrQ0ItVjlMS0NoeXhaR3JraGRrcGstaUNSQ08yOXExemc5OFZQV2lPZWdjd1NQNWNwZHZzTGxWZmNEcXRBZklQTUR5OV9aRkpvR04xWUpIWGxha0UtQnlPUHNyV3JkMnFmSFFGRmRWREN5bTJyNTBleXR4c3MzV1Fv?oc=5",
     "title": "Federal judge rules against CTFC in Utah prediction market gambling fight",
     "source": "Deseret News",
@@ -398,5 +326,77 @@
     "summary": "A Kalshi trader just pocketed $927K betting Jensen Huang wouldn't step down as Nvidia CEO, and now he's doubling down by wagering the guy stays put. The smart move: if you think Huang's actually irreplaceable to Nvidia's stock price, Kalshi's CEO succession markets are still mispriced.",
     "pub_iso": "2026-12-07T19:01:00+00:00",
     "pub_display": "Dec 7"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeWktM0J0ZnZqT0V2UmhadDFaRHpWMW1iUkJLMHFEREN5bEVha3pHNW0yUE54bXFXT0RfcVBWQzZPMUNORGJzeGM2eHV1WkhqLXkzb1FYS3NTM0pnTDJxVWtNOXFKOVJXdG5EX1diang5M2kyLXNTd3k0X2xpMGNjcG90RjVFYU1ZUnNVT2x30gGTAUFVX3lxTE1qQnQ5US1XSHltb3lNSVpROW9lV0J2RldYb3R4cDlxejZIdXh2YjlVOTB2UkhtbXo1SlRGUG9ZeGxaTDVnbko2bld3X251Z2xhT1FEY29sWDdJaV81RTRoa1BuUkIzNUllMFRDSTFVb1ZBS2F6OWI0b0IzQ09LZk00MmVGSDM3cG80NXdNdzVKdVJISQ?oc=5",
+    "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+    "source": "CNBC",
+    "summary": "Dario Amodei just won Time's Person of the Year, which means the prediction markets that favored other candidates got it wrong. If you bet against him, you're eating the loss, and frankly, the market's misread on AI leadership is worth watching in future tech bets.",
+    "pub_iso": "2026-12-10T18:16:34+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTTgzWGJFc0N3dk5NM2RtcTZNdG96NmxoV2tqRTQ2MTdILXN1eUtXczhRdll5YUFwMzN4Z21RU0x2Z2R4TGw1cnlGcjQyTUVsUXBNLXBxdjFrci1hU3JwNFBRMUFpRXJpUXlTaHItQWpUb3QwWGlGMUlNWmg1MndJM2p4NA?oc=5",
+    "title": "Prediction markets: Investing or gambling?",
+    "source": "DW.com",
+    "summary": "The distinction between prediction markets and gambling is blurrier than regulators want to admit, and that ambiguity is about to become the defining legal battle of the next 18 months. Short everything tied to regulatory clarity; the real money moves when the rules actually change, not when think pieces debate them.",
+    "pub_iso": "2026-12-10T18:11:32+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNE93YWNOTEZWSGxDdmhKcjYtaEFpWm5vWGp4VGs4cjNhRF9heG1fZjYycEMwV1VnN2Z6V1poQnpnYUVIVjU1RXBpVDgweVd3Vkp0VzhZY3A4bWR0bU9LX3ZZTFB0Y1pmT2lLb1IzS3VRRlV1TTZwU0ZEeW9RYmJRNHJWWGdtOFVaWWVmc3hvQll6b3FNcHFOanRxZ0V5MFlmSlE?oc=5",
+    "title": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
+    "source": "Yahoo Finance",
+    "summary": "Chainlink just rolled out AI settlement for prediction markets, which should slash dispute resolution time from weeks to hours. Shorter settlement windows mean less capital locked up and tighter spreads, so you can finally stop sweating whether your winning bet gets tangled in legal limbo.",
+    "pub_iso": "2026-12-10T18:01:00+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1FId1ROeVo3Q2d3cVY4Z05pY245N3RtU1RBRnV0NTV6ZjFnTEVCbzZMSWJLdUpwVWtwRG5Ndk42R0NyZ1BPR01ITldiTXhTT2FucnBRVDZ4aWxwZlpzOFZSYVo2TUdCLUh5RE5WQnVnaVF5SXlkSl9rdjBQd2cxdDNWY053VWZF?oc=5",
+    "title": "Prediction markets are tapping into areas online sportsbooks can't reach",
+    "source": "Business Insider",
+    "summary": "Prediction markets are expanding into niches like politics and corporate events where traditional sportsbooks face regulatory walls or just don't bother. If you've got edge on these outcomes and capital to deploy, you're competing against retail players instead of sharp Vegas syndicates.",
+    "pub_iso": "2026-12-10T13:00:00+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU1dnQ012NVd6dVhTYS1GZGxDWFNQbDY2XzBoajdaLTBQZDRzS2VlcXVnUWUxMFd2ck51Ni1kNkhuV0h6N2RQQVlHSHZNend5N2tIUDVaZVNSZWtqU2FzckszOTFqeER1ZFM5Qks0VmNHcUM3WTh4MVdxc2FyZ21qeUNCcG9hODctc0xPaUs2NGs3UVBpMWJzQ3o5eHRyRTBOZDNEUFNB?oc=5",
+    "title": "Nevada casinos, regulators bet on SCOTUS in Kalshi, Crypto.com case",
+    "source": "Nevada Current",
+    "summary": "Nevada's casino regulators are asking the Supreme Court to block Kalshi and Crypto.com from offering prediction markets on US elections, arguing it violates federal gambling laws. If SCOTUS sides with the casinos, the prediction market industry faces an existential threat, making \"Will prediction markets be legal in the US by 2025?\" a screaming short right now.",
+    "pub_iso": "2026-12-10T12:07:11+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdkgxQTdkMTUwc0RCQmh3UnRJcmxFTkNpT2hMakpkSlBrZXRTRWdRZ1RLSmI1Qmc1cWszeWZiTHN2czRaZFdvRjA2bzE1QmstclpQSXAzRlFJeWE5eVV3LUFfRmdUZGM5Zjl4SlVJZzRkdjMzWTBNcG8waEhWLThqWXpvMkZPYUVwclk4cUxpQi1lbDhsOEtiV3c5VE1qa0VWWGFUZ3RIMl92YXd6bTBPcTZ4MGVsWEF0SWc?oc=5",
+    "title": "Utah voters split on legalizing online sports betting",
+    "source": "Deseret News",
+    "summary": "Utah voters are essentially deadlocked on whether to allow online sports betting, which means the state's moralistic streak still has enough juice to block what's become table stakes everywhere else. If you're holding YES on Utah legalization by 2025, it's time to trim that position because divided public opinion almost never breaks the legislator's way when religious conservatives have a seat at the table.",
+    "pub_iso": "2026-12-10T02:10:00+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaFNDZ2dZbFRsT1VLWnR4cmcwR0U3bjZCTmlZaVV6UlI0YVVWQkZxRFpiaklIWHNKMU5vVml1Rjc0cUs4ME1EeGlPSnlwbWxWUEhaRkJDMXlUWEJwZU0zcnl2WE5HUHV0VGZNUGVUMTJlTUlyMVRzb1kxSWNhRVJENzY2OVVySmV1OFJ3T1dHYlhOMnpjMl9hUmo3OUlfREVkMTlURDNodm9kNGMyX0tuZkw3WkZSYl9reGZYNlNFNXY3azFvLVVaSEhlQnZtNHcwMnhZQ05B?oc=5",
+    "title": "Polymarket's $1B financing round delayed as Donald Trump Jr. involvement spooks investors: source",
+    "source": "New York Post",
+    "summary": "Polymarket's $1B funding round hit the brakes because Trump Jr.'s involvement made institutional investors nervous, turning a slam dunk into a political liability. If the round actually closes, it means the market's willing to price in the MAGA baggage, which is basically free money for anyone already holding POLY or betting on prediction markets' mainstream adoption.",
+    "pub_iso": "2026-12-10T00:37:00+00:00",
+    "pub_display": "Dec 10"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0FLRncwOUxDYXRwVFJTalZFTWc1X2kyUHdNRDdIX1pnX0ZHQ1BCZzhkbkhUVl9vNDRrcUFPcjZxZjJfTjRNU2NXNW1ISE5oOVN2Zmo4SkZoaFNmZ2oxVHltMC1wd2d1bGJBaDJLVlBhLS1jbEZrWTBnS3VaSmp0WjZNcDZoU2s1UmxtUEhDNHEtc3pGbkk0WjFJOHBHVEFla0dibTIzR291WERRZDA2dQ?oc=5",
+    "title": "Maduro Strike Leader \u2018In Shock\u2019 Over Soldier\u2019s Polymarket Bets",
+    "source": "Bloomberg",
+    "summary": "A Venezuelan military officer got caught betting real money on Maduro's political future on Polymarket, which apparently shocked the regime's strike leadership enough to make news. If soldiers are hedging their bets against their own government, the smart money is already pricing in regime instability faster than the official markets.",
+    "pub_iso": "2026-12-09T22:12:58+00:00",
+    "pub_display": "Dec 9"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWSG9pUjJscHFELU5MVzE3NDdOSUFfVUc4XzdpUVY0NlVtZkpGdURaR0FuR0FCZEJEZy1UeFJNWDd3YnNkenhTUWxuNUI0Slo5dXBOVkRkcmVhdWw1Z2tpX0MyU2VlTVhFdHNLRExqSjVLbmhQMi1iSVFyOA?oc=5",
+    "title": "IG completes Underdog deal in US prediction market push",
+    "source": "NEXTPredict",
+    "summary": "IG Group just swallowed Underdog to cement itself as a serious player in US prediction markets, signaling that the consolidation in this space is real and the money is flowing hard. If you're holding positions on prediction market adoption growing, you just watched a major competitive moat get built, so adjust your odds on IG becoming a top-3 player accordingly.",
+    "pub_iso": "2026-12-09T17:18:42+00:00",
+    "pub_display": "Dec 9"
   }
 ]
