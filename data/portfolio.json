@@ -15580,8 +15580,8 @@
       "ytd_return_pct": 5.2,
       "win_count": 2,
       "loss_count": 0,
-      "open_count": 4,
-      "last_updated": "2026-12-10",
+      "open_count": 5,
+      "last_updated": "2026-12-11",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -15762,6 +15762,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "c29be0d7",
+          "market_id": "trump-declassifies-new-ufo-files-by-december-15-20261120",
+          "question": "Trump declassifies new UFO files by December 15?",
+          "url": "https://polymarket.com/event/trump-declassifies-new-ufo-files-byptptpt-20261120",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 91.7,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-11",
+          "end_date_raw": "2026-12-16T04:59:00Z",
+          "end_date": "Dec 16",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -15778,8 +15796,8 @@
       "ytd_return_pct": -10.0,
       "win_count": 0,
       "loss_count": 1,
-      "open_count": 3,
-      "last_updated": "2026-12-10",
+      "open_count": 2,
+      "last_updated": "2026-12-11",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -15866,10 +15884,10 @@
           "entry_date": "2026-12-09",
           "end_date_raw": "2026-12-11T00:00:00Z",
           "end_date": "Dec 11",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-11",
+          "pnl": 0.0
         },
         {
           "trade_id": "a2b09ee7",
@@ -15905,7 +15923,7 @@
       "win_count": 1,
       "loss_count": 0,
       "open_count": 6,
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -16010,10 +16028,10 @@
           "entry_date": "2026-12-04",
           "end_date_raw": "2026-12-11T09:00:00Z",
           "end_date": "Dec 11",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-11",
+          "pnl": 0.0
         },
         {
           "trade_id": "349af933",
@@ -16190,6 +16208,24 @@
           "entry_date": "2026-12-09",
           "end_date_raw": "2026-12-12T04:59:00Z",
           "end_date": "Dec 12",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "38605b2e",
+          "market_id": "trump-declassifies-new-ufo-files-by-december-15-20261120",
+          "question": "Trump declassifies new UFO files by December 15?",
+          "url": "https://polymarket.com/event/trump-declassifies-new-ufo-files-byptptpt-20261120",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 91.7,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-11",
+          "end_date_raw": "2026-12-16T04:59:00Z",
+          "end_date": "Dec 16",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
