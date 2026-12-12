@@ -15814,7 +15814,7 @@
       "ytd_return_pct": -20.0,
       "win_count": 0,
       "loss_count": 2,
-      "open_count": 2,
+      "open_count": 3,
       "last_updated": "2026-12-12",
       "trades": [
         {
@@ -15942,6 +15942,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "5215dfdf",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-15-20261130",
+          "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 84.0,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-12",
+          "end_date_raw": "2026-12-16T04:59:00Z",
+          "end_date": "Dec 16",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -15958,7 +15976,7 @@
       "ytd_return_pct": 6.8,
       "win_count": 3,
       "loss_count": 0,
-      "open_count": 4,
+      "open_count": 5,
       "last_updated": "2026-12-12",
       "trades": [
         {
@@ -16280,6 +16298,24 @@
           "entry_date": "2026-12-12",
           "end_date_raw": "2026-12-14T03:00:00Z",
           "end_date": "Dec 14",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "5bab7881",
+          "market_id": "atp-si-ambrogi-2026-12-12",
+          "question": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
+          "url": "https://polymarket.com/event/atp-si-ambrogi-2026-12-12",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 76.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-12",
+          "end_date_raw": "2026-12-19T15:00:00Z",
+          "end_date": "Dec 19",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
