@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUGZrbmxVcnBLc21DMzlMZ1RiQWNaQ0NyNHAxOFkzQmRNLUVJelBTS0o0WjNYaHBPQURpeXk1cW44cjlKNnlKRW5scmVEdXBycTdKclZVQkZEYVhOVVFrRC1BTVZOb2w3aDBJY1Y2Z3RkcTE0UFZTZm1pQmpSZmxRV1FQSVB6cV9pLWdJ?oc=5",
-    "title": "Polymarket says gambling on anything is a First Amendment right",
-    "source": "The Verge",
-    "summary": "Polymarket is arguing in court that the First Amendment protects betting on literally anything, which would obliterate the CFTC's ability to regulate prediction markets. If they win, every offshore prediction market suddenly has legal cover to operate freely in the US.",
-    "pub_iso": "2026-12-09T18:17:38+00:00",
-    "pub_display": "Dec 9"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVR5VTJ1X1dFaW1MVVR4MHAxVHZ1TGFNQVZkNjduOURoYXVSNDJWak9qeFJEM2hEQVRKQlBCS0JENDAzbHdxQzhWaW93NE8xdWNFTmYtOXNfVkViYnJvcUE2WnZZVWNfNkhDZlRBQUktcWJHODV2bXIya2tiYzZmYWhvTWlaZm12QjNubnB3?oc=5",
-    "title": "Polymarket Claims Free Speech Protections in \u2018Hail Mary\u2019 Effort to Avoid Ban",
-    "source": "WIRED",
-    "summary": "Polymarket is arguing it's constitutionally protected speech to let Americans bet on literally anything, which is a long shot against regulators who've already decided they hate prediction markets. If this actually works, every banned market relists immediately and the CFTC looks like it lost a Supreme Court battle it shouldn't have picked.",
-    "pub_iso": "2026-12-09T17:25:00+00:00",
-    "pub_display": "Dec 9"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ub0g2d3dmdmJESDZQV0JZZjJ2a25hQXJoYlNkS3dXTVhHTE1jdGZSUUZoNG5pWmNOWjRHZnFPYm04OVJpR3FTQm5BVVBKYnQ4QjRNczFlOTAzbk41dWFUdkhxOThuT1Z2Sk95N3hPYi1Lald3NWc?oc=5",
-    "title": "Polymarket\u2019s planned $1 billion raise has reportedly stalled as Kalshi pulls ahead",
-    "source": "Crypto Briefing",
-    "summary": "Polymarket's $1B funding round hit a wall while competitor Kalshi is stealing momentum, which is exactly what happens when you spend more time fighting regulators than building product. If you're holding POLY tokens or betting on Polymarket's market share, you should be nervous.",
-    "pub_iso": "2026-12-09T11:33:54+00:00",
-    "pub_display": "Dec 9"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnJyRUpNMkpPV0t0c21MMUY3TDZzelktZFRPdVJoSldsMkoxY3dDSGpjcXhmRkZIQlA3MmVwaUlxdWVGcG1sdzFHQ1g0MDNMMTU4NzZxbjI1YjhNQUpkSmcyX1gyNEZ0TzJYQjZkWFBlQllac0c4Q3ZKdm9tNEdoOF9KTzB5LXJfQzZVMWVGUG5lMkREQ1V5THBDbWhGc0lfSkxZckF3cDRsNXpfYzdrM0l3?oc=5",
     "title": "Bitcoin climbs back above $51,000, Kalshi reports",
     "source": "TradingView",
@@ -398,5 +374,29 @@
     "summary": "OpenAI's new GPT-6.3 Astra is apparently flying off the shelves faster than any previous model, which is wild given how saturated the AI market already is. If adoption is actually accelerating, the smart money bets on AI productivity plays outperforming and OpenAI's valuation staying elevated in any near-term fundraise markets.",
     "pub_iso": "2026-12-12T19:34:38+00:00",
     "pub_display": "Dec 12"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXpHdVg2bl8ybjVUdllKcUptYWdKbks0YTR4NkgwOFEzYldEZi1HQmdTSGQ1SnBNckZrcHRBTG8tN3lXS2VpSGU1Qk1sdWphZFdyWmRfRTFTNE50SWViUE1KTF9ZVFNjdFIxXzNXX0tLTHl3bE5GRkJJWENjMDZGMmxNc3owZ3NsZDBmUkF5amQ?oc=5",
+    "title": "Binance Wallet Prediction Markets: Scheduled Integration Upgrade on 2026-12-14",
+    "source": "Binance",
+    "summary": "Binance is rolling out prediction markets directly into its wallet in mid-December 2026, eliminating the friction of jumping between apps. If they nail execution, this tanks the value of standalone prediction market platforms that haven't integrated into major exchanges yet.",
+    "pub_iso": "2026-12-14T02:31:31+00:00",
+    "pub_display": "Dec 14"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbWJIMGRSZ3poU0dTWVg1bWdqa0tEQ09wSmFLX0xXaXJaTS1iRWJuOENGS2pwdWVDRC15UVZQMVZQbm1rWE02NG90b1RWM2Jfcmw1dmJ6YjJ5MUhjOVA2dktCWk53Y25adnM0SnRRdDAxX3p4LWxranRHUU0wUVRQMHZhV1pfZ3ZHaVIxcU55a2xVN0VpQUJnQ01jT3JRT2JSa3dsQ2I0Sk5JWHlrZVBJaHh6UUJHZThoOGVN?oc=5",
+    "title": "Bills vs. Packers Prediction Market Promos: Unlock Over $200 in Bonuses for SNF Tonight",
+    "source": "Action Network",
+    "summary": "Sportsbooks are throwing over $200 in bonuses at bettors for tonight's Bills-Packers Sunday Night Football matchup, which means the books expect massive action and are desperate to capture market share. If you're not locked in with at least one of these promos, you're leaving free money on the table, so stop reading this and go sign up before the lines move.",
+    "pub_iso": "2026-12-13T23:06:00+00:00",
+    "pub_display": "Dec 13"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObDc2Wnp3c1pOVENsUGFES2hSMWI3VUR6bXlOUEpmTkNSbXZwM2VIR1czTk85RTRKRkdwRkx5UEJLSGJHQmpYaGRab0RsbWRKOWpKUXdTS0I4NnNDUjVsY2N2ZUZLWkk1RHgwRjMweFdCTmp3NUhnNkMtWDJkV1VESzZlMXJWY05qRXdGVWpHUDNaQWQ2ajhZNTVOSUNHd0Y1OVV0cXZOblJiV1RCV1VVYWd0RjBxRFc1bmRXXzdjLTBpU1BZM3dvN01selk?oc=5",
+    "title": "Robinhood Pulls In $9B as Crypto Trading Slumps, Prediction Markets Boom",
+    "source": "Benzinga",
+    "summary": "Robinhood just hauled in $9B despite crypto trading falling off a cliff, which means prediction markets are carrying the weight of their business now. If you're betting on whether Robinhood stays profitable through a crypto downturn, you just got your answer: short the \"they collapse without Bitcoin mania\" thesis.",
+    "pub_iso": "2026-12-11T18:22:01+00:00",
+    "pub_display": "Dec 11"
   }
 ]
