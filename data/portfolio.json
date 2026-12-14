@@ -15580,8 +15580,8 @@
       "ytd_return_pct": 7.3,
       "win_count": 3,
       "loss_count": 0,
-      "open_count": 5,
-      "last_updated": "2026-12-13",
+      "open_count": 6,
+      "last_updated": "2026-12-14",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -15816,6 +15816,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "1f28cebf",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
+          "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 65.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-14",
+          "end_date_raw": "2026-12-23T04:59:00Z",
+          "end_date": "Dec 23",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -15833,7 +15851,7 @@
       "win_count": 0,
       "loss_count": 2,
       "open_count": 4,
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16007,13 +16025,13 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1067.68,
-      "total_pnl": 67.68,
-      "ytd_return_pct": 6.8,
-      "win_count": 3,
+      "current_balance": 1093.47,
+      "total_pnl": 93.47,
+      "ytd_return_pct": 9.3,
+      "win_count": 4,
       "loss_count": 0,
       "open_count": 6,
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-14",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -16244,10 +16262,10 @@
           "entry_date": "2026-12-07",
           "end_date_raw": "2026-12-13T20:30:00Z",
           "end_date": "Dec 13",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 0.0,
+          "exit_date": "2026-12-14",
+          "pnl": 25.79
         },
         {
           "trade_id": "0cb61794",
@@ -16370,6 +16388,24 @@
           "entry_date": "2026-12-13",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "924a6237",
+          "market_id": "KXNHLGAME-26DEC13CBJNYR-NYR",
+          "question": "New York R wins: New York R",
+          "url": "https://kalshi.com/markets/kxnhlgame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 87.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-14",
+          "end_date_raw": "2026-12-15T23:00:00Z",
+          "end_date": "Dec 15",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
