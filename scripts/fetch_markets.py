@@ -37,7 +37,10 @@ HOUSE_STYLE_PROMPT = (
     "NEVER use em dashes. Use a comma or start a new sentence instead. "
     "Short sentences. Active voice. Numbers as numerals ($2M, 47%). "
     "No hedging ('perhaps', 'might', 'could potentially'). No fluff. No filler. "
-    "Undetectable as AI. Write like a sharp human who has real skin in the game."
+    "Undetectable as AI. Write like a sharp human who has real skin in the game. "
+    "CRITICAL: Only state facts you are certain are true. Never invent specific competitors, "
+    "dates, events, people, films, companies, or other named entities. If you are not certain "
+    "a specific fact is true, leave it out entirely. Use the market data provided, not invented context."
 )
 
 # ── CONFIG ───────────────────────────────────────────────────────────────────
@@ -2360,7 +2363,12 @@ def generate_hero_take(hero: dict) -> dict:
                 "Write exactly 2 sentences for The Prob's hero market card.\n"
                 "Sentence 1: what the current probability level tells a trader — lead with the odds, not just the move.\n"
                 "Sentence 2: the alpha angle — is the current price right, what is mispriced, or what catalyst to watch next.\n"
-                "No em dashes. No hedging. No 'This market' opener. Write like someone with real skin in the game.\n\n"
+                "No em dashes. No hedging. No 'This market' opener. Write like someone with real skin in the game.\n"
+                "IMPORTANT: Only use facts present in the market data above. Do NOT invent or assume specific "
+                "competing films, events, companies, people, dates, or other named entities. "
+                "If you want to reference context beyond the data provided, keep it generic "
+                "(e.g. 'competing franchises' not 'Avatar 3 and a new Star Wars film'). "
+                "A wrong specific fact destroys credibility. When in doubt, leave it out.\n\n"
                 "Then on a new line write exactly one of:\n"
                 "DIRECTION: YES   (if you'd bet this resolves YES at current price)\n"
                 "DIRECTION: NO    (if you'd bet this resolves NO at current price)\n"
