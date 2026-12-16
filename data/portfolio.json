@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 17.4,
       "win_count": 6,
       "loss_count": 0,
-      "open_count": 2,
+      "open_count": 3,
       "last_updated": "2026-12-16",
       "trades": [
         {
@@ -15888,6 +15888,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "36d423f8",
+          "market_id": "nba-gsw-ind-2026-12-16",
+          "question": "Warriors vs. Pacers",
+          "url": "https://polymarket.com/event/nba-gsw-ind-2026-12-16",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 31.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-17T00:00:00Z",
+          "end_date": "Dec 17",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -15904,7 +15922,7 @@
       "ytd_return_pct": -40.0,
       "win_count": 0,
       "loss_count": 4,
-      "open_count": 1,
+      "open_count": 2,
       "last_updated": "2026-12-16",
       "trades": [
         {
@@ -16086,6 +16104,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "fa61beba",
+          "market_id": "KXNBAGAME-26DEC16GSWIND-IND",
+          "question": "Indiana wins: Indiana",
+          "url": "https://kalshi.com/markets/kxnbagame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 68.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-19T00:00:00Z",
+          "end_date": "Dec 19",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16102,7 +16138,7 @@
       "ytd_return_pct": 14.5,
       "win_count": 6,
       "loss_count": 0,
-      "open_count": 3,
+      "open_count": 4,
       "last_updated": "2026-12-16",
       "trades": [
         {
@@ -16550,6 +16586,24 @@
           "entry_date": "2026-12-16",
           "end_date_raw": "2026-12-23T04:59:00Z",
           "end_date": "Dec 23",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "4059d2ba",
+          "market_id": "nba-gsw-ind-2026-12-16",
+          "question": "Warriors vs. Pacers",
+          "url": "https://polymarket.com/event/nba-gsw-ind-2026-12-16",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 31.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-17T00:00:00Z",
+          "end_date": "Dec 17",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
