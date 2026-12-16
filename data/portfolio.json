@@ -15575,13 +15575,13 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1124.49,
-      "total_pnl": 124.49,
-      "ytd_return_pct": 12.4,
-      "win_count": 5,
+      "current_balance": 1173.74,
+      "total_pnl": 173.74,
+      "ytd_return_pct": 17.4,
+      "win_count": 6,
       "loss_count": 0,
-      "open_count": 5,
-      "last_updated": "2026-12-15",
+      "open_count": 2,
+      "last_updated": "2026-12-16",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -15722,10 +15722,10 @@
           "entry_date": "2026-12-07",
           "end_date_raw": "2026-12-15T20:29:00Z",
           "end_date": "Dec 15",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 96.0,
+          "exit_date": "2026-12-16",
+          "pnl": 49.25
         },
         {
           "trade_id": "2b24f730",
@@ -15740,10 +15740,10 @@
           "entry_date": "2026-12-08",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
         },
         {
           "trade_id": "5fb51bc5",
@@ -15776,10 +15776,10 @@
           "entry_date": "2026-12-11",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
         },
         {
           "trade_id": "c301fd97",
@@ -15866,6 +15866,24 @@
           "entry_date": "2026-12-15",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
+          "status": "closed",
+          "exit_prob": null,
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
+        },
+        {
+          "trade_id": "1b21de17",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
+          "question": "US x Iran effective ceasefire continues through December 18, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 85.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-19T04:59:00Z",
+          "end_date": "Dec 19",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
@@ -15881,13 +15899,13 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 700.0,
-      "total_pnl": -300.0,
-      "ytd_return_pct": -30.0,
+      "current_balance": 600.0,
+      "total_pnl": -400.0,
+      "ytd_return_pct": -40.0,
       "win_count": 0,
-      "loss_count": 3,
-      "open_count": 2,
-      "last_updated": "2026-12-15",
+      "loss_count": 4,
+      "open_count": 1,
+      "last_updated": "2026-12-16",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -15956,10 +15974,10 @@
           "entry_date": "2026-12-08",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
         },
         {
           "trade_id": "733747b9",
@@ -16028,10 +16046,10 @@
           "entry_date": "2026-12-12",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 96.0,
+          "exit_date": "2026-12-16",
+          "pnl": -100.0
         },
         {
           "trade_id": "0b1644cd",
@@ -16050,6 +16068,24 @@
           "exit_prob": 0.7,
           "exit_date": "2026-12-15",
           "pnl": -100.0
+        },
+        {
+          "trade_id": "102e89ff",
+          "market_id": "israel-x-iran-ceasefire-continues-through-december-25",
+          "question": "Israel x Iran ceasefire continues through December 25?",
+          "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 94.7,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-26T04:59:00Z",
+          "end_date": "Dec 26",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16066,8 +16102,8 @@
       "ytd_return_pct": 14.5,
       "win_count": 6,
       "loss_count": 0,
-      "open_count": 4,
-      "last_updated": "2026-12-15",
+      "open_count": 2,
+      "last_updated": "2026-12-16",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -16370,10 +16406,10 @@
           "entry_date": "2026-12-11",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
         },
         {
           "trade_id": "3ad500c0",
@@ -16442,10 +16478,10 @@
           "entry_date": "2026-12-14",
           "end_date_raw": "2026-12-15T23:00:00Z",
           "end_date": "Dec 15",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
         },
         {
           "trade_id": "eafb9a06",
@@ -16478,6 +16514,24 @@
           "entry_date": "2026-12-15",
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
+          "status": "closed",
+          "exit_prob": null,
+          "exit_date": "2026-12-16",
+          "pnl": 0.0
+        },
+        {
+          "trade_id": "acdb3232",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-18-20261130",
+          "question": "US x Iran effective ceasefire continues through December 18, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 85.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-19T04:59:00Z",
+          "end_date": "Dec 19",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
