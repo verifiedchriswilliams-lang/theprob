@@ -16102,7 +16102,7 @@
       "ytd_return_pct": 14.5,
       "win_count": 6,
       "loss_count": 0,
-      "open_count": 2,
+      "open_count": 3,
       "last_updated": "2026-12-16",
       "trades": [
         {
@@ -16532,6 +16532,24 @@
           "entry_date": "2026-12-16",
           "end_date_raw": "2026-12-19T04:59:00Z",
           "end_date": "Dec 19",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "2700b46b",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
+          "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 73.0,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-16",
+          "end_date_raw": "2026-12-23T04:59:00Z",
+          "end_date": "Dec 23",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
