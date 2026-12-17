@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 22.0,
       "win_count": 7,
       "loss_count": 0,
-      "open_count": 4,
+      "open_count": 5,
       "last_updated": "2026-12-17",
       "trades": [
         {
@@ -15942,6 +15942,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "d2db884c",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
+          "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 75.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-17",
+          "end_date_raw": "2026-12-26T04:59:00Z",
+          "end_date": "Dec 26",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -15958,7 +15976,7 @@
       "ytd_return_pct": -50.0,
       "win_count": 0,
       "loss_count": 5,
-      "open_count": 3,
+      "open_count": 4,
       "last_updated": "2026-12-17",
       "trades": [
         {
@@ -16194,6 +16212,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "60d01d32",
+          "market_id": "marine-le-pen-french-presidential-odds-leader-on-december-31",
+          "question": "Marine Le Pen French presidential odds leader on December 31?",
+          "url": "https://polymarket.com/event/french-presidential-odds-leader-on-december-31",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 85.2,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-17",
+          "end_date_raw": "2026-12-31T17:00:00Z",
+          "end_date": "Dec 31",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16210,7 +16246,7 @@
       "ytd_return_pct": 19.1,
       "win_count": 7,
       "loss_count": 0,
-      "open_count": 5,
+      "open_count": 6,
       "last_updated": "2026-12-17",
       "trades": [
         {
@@ -16711,6 +16747,24 @@
           "amount": 100.0,
           "entry_date": "2026-12-17",
           "end_date_raw": "2026-12-24T08:15:00Z",
+          "end_date": "Dec 24",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "f8e34da3",
+          "market_id": "cricilt20-emi-dub-2026-12-17",
+          "question": "International League T20: Mi Emirates vs Dubai Capitals",
+          "url": "https://polymarket.com/event/cricilt20-emi-dub-2026-12-17",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 8.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-17",
+          "end_date_raw": "2026-12-24T14:30:00Z",
           "end_date": "Dec 24",
           "status": "open",
           "exit_prob": null,
