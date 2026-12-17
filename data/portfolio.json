@@ -15976,7 +15976,7 @@
       "ytd_return_pct": -50.0,
       "win_count": 0,
       "loss_count": 5,
-      "open_count": 4,
+      "open_count": 5,
       "last_updated": "2026-12-17",
       "trades": [
         {
@@ -16230,6 +16230,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "978fd469",
+          "market_id": "israel-x-iran-ceasefire-continues-through-december-25",
+          "question": "Israel x Iran ceasefire continues through December 25?",
+          "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 94.8,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-17",
+          "end_date_raw": "2026-12-26T04:59:00Z",
+          "end_date": "Dec 26",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16246,7 +16264,7 @@
       "ytd_return_pct": 19.1,
       "win_count": 7,
       "loss_count": 0,
-      "open_count": 6,
+      "open_count": 7,
       "last_updated": "2026-12-17",
       "trades": [
         {
@@ -16766,6 +16784,24 @@
           "entry_date": "2026-12-17",
           "end_date_raw": "2026-12-24T14:30:00Z",
           "end_date": "Dec 24",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "96cfc982",
+          "market_id": "cs2-lag-mars-2026-12-17",
+          "question": "Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs",
+          "url": "https://polymarket.com/event/cs2-lag-mars-2026-12-17",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 19.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-17",
+          "end_date_raw": "2026-12-18T08:00:00Z",
+          "end_date": "Dec 18",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
