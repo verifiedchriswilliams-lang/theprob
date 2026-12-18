@@ -1317,6 +1317,22 @@ def us_audience_bonus(m: dict) -> float:
 
 # ── BUZZ / INTEREST SCORING ──────────────────────────────────────────────────
 
+HERO_MIN_ATTENTION_24H = 25_000   # non-sports hero needs >= $25K traded TODAY across its whole event
+
+def attention_24h(m: dict) -> float:
+    """
+    24h trading attention for a market. Non-sports: the larger of the contract's own
+    24h volume and its parent event's 24h volume, because a hot event (a movie release,
+    an election) splits its activity across many contracts. Polymarket's Trending ranks
+    by event-level volume for the same reason. Sports keep contract-level volume, which
+    has its own tournament tuning elsewhere.
+    """
+    vol = m.get("volume_24h", 0) or 0
+    if is_sports_market(m):
+        return vol
+    return max(vol, m.get("event_volume_24h", 0) or 0)
+
+
 def score_market(m: dict) -> float:
     """
     Composite buzz score prioritising:
@@ -1377,7 +1393,7 @@ def score_market(m: dict) -> float:
     # aggregate. NCAA team contracts split $19M (Poly) / $163M (Kalshi) across many
     # contracts — using event_volume restores the full event scale for scoring.
     volume      = max(m["volume"], m.get("event_volume", 0))
-    volume_24h  = m.get("volume_24h", 0) or 0
+    volume_24h  = attention_24h(m)
     prob        = m["prob"]
 
     # 1. Price-move signal — volume-tiered cap (tightened Mar 28 2026).
@@ -1447,6 +1463,10 @@ def score_market(m: dict) -> float:
         featured_bonus = 20.0   # one platform's editorial pick
     else:
         featured_bonus = 0.0
+    # A curation flag only matters if people are actually trading it today. A featured
+    # market with under $25K of event activity in 24h gets a quarter of the bonus.
+    if featured_bonus and volume_24h < HERO_MIN_ATTENTION_24H:
+        featured_bonus *= 0.25
 
     # 9. Kalshi bid-ask spread signal — tight spread means active order book.
     #    Formula: max(0, 1 - spread/10) → 1pt at 0 spread, 0pt at 10+ spread.
@@ -1636,7 +1656,7 @@ def pick_hero(markets: list[dict], recent_topics: list[str] | None = None,
         # event_volume collapses these back to the true event scale.
         if (max(m["volume"], m.get("event_volume", 0)) >= HERO_MIN_VOLUME
             or (is_sports_market(m) and m.get("volume_24h", 0) >= HERO_SPORTS_MIN_VOLUME_24H))
-        and m.get("volume_24h", 0) >= HERO_MIN_24H_VOLUME  # must be actively trading TODAY
+        and attention_24h(m) >= (HERO_MIN_24H_VOLUME if is_sports_market(m) else HERO_MIN_ATTENTION_24H)  # must be actively trading TODAY
         and not is_effectively_resolved(m)
         and not is_past_close(m)
         and not is_junk_market(m)
@@ -1662,6 +1682,10 @@ def pick_hero(markets: list[dict], recent_topics: list[str] | None = None,
                     #   — the Knicks in the Finals is still the story even if odds held flat
                     if (m.get("volume_24h", 0) >= 300_000
                             and abs(m.get("change_pts", 0)) >= 20):
+                        penalty = min(penalty, 40.0)
+                    # Gate 3: event-level attention of $250K+ in 24h (e.g. a blockbuster's
+                    # release day). The story is still the story; don't bury it.
+                    elif attention_24h(m) >= 250_000:
                         penalty = min(penalty, 40.0)
                     elif (m.get("volume_24h", 0) >= 500_000
                           and m.get("display_category", "") in ("Sports", "Finance", "Politics")):
@@ -1743,7 +1767,7 @@ def pick_hero(markets: list[dict], recent_topics: list[str] | None = None,
     fresh_movers = [
         c for c in deduped_candidates
         if abs(c["change_pts"]) >= HERO_MIN_CHANGE_PTS          # meaningful price move, OR
-        or c.get("volume_24h", 0) >= HERO_VOLUME_GATE           # $500K+ 24h: money IS the story
+        or attention_24h(c) >= HERO_VOLUME_GATE                 # $500K+ 24h: money IS the story
         or (is_sports_market(c) and c.get("volume_24h", 0) >= HERO_SPORTS_VOLUME_GATE)  # live game/tournament
     ]
 
@@ -1761,7 +1785,22 @@ def pick_hero(markets: list[dict], recent_topics: list[str] | None = None,
     print(f"\n  Hero selection pool: {len(pool)} unique topics (gates: ≥{HERO_MIN_CHANGE_PTS}pt move OR ≥${HERO_VOLUME_GATE//1000}K 24h vol OR sports ≥${HERO_SPORTS_VOLUME_GATE//1000}K 24h, deduped from {len(base_candidates)} candidates)")
     if recent_topics:
         print(f"  Repeat penalty (cumulative: {HERO_REPEAT_PENALTY_PER_DAY}) applied to: {recent_topics}")
-    top3 = sorted(pool, key=hero_score, reverse=True)[:3]
+    # Trending trio: max 2 per category so one franchise can't fill the whole carousel.
+    ranked = sorted(pool, key=hero_score, reverse=True)
+    top3, cat_counts = [], {}
+    for c in ranked:
+        cat = c.get("display_category", "")
+        if cat_counts.get(cat, 0) >= 2:
+            continue
+        top3.append(c)
+        cat_counts[cat] = cat_counts.get(cat, 0) + 1
+        if len(top3) == 3:
+            break
+    for c in ranked:
+        if len(top3) == 3:
+            break
+        if c not in top3:
+            top3.append(c)
     for i, m in enumerate(top3):
         penalty = 0
         if recent_topics:

@@ -379,6 +379,8 @@ RULES:
 
 STEP 3 — Select the strongest candidate based on: clarity, curiosity, trading intelligence value, accuracy, and distinctiveness from recent sends.
 
+Do the Step 1 analysis silently. Do NOT write it out. Your entire reply must be exactly the format below and nothing else.
+
 Output format:
 CANDIDATES:
 1. [subject line]
@@ -390,29 +392,47 @@ CANDIDATES:
 SELECTED: [the best one]
 ANGLE: [which angle you chose]"""
 
-    response = claude(prompt, max_tokens=400)
-    if not response:
-        direction = "up" if change > 0 else "down"
-        return f"The crowd moved {abs(change)} pts {direction} on this one"
+    def topic_fallback() -> str:
+        short_q = re.sub(r"\s+", " ", q).strip().rstrip("?")
+        if len(short_q) > 48:
+            short_q = short_q[:47].rstrip() + "…"
+        return f"{short_q}: odds moved {abs(change)} pts today" if short_q else "Today's biggest move in prediction markets"
 
     def clean_subject(s: str) -> str:
         """Strip markdown formatting characters from a subject line."""
         return re.sub(r'[*_`#]', '', s).strip().strip('"').strip("'")
 
-    # Extract the SELECTED line
-    for line in response.split("\n"):
-        if line.strip().upper().startswith("SELECTED:"):
-            subject = clean_subject(line.split(":", 1)[1])
-            if subject:
-                return subject
+    def valid_subject(s: str) -> bool:
+        # Reject empty, absurdly short, or leaked analysis prompts like "What happened?"
+        banned = {"what happened?", "what is the market currently pricing?"}
+        return len(s) >= 15 and s.lower() not in banned and not s.upper().startswith(("CANDIDATES", "ANGLE", "STEP"))
 
-    # Fallback: take first candidate
-    for line in response.split("\n"):
-        m = re.match(r"^1\.\s*(.+)$", line.strip())
-        if m:
-            return clean_subject(m.group(1))
+    for attempt in range(2):
+        response = claude(prompt, max_tokens=1000)
+        if not response:
+            continue
 
-    return response.split("\n")[0].strip()[:80]
+        # Preferred: the SELECTED line
+        for line in response.split("\n"):
+            if line.strip().upper().startswith("SELECTED:"):
+                subject = clean_subject(line.split(":", 1)[1])
+                if valid_subject(subject):
+                    return subject
+
+        # Fallback: first numbered line AFTER the CANDIDATES: header only
+        if "CANDIDATES:" in response.upper():
+            after = response[response.upper().index("CANDIDATES:") + len("CANDIDATES:"):]
+            for line in after.split("\n"):
+                m = re.match(r"^1\.\s*(.+)$", line.strip())
+                if m:
+                    subject = clean_subject(m.group(1).strip("[]"))
+                    if valid_subject(subject):
+                        return subject
+                    break
+
+        print(f"  [WARN] Subject generation attempt {attempt + 1} produced no usable subject. Raw: {response[:200]!r}")
+
+    return topic_fallback()
 
 # ── GLOBAL STYLES (injected into <head>) ─────────────────────────────────────
 
