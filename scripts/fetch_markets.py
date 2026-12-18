@@ -349,6 +349,7 @@ def fetch_polymarket() -> list[dict]:
             {"order": "volume",     "pages": 2},
         ]
 
+        trend_count = 0   # events from the 24h-volume-ordered pass; position = Polymarket trending rank
         for cfg in fetch_configs:
             offset = 0
             for page in range(cfg["pages"]):
@@ -378,10 +379,13 @@ def fetch_polymarket() -> list[dict]:
                 except requests.RequestException as e:
                     print(f"    [WARN] Polymarket fetch failed (page {page+1}): {e}")
                     break
+            if cfg["order"] == "volume24hr":
+                trend_count = len(all_events)
 
         print(f"  Polymarket unique events after dedup: {len(all_events)}")
 
-        for event in all_events:
+        for ev_idx, event in enumerate(all_events):
+            poly_trend_rank = ev_idx + 1 if ev_idx < trend_count else None
             # Category comes from the event-level tags
             event_tags  = event.get("tags", []) or []
             display_cat = poly_category_from_tags(event_tags)
@@ -444,6 +448,7 @@ def fetch_polymarket() -> list[dict]:
                         "featured":         bool(event.get("featured", False)),
                         "event_volume":     ev_volume,
                         "event_volume_24h": ev_volume_24h,
+                        "poly_trend_rank":  poly_trend_rank,
                     })
                 except (ValueError, IndexError, KeyError):
                     continue
@@ -997,6 +1002,16 @@ def fetch_kalshi() -> list[dict]:
     except Exception as e:
         print(f"[WARN] Kalshi fetch failed: {e}")
 
+    # Kalshi exposes no trending endpoint we can rely on, so approximate it: group markets
+    # by series URL, sum 24h volume, and rank series by that total.
+    series_24h: dict[str, float] = {}
+    for m in markets:
+        series_24h[m["url"]] = series_24h.get(m["url"], 0.0) + (m.get("volume_24h", 0) or 0)
+    kalshi_rank = {u: i + 1 for i, (u, _) in enumerate(sorted(series_24h.items(), key=lambda kv: -kv[1]))}
+    for m in markets:
+        m["event_volume_24h"]   = series_24h[m["url"]]
+        m["kalshi_trend_rank"]  = kalshi_rank[m["url"]]
+
     print(f"  Got {len(markets)} Kalshi markets total")
     raw_cats  = sorted(set(m.get("category", "EMPTY") for m in markets))
     disp_cats = sorted(set(m.get("display_category", "UNSET") for m in markets))
@@ -1468,6 +1483,17 @@ def score_market(m: dict) -> float:
     if featured_bonus and volume_24h < HERO_MIN_ATTENTION_24H:
         featured_bonus *= 0.25
 
+    # 8b. Platform trending rank. Polymarket and Kalshi have far more traffic data than we do
+    #     on what deserves the top of a page. Polymarket rank = position in its 24h-volume
+    #     ordering; Kalshi rank = series ranked by combined 24h volume (approximation).
+    #     Top 3: +12, top 10: +8, top 25: +4. Sports get half (their own tuning applies).
+    def _rank_pts(rank):
+        if not rank:
+            return 0.0
+        return 12.0 if rank <= 3 else 8.0 if rank <= 10 else 4.0 if rank <= 25 else 0.0
+    trend_pts = _rank_pts(m.get("poly_trend_rank")) + _rank_pts(m.get("kalshi_trend_rank"))
+    trend_rank_bonus = min(trend_pts, 15.0) * (0.5 if is_sports_market(m) else 1.0)
+
     # 9. Kalshi bid-ask spread signal — tight spread means active order book.
     #    Formula: max(0, 1 - spread/10) → 1pt at 0 spread, 0pt at 10+ spread.
     #    Kalshi-only (Polymarket uses AMM, spread not applicable).
@@ -1509,7 +1535,7 @@ def score_market(m: dict) -> float:
 
     return (move_score + vol_24h_score + vol_total_score + prob_interest
             + trade_bonus + urgency + recency_bonus
-            + featured_bonus + spread_signal + trends_bonus + us_bonus
+            + featured_bonus + trend_rank_bonus + spread_signal + trends_bonus + us_bonus
             + resolution_penalty)
 
 def get_series_key(m: dict) -> str:
