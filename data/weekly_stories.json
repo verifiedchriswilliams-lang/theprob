@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa0RWbHQ5dWQxNmtUd2xJQnppZ1JTVEp4YW1rSE1Jdlh2Umctb29IZUlzaDBPM2dmc2Z5SXBkTEJiU1dRZVc4R0JXQnRlOG5xX0QzYm01Mmw2ZzlJSWg1R2JtMGJCRjFhQzQyTmVySDg0SWx2QlFMY09La0EyZ3BfZ1dONWo3cHZXcUM2Nm92XzdKN3d6VnhnQnVXc0V1M2dSd3FfMXln?oc=5",
-    "title": "New Yorkers under 21 lost $9M on Kalshi this year, disgusted City Council members reveal",
-    "source": "New York Post",
-    "summary": "New York's under-21 crowd dumped $9M into Kalshi's election markets this year, which apparently qualifies as a scandal worth City Council grandstanding about. Regulators are coming for prediction markets whether they like it or not, so short Kalshi's regulatory risk.",
-    "pub_iso": "2026-12-14T22:51:00+00:00",
-    "pub_display": "Dec 14"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmx0YnVySkxFM1RnWl9mVFpRdHUxV0lSMTBqb3NfQ2lfVFVIbEhZLVFNNWJlTFVrbENRRTllM29ISjYyVXMwcEVINm5tcXNFQkJqUWc0SlY1dVF3d3dyQTlBSTVRTXJpTk1ickxTSmRsS0Q0UWNaWnNHLWY5ZlBRYzhCYnZnN044a29GNl9rZkg0U3RzWjhzVFZqUlo?oc=5",
-    "title": "Congress wants DOD to penalize insider trading on prediction markets",
-    "source": "DefenseScoop",
-    "summary": "Congress is pushing the Pentagon to crack down on defense officials trading on prediction markets using non-public information, basically treating it like regular securities insider trading. If passed, this kills the most profitable edge in political betting: being a bureaucrat who actually knows what's happening.",
-    "pub_iso": "2026-12-14T21:21:02+00:00",
-    "pub_display": "Dec 14"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0txNmVoakhpd005YW1Yb0NmVngxNVZIOUtvV1h0OVRPNzcwUlk2YmJHblRvN1YyTmJQNU9KY0YtSTE4eTRFaFhGMG9aZEl6ZExZaThCVjhDNlEwamM3UWx2REVqYWI5Qlg5dUdidHVWYWJGTERHMm5tTm5OVDRCWUNNWU5zbUljTGM5ZndjY3NFQzBfR09vZXF0WWdMMnNRVG9abg?oc=5",
-    "title": "A collision between markets: The Kalshi litigation before the Supreme Court",
-    "source": "SCOTUSblog",
-    "summary": "Kalshi's Supreme Court battle could reshape whether prediction markets can bet on political and economic events, or whether the CFTC gets to keep them in a regulatory chokehold. If Kalshi wins, you're looking at dramatically expanded markets and probably a rush of new platforms launching political prediction products.",
-    "pub_iso": "2026-12-14T14:31:34+00:00",
-    "pub_display": "Dec 14"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaUtoOWhraVRIbVlRXzA4Slh2MW44SWRndW9Kdzg0SU4yaU5jaW9sUTZJM2U0NzN2MlJCVEMyeWdCOVlLNHBRSjBjNWpmVlgzV0ppbHJNWFRlbzNrNjdGYV9TSXhuUzFTY2pvTW52bWhLcjVlM0tkUXZDVTlIVkpxWWRkbDBwa2NSVjBqREFvcW1HMXdVTlY4UWx5NXdMQmZLNWNTS1NoeVlqUQ?oc=5",
-    "title": "Probability has become a menace - but I refuse to be predicted",
-    "source": "The Guardian",
-    "summary": "Someone's tired of being algorithmically profiled and is making a stand against predictive systems that treat humans like data points. The contrarian play here is betting against surveillance-dependent business models, because regulators are finally noticing that people hate this stuff more than tech companies want to admit.",
-    "pub_iso": "2026-12-15T15:57:00+00:00",
-    "pub_display": "Dec 15"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeElsTVMxSEF0dzZGR1ROR0V2VWNKZ2pYVE9hcjV4S3FTQXpxb3VIUHBrMWU0N0NSSEpNc2R0ZzdGWGhUb3JOSVpEWGR3RU8xNExRTmZOR1Jkd0FOdWwwZ2tNcmw0MEJhVXpUN1BpQlRCSTIxQlhDd3hlRk10eXlOMDVLRGsyRXA1a2J2QXlQMTdkTkdMdkpxdDJfc3hVUEliT3NOUTNQUDFaX0dLM1BDdzZyaw?oc=5",
     "title": "49ers Surging in Kalshi Super Bowl Market; Chiefs Trending Down",
     "source": "Sports Illustrated",
@@ -398,5 +366,37 @@
     "summary": "Bitcoin traders on Kalshi are pricing in a 50-50 shot that BTC crashes to $25K before it moonshots to $100K, which basically means they're betting on near-term carnage. If you think the crypto bounce has real legs, this is free money on the $100K side.",
     "pub_iso": "2026-12-16T21:18:51+00:00",
     "pub_display": "Dec 16"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVFJMdTZrbWt6Q1N3Q2NLZ25lQW1lajJ2aU9idGp6VU9NNTY0T2JLMTJoajVTaFltZmEwbkFPbVJ4ZHBacWl4YXZTb0EteDA5WlprMHN1ZDQ4UFF0bF9mSm42RzBFYVo1OG1NekRWMlZBR3ppSzVVNGduSEtPSE8xUFkwTzY2SzBoLUJJSF9NRDhLQ1NjOFRUSDhIb3NNSDlQQXZJSnFrVVRxUEw3TWw5VWlTazdoQUxSbERTbUlTUlY?oc=5",
+    "title": "Demand for Sports Assets Blew Past Expectations in 2026",
+    "source": "Bloomberg.com",
+    "summary": "Sports assets just crushed forecasts in 2026, signaling investor appetite for betting rights and media deals is way hotter than anyone expected. If you're holding positions on franchise valuations or media rights auctions going higher, you're probably sitting pretty right now.",
+    "pub_iso": "2026-12-18T16:00:01+00:00",
+    "pub_display": "Dec 18"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3hkaHV0UDlhelpGWWFHTnFSa3kwYzVSSTRLckdMVEFmMnJPYVdQQ0lNMUZtQXE4TlNYV0J2Z2x3WDJpWHhHOGVsUzRrZUNHeVZWenVoQ0k2anNHcDU3SXZmTDd5QWdGTi1pVXp1VWJoNjVhbGIzaWZNVDJDV0R1NEwtam5XY3JpVVpJeHFuczZaOHYzVUtteXk2UHdsWk9MR3J6T2tn?oc=5",
+    "title": "Brock Purdy MVP Market on Kalshi Continues to Expand",
+    "source": "Sports Illustrated",
+    "summary": "Brock Purdy's MVP odds are getting real money thrown at them on Kalshi, suggesting sharp bettors think Vegas is underpricing the 49ers' backup QB's legitimate shot at the award. If you've got him at higher odds elsewhere, that's free money on the table.",
+    "pub_iso": "2026-12-18T15:39:24+00:00",
+    "pub_display": "Dec 18"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0xoeVVlQ3dabVlRMnVzcFNCZVRjTmRCWFVrX3VmUEk3QUFicG1VVV9NWW91VnJXd0E3VU5OcG9PUHdhR3hHMG9QSXhtVHdFSThWVXRlcGFrc0xKVFpFWjlwcndfdUJEeW9FT2Z6ODRVdHRYMk8yMm1nTERNT0E3UkM5SW5YWTk0YmpFTXBybi1YOXNHQ2tFQ2tsdmRPWjZ2WGJPZUFTeW1DZTZ3SVFZWnFNcDFXVlZ1MkE?oc=5",
+    "title": "2027 Heisman Trophy Market on Kalshi: Malachi Toney, Dante Moore Lead",
+    "source": "Sports Illustrated",
+    "summary": "Kalshi opened betting on the 2027 Heisman with Malachi Toney and Dante Moore as favorites, which is wild considering neither has started a college season yet. If you think the odds are overweighting name recognition over actual on-field performance, you've got 2+ years to fade the hype.",
+    "pub_iso": "2026-12-18T14:00:03+00:00",
+    "pub_display": "Dec 18"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHo1WWcxbGRCUWhsNHJOdTNEVzJlOWhNSG80VVVkZkhWTXE5enBQZUJBa0Q2Vi1LNjBFempHU1paVUFUelJ5NjNiRE5NNExVcUMzV1U1NEp5SUMwTXlPZHpkVHVTWjR6bzh4MklxRHRkQ1ZJNHBwV3pzUmp0cVZtdG1Gd2hZTUpOUDBBdXIxWXZXZVk4NGhUU0FRaW1pWU11ZkxSc3I5WDcwclA4b2RrNWttYWY4Z1VaaTlBdA?oc=5",
+    "title": "Arch Manning Next Team Market on Kalshi Points to One of Two Outcomes",
+    "source": "Sports Illustrated",
+    "summary": "Kalshi's new Arch Manning market is essentially a binary bet on whether the Texas QB prospect lands with one of two specific NFL teams, narrowing down the chaos of draft speculation into something actually tradeable. If you think the consensus is overweighting one team relative to the other, this is your chance to get specific with real money instead of just yelling into the void about draft order.",
+    "pub_iso": "2026-12-18T12:00:00+00:00",
+    "pub_display": "Dec 18"
   }
 ]
