@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 27.3,
       "win_count": 9,
       "loss_count": 0,
-      "open_count": 6,
+      "open_count": 7,
       "last_updated": "2026-12-18",
       "trades": [
         {
@@ -16014,6 +16014,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "0efc5d2d",
+          "market_id": "will-avengers-doomsday-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944211",
+          "question": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+          "url": "https://polymarket.com/event/which-movie-has-2nd-biggest-opening-weekend-in-2026-20260722231944202",
+          "source": "Polymarket",
+          "display_category": "Culture",
+          "entry_prob": 34.8,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-18",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16354,7 +16372,7 @@
       "ytd_return_pct": 20.8,
       "win_count": 8,
       "loss_count": 0,
-      "open_count": 8,
+      "open_count": 9,
       "last_updated": "2026-12-18",
       "trades": [
         {
@@ -16941,6 +16959,24 @@
           "source": "Polymarket",
           "display_category": "Politics",
           "entry_prob": 13.0,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-18",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "20883a80",
+          "market_id": "will-avengers-doomsday-have-the-2nd-best-domestic-opening-weekend-in-2026-20260722231944211",
+          "question": "Will Avengers: Doomsday have the 2nd best domestic opening weekend in 2026?",
+          "url": "https://polymarket.com/event/which-movie-has-2nd-biggest-opening-weekend-in-2026-20260722231944202",
+          "source": "Polymarket",
+          "display_category": "Culture",
+          "entry_prob": 34.8,
           "direction": "NO",
           "amount": 100.0,
           "entry_date": "2026-12-18",
