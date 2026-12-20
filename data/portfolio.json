@@ -15581,7 +15581,7 @@
       "win_count": 9,
       "loss_count": 0,
       "open_count": 8,
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -15974,10 +15974,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2026-12-20T00:00:00Z",
           "end_date": "Dec 20",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-20",
+          "pnl": 0.0
         },
         {
           "trade_id": "802a6507",
@@ -16068,6 +16068,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "3add9c9e",
+          "market_id": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+          "question": "AI labs announce 2 Millennium solutions in 2026?",
+          "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+          "source": "Polymarket",
+          "display_category": "Technology",
+          "entry_prob": 78.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-20",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16085,7 +16103,7 @@
       "win_count": 0,
       "loss_count": 7,
       "open_count": 3,
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16409,7 +16427,7 @@
       "win_count": 8,
       "loss_count": 0,
       "open_count": 10,
-      "last_updated": "2026-12-19",
+      "last_updated": "2026-12-20",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -16964,10 +16982,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2026-12-20T00:00:00Z",
           "end_date": "Dec 20",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-20",
+          "pnl": 0.0
         },
         {
           "trade_id": "9682869e",
@@ -17072,6 +17090,24 @@
           "entry_date": "2026-12-19",
           "end_date_raw": "2026-12-21T20:30:00Z",
           "end_date": "Dec 21",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "ad9fc3ea",
+          "market_id": "will-ai-solve-2-more-millennium-prize-problems-in-2026",
+          "question": "AI labs announce 2 Millennium solutions in 2026?",
+          "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+          "source": "Polymarket",
+          "display_category": "Technology",
+          "entry_prob": 78.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-20",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
