@@ -15575,12 +15575,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1272.74,
-      "total_pnl": 272.74,
-      "ytd_return_pct": 27.3,
-      "win_count": 9,
+      "current_balance": 1340.35,
+      "total_pnl": 340.35,
+      "ytd_return_pct": 34.0,
+      "win_count": 11,
       "loss_count": 0,
-      "open_count": 8,
+      "open_count": 6,
       "last_updated": "2026-12-20",
       "trades": [
         {
@@ -15830,10 +15830,10 @@
           "entry_date": "2026-12-14",
           "end_date_raw": "2026-12-23T04:59:00Z",
           "end_date": "Dec 23",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 95.0,
+          "exit_date": "2026-12-20",
+          "pnl": 52.67
         },
         {
           "trade_id": "d2b49322",
@@ -16010,10 +16010,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 4.5,
+          "exit_date": "2026-12-20",
+          "pnl": 14.94
         },
         {
           "trade_id": "0efc5d2d",
@@ -16097,12 +16097,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 300.0,
-      "total_pnl": -700.0,
-      "ytd_return_pct": -70.0,
+      "current_balance": 200.0,
+      "total_pnl": -800.0,
+      "ytd_return_pct": -80.0,
       "win_count": 0,
-      "loss_count": 7,
-      "open_count": 3,
+      "loss_count": 8,
+      "open_count": 2,
       "last_updated": "2026-12-20",
       "trades": [
         {
@@ -16352,10 +16352,10 @@
           "entry_date": "2026-12-17",
           "end_date_raw": "2026-12-31T17:00:00Z",
           "end_date": "Dec 31",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 95.2,
+          "exit_date": "2026-12-20",
+          "pnl": -100.0
         },
         {
           "trade_id": "978fd469",
@@ -16421,12 +16421,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1208.21,
-      "total_pnl": 208.21,
-      "ytd_return_pct": 20.8,
-      "win_count": 8,
+      "current_balance": 1260.14,
+      "total_pnl": 260.14,
+      "ytd_return_pct": 26.0,
+      "win_count": 10,
       "loss_count": 0,
-      "open_count": 10,
+      "open_count": 8,
       "last_updated": "2026-12-20",
       "trades": [
         {
@@ -16874,10 +16874,10 @@
           "entry_date": "2026-12-16",
           "end_date_raw": "2026-12-23T04:59:00Z",
           "end_date": "Dec 23",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 95.0,
+          "exit_date": "2026-12-20",
+          "pnl": 36.99
         },
         {
           "trade_id": "4059d2ba",
@@ -17018,10 +17018,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 4.5,
+          "exit_date": "2026-12-20",
+          "pnl": 14.94
         },
         {
           "trade_id": "20883a80",
