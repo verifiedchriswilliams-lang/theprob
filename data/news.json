@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 20, 2026 \u00b7 8:56 PM ET",
-  "updated_iso": "2026-12-21T01:56:17.810499+00:00",
+  "updated": "Dec 21, 2026 \u00b7 6:25 AM ET",
+  "updated_iso": "2026-12-21T11:25:32.546291+00:00",
   "homepage_count": 3,
   "articles": [
     {
@@ -31,24 +31,6 @@
       "pub_display": "Dec 20"
     },
     {
-      "title": "Small businesses use Kalshi contracts to hedge losses, but analysts flag thin trading",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXh6X0FWYm0takxNbmxYRDNKZ2hxV21QYk9QbG9XU2szcDNYS013MVk1U1BoTTVQaDh6RUZ6V3hqT3g3c3R5LW5adXFSVTZJejNlbW9kTEVlZUVHWjRYOGUwaElDd3R4bmhrRVEzY0lIalExMndheDFJSThmMmY1Z2Jn?oc=5",
-      "source": "Crypto Briefing",
-      "pub_iso": "2026-12-20T07:04:15+00:00",
-      "description": "",
-      "summary": "Small businesses are using Kalshi's event contracts to bet against their own downside, which sounds smart until you realize they're doing it in markets so illiquid they might struggle to actually cash out when things go sideways. The real trade here is shorting the \"small business hedging\" narrative that Kalshi's been pushing, because thin order books are a feature, not a bug, for the platform's survival.",
-      "pub_display": "Dec 20"
-    },
-    {
-      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0ZBWXNkci1KUy16dTFELUxXRndzSWJsZlBrWnhIQ2ZTU0V0d0RSZEdYQjZHeU1XNTBxYXdoWnVaYk5MWFhVaWxJc2c3UjBlTmIyT3BiVkU0bzNOejdadV85VkhPVWZ6ZWdFS015S29RS1hMdE1BVG5NeUhOSjhCcG16Rl8?oc=5",
-      "source": "NPR",
-      "pub_iso": "2026-12-20T00:38:41+00:00",
-      "description": "",
-      "summary": "A U.S. soldier got convicted for betting on a failed raid against Venezuela's Maduro, apparently thinking he could profit from classified military operations. If you're long on \"regime change in Venezuela\" bets, you might want to know that the U.S. government takes a dim view of people literally betting against their own operations succeeding.",
-      "pub_display": "Dec 20"
-    },
-    {
       "title": "AGs go big and bipartisan against prediction markets and Trump\u2019s CFTC",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaEhWTTdwbi0zZDVianlsMkpmQUZqd3k0bzFCMUo1cV85YWtnX1hLSG1kMlBIVU82TFdSeVNSQWs1bkVBVVd6RzF0Z2Z1LU56X1JadnV4S2p4ZF9yZ3RMYlVCbUNUdWRZamRUREd3RXpxS28wOFhpSTRXTWlWcVZzb2dsZnlNYW1VTU9xb2psTkJ1MmV4a3FvNWFfRm11VjJ0U1ZpSWx4TFhwLWt2N3VFT3lIUExzSlhFSGc1azNnRjVuY1NjTE9FM1FIeEdNWmVBWEp1WFJkWHRLUVNNVF8wVEpSZ0FpZw?oc=5",
       "source": "Politico",
@@ -58,13 +40,31 @@
       "pub_display": "Dec 19"
     },
     {
-      "title": "The Green Beret Who Bet on His Own Mission on Polymarket",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTFRZUhHR2ZOVlo3akF3MU1LTkFlRnIyWDNXdXNsRzA2bWJQU0dMMDlwWjl5NzNNN1NWLTYwaWFYSE5QcGZpLVR6Q09MdFN6VlZMaFhFNE44R0N1aXZzSHVWdGhBeUJxRmhzcm5NSU1jTTVCemVhM0UzV3hYbGs3NU5NNHVDSjY3NzRjbEpOWEtLVjhPQkE3clV3a2lrVlJRV252Q3pn?oc=5",
-      "source": "New York Magazine",
-      "pub_iso": "2026-12-19T02:48:00+00:00",
+      "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+      "source": "Reuters",
+      "pub_iso": "2026-12-18T22:30:00+00:00",
       "description": "",
-      "summary": "A special forces operator literally put money where his mouth is by wagering on Polymarket that his own military operation would succeed, turning classified combat into casino chips. If you're betting on geopolitical outcomes, you now have to wonder which other insiders are trading the same contracts with actual intel.",
-      "pub_display": "Dec 19"
+      "summary": "A US soldier got busted for running a wire fraud scheme while betting on Polymarket that Maduro would get booted from Venezuela, which is either the most committed political prediction ever or the dumbest federal crime we've seen in years. This signals the CFTC and DOJ are actually prosecuting prediction market activity now, so if you're using offshore markets to bet against US foreign policy outcomes, congratulations on your new legal liability.",
+      "pub_display": "Dec 18"
+    },
+    {
+      "title": "Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGNkSHhXcHZ3dHZuTFBGRmR3RDh6NGplbHQtRU81LTJfRmdkNlpmZWV2UUprbUdVTTJmZ0JweHUwa2lCX0xIbUFZNTBSNmpHR0pLcXpZYTgxSURnQmVVcUJacnRRODl3ZXFUcmlGOTR6YTVweTBVLXpiNmYwQzc5NDNvSUluWTFBNHdnOWxSdGtUOWVoYzQ1SWFYQ3U4d0M1VzVQcEw0TmF4WTlJOXNHM3AtUGtiQQ?oc=5",
+      "source": "WSJ",
+      "pub_iso": "2026-12-18T17:26:00+00:00",
+      "description": "",
+      "summary": "Five tribal nations just partnered with Kalshi to build their own prediction-markets platform, expanding betting infrastructure beyond the current duopoly. If this actually launches with real liquidity, it's the first real competitive threat to Polymarket and Kalshi's regulatory moat in years, and you should monitor whether these new markets ever hit meaningful volume.",
+      "pub_display": "Dec 18"
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVZHeDl1cTNYQ1liUjhaZUNGMDNQNXF4OHdxYmRTNVhCNVI5VE9ReF9kZlJLN2dpd3NDOFdRRjhIbUcxT2FUX1JndTRoLUgyc0tqcUQwT1lOZENQbVVRVExfRE9Qc1ZmZ1FjMUEwNlBrSGVmZ1gwUXJIVUJJd29pWlBQUS3SAYoBQVVfeXFMTmtjUkl0SEhJc3pTN0JKdkdGZm5qVG9DdTlBRUVobkpVdmlGQ0xsQWhSeVVqdnAwM1oySG10bEl1RUppMDJobzE3eWdtVnVDZjZ1TUtaUlNsOC15MjJTdTNad2NLdGoyR2ttcWFKUmV4UkhEYW5jVUZQYm42TmlCQXg4T2JfMmtHOGt3?oc=5",
+      "source": "CNBC",
+      "pub_iso": "2026-12-18T17:09:50+00:00",
+      "description": "",
+      "summary": "Lutnick's Senate hearing apparently went well enough that bettors are pulling back on bets that he'll bail on the Commerce Secretary gig. If you had a position shorting his confirmation odds, you're getting faded right now.",
+      "pub_display": "Dec 18"
     },
     {
       "title": "Democrats unveil changes to House rules led by Worcester lawmaker, addressing sexual harassment and prediction markets",
@@ -85,31 +85,13 @@
       "pub_display": "Dec 18"
     },
     {
-      "title": "Indiana vs. BYU CFP Picks, Predictions and Polymarket Specials for Friday",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLVFETG0zSzlIMWxMWVBLNGtaRUVVS1BJNENDQ0M5dWFsM1Rua1hDMjc2dG5oX3p6WENvZU9hQkJEcWdrZWdadDNHQWw0SDJ1SkhXcTVFLTU3Mmc2eFYtay1WUC1XUGYwOExpeEl5RzJQQkJDOUxvbmlCMG9IUFFkdWd2a0lBNHZBRkZBOE5HcWlwekhfMlJodDlLUGczSXJhLVZFRnhhWktUY3c?oc=5",
-      "source": "Action Network",
-      "pub_iso": "2026-12-17T21:28:00+00:00",
+      "title": "Predictor announces Kalshi deal as media partnerships advance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFgyMTkzZ1d4SnVNWUpBVWJ5amdoYkROS1pXS2pqTl9DU1pHMy1QbGxScXp0a1QzbVBZMWhMWEREOUZ6Si1zUlYyS0JGR0lpSWZQREtXT3NkT3VQVzhhcE9tS1ZfM2lmMjc5eTdKU0ZFaGVybWxhbU0xUEl6OXg4X0xvU09hQXVtbFBLcEM2WDU?oc=5",
+      "source": "NEXTPredict",
+      "pub_iso": "2026-12-18T00:26:53+00:00",
       "description": "",
-      "summary": "Indiana and BYU are squaring off in a College Football Playoff matchup on Friday, and the prediction markets are lighting up with heavy action on both sides. If you're playing Polymarket, the sharp money is already in, so you're probably late, but the arbitrage between retail sportsbooks and crypto odds might still have a few percentage points of edge left.",
-      "pub_display": "Dec 17"
-    },
-    {
-      "title": "Polymarket\u2019s Tricky Mission to Fix Its Image",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1pBT2prdHRBdnRyaDg5YWNudHhkSnItT0F6cDRYbHUyU25jR1BsbDh3MEtHQTd1MzdaM25TR3Q2ZFMwTE1FdTF3SlFLdURhRG5CWXRWeUlBU0piSldtMGFWdF9pd08tV05RemZHbkFRbzNTUFNSSWUtS2ViQmZxUUhEOHJRM0NrSEsxNzYxT1lpbTFKOHNMUkctMnNRV19CWVZzR29RNUQ5NmFKVG9JQVM1QQ?oc=5",
-      "source": "Sportico.com",
-      "pub_iso": "2026-12-17T12:57:27+00:00",
-      "description": "",
-      "summary": "Polymarket got caught up in the whole election prediction drama and now has to convince regulators and users it's not a casino disguised as a forecast engine. If they pull it off, the platform survives and market liquidity keeps flowing; if they don't, you're watching the dominoes fall on every unregistered prediction market in the US.",
-      "pub_display": "Dec 17"
-    },
-    {
-      "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOU5laFREcldmTEk5Rng0Vk1mX1JXMy10cWRzWHVlVzZ1bzhyYlVnQy1tSTZEQVBaTEVJcG9GUXVtejExNkNSTEVoei0teVlmcUpqb2ZZb1ZLcldvLW1zZS1NSXdjNnlRd3pfTFZETk1hbWllSk5YV1dQWXdnLWtlZGtia2FwR3YzOXNCeHZwenFaUDFHMlAxdkNudHkza2Q2Y2lZdUtNNU9FbEtQcFpSUC1QMUlHbEE?oc=5",
-      "source": "Reuters",
-      "pub_iso": "2026-12-14T17:49:53+00:00",
-      "description": "",
-      "summary": "Massachusetts just blocked Kalshi from letting people bet on sports outcomes through its prediction market platform, narrowing what traders can wager on. If you're long on Kalshi's regulatory battles, this is a reminder that US courts still don't want prediction markets touching sports, which kills a massive chunk of their addressable market.",
-      "pub_display": "Dec 14"
+      "summary": "Kalshi just landed a major media partnership deal, which means their political and event prediction markets are about to hit way more eyeballs than they currently do. If you're holding shares in prediction market platforms or betting against Kalshi's growth, your position just got a lot more interesting because distribution is what actually matters in this space.",
+      "pub_display": "Dec 18"
     }
   ]
 }
