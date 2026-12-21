@@ -15575,13 +15575,13 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1340.35,
-      "total_pnl": 340.35,
-      "ytd_return_pct": 34.0,
-      "win_count": 11,
+      "current_balance": 1410.27,
+      "total_pnl": 410.27,
+      "ytd_return_pct": 41.0,
+      "win_count": 13,
       "loss_count": 0,
-      "open_count": 6,
-      "last_updated": "2026-12-20",
+      "open_count": 4,
+      "last_updated": "2026-12-21",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -15992,10 +15992,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 1.4,
+          "exit_date": "2026-12-21",
+          "pnl": 16.55
         },
         {
           "trade_id": "5e381976",
@@ -16028,10 +16028,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 3.6,
+          "exit_date": "2026-12-21",
+          "pnl": 53.37
         },
         {
           "trade_id": "41e4f32a",
@@ -16103,7 +16103,7 @@
       "win_count": 0,
       "loss_count": 8,
       "open_count": 2,
-      "last_updated": "2026-12-20",
+      "last_updated": "2026-12-21",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16421,13 +16421,13 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1260.14,
-      "total_pnl": 260.14,
-      "ytd_return_pct": 26.0,
-      "win_count": 10,
+      "current_balance": 1330.06,
+      "total_pnl": 330.06,
+      "ytd_return_pct": 33.0,
+      "win_count": 12,
       "loss_count": 0,
-      "open_count": 8,
-      "last_updated": "2026-12-20",
+      "open_count": 7,
+      "last_updated": "2026-12-21",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -17000,10 +17000,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 1.4,
+          "exit_date": "2026-12-21",
+          "pnl": 16.55
         },
         {
           "trade_id": "405e011e",
@@ -17036,10 +17036,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 3.6,
+          "exit_date": "2026-12-21",
+          "pnl": 53.37
         },
         {
           "trade_id": "10a37e2a",
@@ -17108,6 +17108,24 @@
           "entry_date": "2026-12-20",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "3c0f554d",
+          "market_id": "will-washington-commanders-win-the-2026-nfc-east",
+          "question": "Will Washington Commanders win the 2026 NFC East?",
+          "url": "https://polymarket.com/event/pro-football-nfc-east-champion",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 5.9,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-21",
+          "end_date_raw": "2027-01-04T00:00:00Z",
+          "end_date": "Jan 4",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
