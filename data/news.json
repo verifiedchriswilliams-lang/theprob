@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 20, 2026 \u00b7 3:24 PM ET",
-  "updated_iso": "2026-12-20T20:24:15.913998+00:00",
+  "updated": "Dec 20, 2026 \u00b7 8:56 PM ET",
+  "updated_iso": "2026-12-21T01:56:17.810499+00:00",
   "homepage_count": 3,
   "articles": [
     {
@@ -31,15 +31,6 @@
       "pub_display": "Dec 20"
     },
     {
-      "title": "A TV-star-turned-crypto skeptic is waging a new battle against prediction markets",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzhha3dnaE9lZXg5Rk5KdjdNSmhsQ3RIa3R1bVpSY19SXzVnaGZhcy1xNndfX1RRTWRLLWY4bGhYTmZCWm1OMXpBWVoxVUFZX1FxWXQxc3pyT05FWWtrYVl0cDlpYVlLaHczaGpzTUNpcU5aTU1pXzJ1cnZKNG5iZjFOcVpZWnJyMEQ5cGdvQ2lkcEItQzlLOGQ2X0xMV28wa3o0MQ?oc=5",
-      "source": "Business Insider",
-      "pub_iso": "2026-12-20T10:50:00+00:00",
-      "description": "",
-      "summary": "Some ex-celebrity is apparently mounting a crusade against prediction markets, which means we're entering the \"they're mad at us\" phase that usually precedes mainstream adoption. Short the skeptic's credibility and long the markets he's trying to kill.",
-      "pub_display": "Dec 20"
-    },
-    {
       "title": "Small businesses use Kalshi contracts to hedge losses, but analysts flag thin trading",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYXh6X0FWYm0takxNbmxYRDNKZ2hxV21QYk9QbG9XU2szcDNYS013MVk1U1BoTTVQaDh6RUZ6V3hqT3g3c3R5LW5adXFSVTZJejNlbW9kTEVlZUVHWjRYOGUwaElDd3R4bmhrRVEzY0lIalExMndheDFJSThmMmY1Z2Jn?oc=5",
       "source": "Crypto Briefing",
@@ -58,13 +49,22 @@
       "pub_display": "Dec 20"
     },
     {
-      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVZHeDl1cTNYQ1liUjhaZUNGMDNQNXF4OHdxYmRTNVhCNVI5VE9ReF9kZlJLN2dpd3NDOFdRRjhIbUcxT2FUX1JndTRoLUgyc0tqcUQwT1lOZENQbVVRVExfRE9Qc1ZmZ1FjMUEwNlBrSGVmZ1gwUXJIVUJJd29pWlBQUS3SAYoBQVVfeXFMTmtjUkl0SEhJc3pTN0JKdkdGZm5qVG9DdTlBRUVobkpVdmlGQ0xsQWhSeVVqdnAwM1oySG10bEl1RUppMDJobzE3eWdtVnVDZjZ1TUtaUlNsOC15MjJTdTNad2NLdGoyR2ttcWFKUmV4UkhEYW5jVUZQYm42TmlCQXg4T2JfMmtHOGt3?oc=5",
-      "source": "CNBC",
-      "pub_iso": "2026-12-18T17:09:50+00:00",
+      "title": "AGs go big and bipartisan against prediction markets and Trump\u2019s CFTC",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaEhWTTdwbi0zZDVianlsMkpmQUZqd3k0bzFCMUo1cV85YWtnX1hLSG1kMlBIVU82TFdSeVNSQWs1bkVBVVd6RzF0Z2Z1LU56X1JadnV4S2p4ZF9yZ3RMYlVCbUNUdWRZamRUREd3RXpxS28wOFhpSTRXTWlWcVZzb2dsZnlNYW1VTU9xb2psTkJ1MmV4a3FvNWFfRm11VjJ0U1ZpSWx4TFhwLWt2N3VFT3lIUExzSlhFSGc1azNnRjVuY1NjTE9FM1FIeEdNWmVBWEp1WFJkWHRLUVNNVF8wVEpSZ0FpZw?oc=5",
+      "source": "Politico",
+      "pub_iso": "2026-12-19T12:00:00+00:00",
       "description": "",
-      "summary": "Lutnick's Senate hearing apparently went well enough that traders are now less convinced he'll bail on the Commerce Secretary job. If you've got shorts on his exit, cover them, because the market's pricing in a lot more staying power than it was yesterday.",
-      "pub_display": "Dec 18"
+      "summary": "A coalition of state attorneys general just mounted a coordinated attack on prediction markets, with bipartisan support and apparent backing to challenge Trump's CFTC plans to deregulate them. If they succeed, you're looking at tighter restrictions and probably lower volumes on platforms like Polymarket, which means shorter odds, wider spreads, and way fewer liquidity plays for the next 18 months.",
+      "pub_display": "Dec 19"
+    },
+    {
+      "title": "The Green Beret Who Bet on His Own Mission on Polymarket",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMTFRZUhHR2ZOVlo3akF3MU1LTkFlRnIyWDNXdXNsRzA2bWJQU0dMMDlwWjl5NzNNN1NWLTYwaWFYSE5QcGZpLVR6Q09MdFN6VlZMaFhFNE44R0N1aXZzSHVWdGhBeUJxRmhzcm5NSU1jTTVCemVhM0UzV3hYbGs3NU5NNHVDSjY3NzRjbEpOWEtLVjhPQkE3clV3a2lrVlJRV252Q3pn?oc=5",
+      "source": "New York Magazine",
+      "pub_iso": "2026-12-19T02:48:00+00:00",
+      "description": "",
+      "summary": "A special forces operator literally put money where his mouth is by wagering on Polymarket that his own military operation would succeed, turning classified combat into casino chips. If you're betting on geopolitical outcomes, you now have to wonder which other insiders are trading the same contracts with actual intel.",
+      "pub_display": "Dec 19"
     },
     {
       "title": "Democrats unveil changes to House rules led by Worcester lawmaker, addressing sexual harassment and prediction markets",
@@ -76,12 +76,12 @@
       "pub_display": "Dec 18"
     },
     {
-      "title": "Predictor announces Kalshi deal as media partnerships advance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFgyMTkzZ1d4SnVNWUpBVWJ5amdoYkROS1pXS2pqTl9DU1pHMy1QbGxScXp0a1QzbVBZMWhMWEREOUZ6Si1zUlYyS0JGR0lpSWZQREtXT3NkT3VQVzhhcE9tS1ZfM2lmMjc5eTdKU0ZFaGVybWxhbU0xUEl6OXg4X0xvU09hQXVtbFBLcEM2WDU?oc=5",
-      "source": "NEXTPredict",
-      "pub_iso": "2026-12-18T00:26:53+00:00",
+      "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1KMUVZNEZCUmtkRkRqNWZ0ckV4NXMxS3NQT0w4M1BuOUR2Z0NsNkRTY2ZoWWJzQ2k0WWJSVjctTnZzUDd5ZGs5d2VaakNGYWV1NUpCM056TEFUU1BEdTZkcDdxd3ZmbEgzeG9tZm5Lak5aWkNEaHhsZG9YYXNXYXgyd3hzYWdTRGtCS2ZRbW8wYlU4NmwxN25nUkRzVGdwYm1xcjVBcTZSU2pM?oc=5",
+      "source": "AP News",
+      "pub_iso": "2026-12-18T14:01:00+00:00",
       "description": "",
-      "summary": "A prediction market just locked in a major media partnership while simultaneously closing a deal with Kalshi, signaling serious institutional credibility and distribution muscle. If you're holding shares in political or event contracts, this is quietly bullish on volume and legitimacy creeping toward mainstream adoption.",
+      "summary": "Native American tribes are suing prediction market platforms over regulatory authority, but some tribes are actually building their own prediction markets instead of fighting them. The smart money is shorting legal headwinds for platforms operating in tribal jurisdictions and going long on any prediction market play that gets tribal blessing first.",
       "pub_display": "Dec 18"
     },
     {
@@ -103,13 +103,13 @@
       "pub_display": "Dec 17"
     },
     {
-      "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmNHbjNyQmFrUWF3VHpzX1g0VkR0eHhuWHlRaVc5S0lPMXpvX3R4N0hCV0RJLVRqVERzdlFHY2llN2gxVWZqeXdac0ZwT1RhR0k2dTB2TlZiTFFTcWxoaXplVVB5bkd3eTR3b1UyWk9Yb1NHY1RzdFBOLWtmaFFjQVlLS1JNYjVLM3BFZ0V6ZHFvU2Z3QzFZd0ZCX0pqOHB4YzJNT0ZqLXNKM0Z0V2tJeS1CZGIyRTJvZWVN?oc=5",
+      "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOU5laFREcldmTEk5Rng0Vk1mX1JXMy10cWRzWHVlVzZ1bzhyYlVnQy1tSTZEQVBaTEVJcG9GUXVtejExNkNSTEVoei0teVlmcUpqb2ZZb1ZLcldvLW1zZS1NSXdjNnlRd3pfTFZETk1hbWllSk5YV1dQWXdnLWtlZGtia2FwR3YzOXNCeHZwenFaUDFHMlAxdkNudHkza2Q2Y2lZdUtNNU9FbEtQcFpSUC1QMUlHbEE?oc=5",
       "source": "Reuters",
-      "pub_iso": "2026-12-15T22:39:19+00:00",
+      "pub_iso": "2026-12-14T17:49:53+00:00",
       "description": "",
-      "summary": "Kalshi is escalating its legal war with US regulators by asking the Supreme Court to bust open prediction markets, a move that could overturn years of CFTC restrictions and unlock billions in betting volume. If they win, prediction market odds tighten dramatically because retail money floods in, so current mispriced contracts on political and economic events get crushed fast.",
-      "pub_display": "Dec 15"
+      "summary": "Massachusetts just blocked Kalshi from letting people bet on sports outcomes through its prediction market platform, narrowing what traders can wager on. If you're long on Kalshi's regulatory battles, this is a reminder that US courts still don't want prediction markets touching sports, which kills a massive chunk of their addressable market.",
+      "pub_display": "Dec 14"
     }
   ]
 }
