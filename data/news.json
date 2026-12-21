@@ -1,24 +1,33 @@
 {
-  "updated": "Dec 21, 2026 \u00b7 6:25 AM ET",
-  "updated_iso": "2026-12-21T11:25:32.546291+00:00",
+  "updated": "Dec 21, 2026 \u00b7 3:07 PM ET",
+  "updated_iso": "2026-12-21T20:07:03.940877+00:00",
   "homepage_count": 3,
   "articles": [
     {
-      "title": "Opinion | The CFTC Chairman Defends Its Prediction Market Rule",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFlIcVR0UTRyQXpFRFJPdkdERzU1eG01eWptaVpvWjg4SUZZS20ydElLM1MxUTNNWUJ3SmpfMjJrMmg2NFJ0S2lxV25YcGJMLVkzYkNLTjF5ODNPMW1sRndnLUxKOEpYYTJLQ3FTQ00zTUlmRzBGWmJPMllWZXl5UU9DQWlUZGZYVUVhNWwwX0xOUW8?oc=5",
-      "source": "WSJ",
-      "pub_iso": "2026-12-20T18:19:00+00:00",
+      "title": "US House adopts ban on prediction markets for war and terrorism",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
+      "source": "Reuters",
+      "pub_iso": "2026-12-21T19:38:14+00:00",
       "description": "",
-      "summary": "The CFTC just doubled down on its prediction market rules, which means the agency won't gut regulations that currently cap most event contracts at $250 per share. If you're holding positions on major political or sports outcomes, your leverage ceiling isn't changing, so the real money stays in crypto-based markets for now.",
-      "pub_display": "Dec 20"
+      "summary": "The House just banned betting on war and terrorism outcomes, which means prediction market platforms lose a chunk of their most liquid and popular contracts overnight. If you're holding positions on geopolitical events, start unwinding them now because these contracts are about to get delisted.",
+      "pub_display": "Dec 21"
     },
     {
-      "title": "Millions bet on South Dakota election contests in 2026 through prediction markets",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQXNPeFBwZVpPMWlJSGhKR19yM05zcEQ4N09fbnBnUzdFUnZnU0FQRlQxZm5lMl9QTHFXTlFkdzBOcmpqX2tCaEZUc0Y2ajlmN0E5aWRtY2pPZFBiTEZodTUzeWVaV09iTkZzaWV0akFJUjlReUZFRF9DbDhhc3NrMUJ6dFFvNG1LN1BTZGQ2Vmx5VUt0bkJFLVY0T0FHc1lxUll0VF9LSkFvOGpuUWJSLUcza2tiMWpMUTBGckYwczZfQ1ZIdTdz?oc=5",
-      "source": "South Dakota Searchlight",
-      "pub_iso": "2026-12-20T16:09:57+00:00",
+      "title": "Mike McCarthy Surging in Coaches Fired Market on Kalshi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZzZHRlVkaWF0UDJXVkYwd0NfdVl5OEdPdENJZWttQldVbUlBbEg5SjFwTlFtazltSDhzQjYxZHBzZExSS3FCUW01RWtJYWZKMUlYWVZUYkVxdEVTU2E1ZEQ1YWJ4TURJVDJsTUZhcF9TNzM3Yk9OMFRzV0VaRUdNeWFxa0doQy1uWkZ6UXZ0ZklvNDR5cmRmeV9yVlhrWlI4eERxV0wtWWFvUQ?oc=5",
+      "source": "Sports Illustrated",
+      "pub_iso": "2026-12-21T18:31:53+00:00",
       "description": "",
-      "summary": "South Dakota's 2026 election races are pulling in millions in prediction market action, turning a reliably red state into unexpected betting theater. The smart money is probably already priced in here, so unless you've got actual intel on a primary upset or a surprise Democrat surge, you're just gambling at casino odds.",
+      "summary": "Mike McCarthy's odds of getting fired have jumped significantly on Kalshi, suggesting the market thinks his Dallas Cowboys job is in serious jeopardy. If you're bearish on McCarthy's survival, this is your time to lock in decent odds before they compress further.",
+      "pub_display": "Dec 21"
+    },
+    {
+      "title": "Kalshi\u2019s $40 billion sports-betting empire faces a Supreme Court reckoning as soon as June",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQUxuYWtIUC1CaGlvZDNYZ1RUY3hBeHdKSEgxYy02dlFnc3lSeUlMUmlCWm5MZlliVndDd2VLZUNMQ0FqdHBlNno3UThkWkN5eDY4MnBBemtRR2VySlZWdzhB?oc=5",
+      "source": "Fortune",
+      "pub_iso": "2026-12-20T17:00:00+00:00",
+      "description": "",
+      "summary": "Kalshi's about to find out if the Supreme Court lets them keep their $40B sports betting operation or if the CFTC actually has the authority to shut them down. If SCOTUS sides with Kalshi, every prediction market platform watching the sidelines suddenly has permission to go nuclear on expansion.",
       "pub_display": "Dec 20"
     },
     {
@@ -31,13 +40,13 @@
       "pub_display": "Dec 20"
     },
     {
-      "title": "AGs go big and bipartisan against prediction markets and Trump\u2019s CFTC",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaEhWTTdwbi0zZDVianlsMkpmQUZqd3k0bzFCMUo1cV85YWtnX1hLSG1kMlBIVU82TFdSeVNSQWs1bkVBVVd6RzF0Z2Z1LU56X1JadnV4S2p4ZF9yZ3RMYlVCbUNUdWRZamRUREd3RXpxS28wOFhpSTRXTWlWcVZzb2dsZnlNYW1VTU9xb2psTkJ1MmV4a3FvNWFfRm11VjJ0U1ZpSWx4TFhwLWt2N3VFT3lIUExzSlhFSGc1azNnRjVuY1NjTE9FM1FIeEdNWmVBWEp1WFJkWHRLUVNNVF8wVEpSZ0FpZw?oc=5",
-      "source": "Politico",
-      "pub_iso": "2026-12-19T12:00:00+00:00",
+      "title": "A TV-star-turned-crypto skeptic is waging a new battle against prediction markets",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzhha3dnaE9lZXg5Rk5KdjdNSmhsQ3RIa3R1bVpSY19SXzVnaGZhcy1xNndfX1RRTWRLLWY4bGhYTmZCWm1OMXpBWVoxVUFZX1FxWXQxc3pyT05FWWtrYVl0cDlpYVlLaHczaGpzTUNpcU5aTU1pXzJ1cnZKNG5iZjFOcVpZWnJyMEQ5cGdvQ2lkcEItQzlLOGQ2X0xMV28wa3o0MQ?oc=5",
+      "source": "Business Insider",
+      "pub_iso": "2026-12-20T10:50:00+00:00",
       "description": "",
-      "summary": "A coalition of state attorneys general just mounted a coordinated attack on prediction markets, with bipartisan support and apparent backing to challenge Trump's CFTC plans to deregulate them. If they succeed, you're looking at tighter restrictions and probably lower volumes on platforms like Polymarket, which means shorter odds, wider spreads, and way fewer liquidity plays for the next 18 months.",
-      "pub_display": "Dec 19"
+      "summary": "Some celebrity who used to be bullish on crypto is now attacking prediction markets, probably because they make money off accurate information instead of vibes. Short the outrage cycle: regulatory FUD from washed-up influencers historically precedes prediction market rallies, not crashes.",
+      "pub_display": "Dec 20"
     },
     {
       "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
@@ -67,31 +76,13 @@
       "pub_display": "Dec 18"
     },
     {
-      "title": "Democrats unveil changes to House rules led by Worcester lawmaker, addressing sexual harassment and prediction markets",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcWw2WXhPanVHR0JTUjdBektxTkNwS054bzhvR0lBbXhQVThxWTI1LWRjNU50Y0ZtTVBYXzB0YTBrSldGLW9rVEJhLU1UdTVsWTFaa2hraG5LcVNKZ3gtRWN6ZzJ3aUlPcERoQ2toUmtQSnlyQ0pFSnFGR1ota01BLTlNNEFvNWNNN0ozUkltS0xPMnpiY2NUS3JJemlyeElobVpMMzRJVnkxaXBONS1FcU44ZGFka3FXamh2dXU0Wk9SYm5DM19sb2JtSGVqb0JnQTBqVGtGUEtqUDNUTk1CaEQxS1AwX1VsU2pxTHBB?oc=5",
-      "source": "The Boston Globe",
-      "pub_iso": "2026-12-18T14:45:00+00:00",
+      "title": "Polymarket vs. Kalshi: Which Prediction Market Should You Use in 2026?",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jOFlkSFNjSWV5cldBYTVGcEVINWg4cjFwNVVQWHNJSV9pOUs2VzRnZjdoaWxRYUVnd0hjX2pBNWp1dUd0SVBocEJ6M2Uwa2haVkFjc2t6RUo4UGdTX3E5UFI2Tkk3Rk4tdnFoSlhNX1U5blMx0gF0QVVfeXFMUHZsc1pKd3FxZlRGZ3VaQjJnR0dsU1UwT0M4MDRBcWR3bTBJQnpzdXhNZ0prRTQ0NEdzUXNFTWJRZDdtOVliMldrOWRQMHFzMUxObEdJU3VQcklTTzZZeEZxejh5T2FnbHctY3liMmFRU2tVaDY?oc=5",
+      "source": "FOX Sports",
+      "pub_iso": "2026-12-17T19:04:00+00:00",
       "description": "",
-      "summary": "Democrats are tightening House sexual harassment rules and apparently cracking down on prediction markets, because nothing says \"we have our priorities straight\" like banning political betting while your party implodes. If you're holding positions on 2024 political outcomes, start thinking about liquidity concerns on major platforms.",
-      "pub_display": "Dec 18"
-    },
-    {
-      "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSE1KMUVZNEZCUmtkRkRqNWZ0ckV4NXMxS3NQT0w4M1BuOUR2Z0NsNkRTY2ZoWWJzQ2k0WWJSVjctTnZzUDd5ZGs5d2VaakNGYWV1NUpCM056TEFUU1BEdTZkcDdxd3ZmbEgzeG9tZm5Lak5aWkNEaHhsZG9YYXNXYXgyd3hzYWdTRGtCS2ZRbW8wYlU4NmwxN25nUkRzVGdwYm1xcjVBcTZSU2pM?oc=5",
-      "source": "AP News",
-      "pub_iso": "2026-12-18T14:01:00+00:00",
-      "description": "",
-      "summary": "Native American tribes are suing prediction market platforms over regulatory authority, but some tribes are actually building their own prediction markets instead of fighting them. The smart money is shorting legal headwinds for platforms operating in tribal jurisdictions and going long on any prediction market play that gets tribal blessing first.",
-      "pub_display": "Dec 18"
-    },
-    {
-      "title": "Predictor announces Kalshi deal as media partnerships advance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFgyMTkzZ1d4SnVNWUpBVWJ5amdoYkROS1pXS2pqTl9DU1pHMy1QbGxScXp0a1QzbVBZMWhMWEREOUZ6Si1zUlYyS0JGR0lpSWZQREtXT3NkT3VQVzhhcE9tS1ZfM2lmMjc5eTdKU0ZFaGVybWxhbU0xUEl6OXg4X0xvU09hQXVtbFBLcEM2WDU?oc=5",
-      "source": "NEXTPredict",
-      "pub_iso": "2026-12-18T00:26:53+00:00",
-      "description": "",
-      "summary": "Kalshi just landed a major media partnership deal, which means their political and event prediction markets are about to hit way more eyeballs than they currently do. If you're holding shares in prediction market platforms or betting against Kalshi's growth, your position just got a lot more interesting because distribution is what actually matters in this space.",
-      "pub_display": "Dec 18"
+      "summary": "Polymarket and Kalshi are now legitimate enough that people are actually comparing them head-to-head instead of just picking one and hoping it doesn't get shut down. If you've got strong convictions about 2026 events, Polymarket still has 10x the liquidity, but Kalshi's regulatory tailwind means it'll probably eat Polymarket's lunch within 18 months.",
+      "pub_display": "Dec 17"
     }
   ]
 }
