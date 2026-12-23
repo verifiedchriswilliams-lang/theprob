@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 41.8,
       "win_count": 14,
       "loss_count": 0,
-      "open_count": 7,
+      "open_count": 8,
       "last_updated": "2026-12-23",
       "trades": [
         {
@@ -16158,6 +16158,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "8c6a4a88",
+          "market_id": "will-ai-chip-export-licensing-become-law-this-year",
+          "question": "Will AI-chip export licensing become law this year?",
+          "url": "https://polymarket.com/event/which-bills-will-become-law-in-2026",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 14.6,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16498,7 +16516,7 @@
       "ytd_return_pct": 33.0,
       "win_count": 12,
       "loss_count": 0,
-      "open_count": 12,
+      "open_count": 13,
       "last_updated": "2026-12-23",
       "trades": [
         {
@@ -17324,6 +17342,24 @@
           "entry_date": "2026-12-23",
           "end_date_raw": "2026-12-25T02:30:00Z",
           "end_date": "Dec 25",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "5cbd5008",
+          "market_id": "will-ai-chip-export-licensing-become-law-this-year",
+          "question": "Will AI-chip export licensing become law this year?",
+          "url": "https://polymarket.com/event/which-bills-will-become-law-in-2026",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 14.6,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
