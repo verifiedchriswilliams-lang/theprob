@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 41.8,
       "win_count": 14,
       "loss_count": 0,
-      "open_count": 8,
+      "open_count": 9,
       "last_updated": "2026-12-23",
       "trades": [
         {
@@ -16176,6 +16176,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "2fd6bf28",
+          "market_id": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+          "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+          "url": "https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+          "source": "Polymarket",
+          "display_category": "Technology",
+          "entry_prob": 80.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16192,7 +16210,7 @@
       "ytd_return_pct": -90.0,
       "win_count": 0,
       "loss_count": 9,
-      "open_count": 1,
+      "open_count": 2,
       "last_updated": "2026-12-23",
       "trades": [
         {
@@ -16500,6 +16518,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "eed3a83b",
+          "market_id": "us-strike-on-cuba-by-december-31",
+          "question": "US strike on Cuba by December 31?",
+          "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 7.6,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16516,7 +16552,7 @@
       "ytd_return_pct": 33.0,
       "win_count": 12,
       "loss_count": 0,
-      "open_count": 13,
+      "open_count": 14,
       "last_updated": "2026-12-23",
       "trades": [
         {
@@ -17356,6 +17392,24 @@
           "display_category": "Politics",
           "entry_prob": 14.6,
           "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "dde52e73",
+          "market_id": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+          "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+          "url": "https://polymarket.com/event/will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+          "source": "Polymarket",
+          "display_category": "Technology",
+          "entry_prob": 80.5,
+          "direction": "YES",
           "amount": 100.0,
           "entry_date": "2026-12-23",
           "end_date_raw": "2027-01-01T04:59:00Z",
