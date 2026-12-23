@@ -15580,8 +15580,8 @@
       "ytd_return_pct": 41.8,
       "win_count": 14,
       "loss_count": 0,
-      "open_count": 6,
-      "last_updated": "2026-12-22",
+      "open_count": 7,
+      "last_updated": "2026-12-23",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -16140,6 +16140,24 @@
           "exit_prob": 95.8,
           "exit_date": "2026-12-22",
           "pnl": 7.53
+        },
+        {
+          "trade_id": "37c7c40d",
+          "market_id": "KXNHLGAME-26DEC22VGKANA-VGK",
+          "question": "Vegas wins: Vegas",
+          "url": "https://kalshi.com/markets/kxnhlgame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 18.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2026-12-25T02:30:00Z",
+          "end_date": "Dec 25",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16157,7 +16175,7 @@
       "win_count": 0,
       "loss_count": 9,
       "open_count": 1,
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-23",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16480,8 +16498,8 @@
       "ytd_return_pct": 33.0,
       "win_count": 12,
       "loss_count": 0,
-      "open_count": 11,
-      "last_updated": "2026-12-22",
+      "open_count": 12,
+      "last_updated": "2026-12-23",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -17288,6 +17306,24 @@
           "entry_date": "2026-12-22",
           "end_date_raw": "2026-12-29T20:45:00Z",
           "end_date": "Dec 29",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "c11a97bc",
+          "market_id": "KXNHLGAME-26DEC22VGKANA-VGK",
+          "question": "Vegas wins: Vegas",
+          "url": "https://kalshi.com/markets/kxnhlgame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 18.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-23",
+          "end_date_raw": "2026-12-25T02:30:00Z",
+          "end_date": "Dec 25",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
