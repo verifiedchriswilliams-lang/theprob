@@ -1,61 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTVZHeDl1cTNYQ1liUjhaZUNGMDNQNXF4OHdxYmRTNVhCNVI5VE9ReF9kZlJLN2dpd3NDOFdRRjhIbUcxT2FUX1JndTRoLUgyc0tqcUQwT1lOZENQbVVRVExfRE9Qc1ZmZ1FjMUEwNlBrSGVmZ1gwUXJIVUJJd29pWlBQUS3SAYoBQVVfeXFMTmtjUkl0SEhJc3pTN0JKdkdGZm5qVG9DdTlBRUVobkpVdmlGQ0xsQWhSeVVqdnAwM1oySG10bEl1RUppMDJobzE3eWdtVnVDZjZ1TUtaUlNsOC15MjJTdTNad2NLdGoyR2ttcWFKUmV4UkhEYW5jVUZQYm42TmlCQXg4T2JfMmtHOGt3?oc=5",
-    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "source": "CNBC",
-    "summary": "Lutnick's odds of bailing from Commerce Secretary dropped after his Senate hearing went better than expected, suggesting the market was pricing in higher resignation risk than warranted. If you had him leaving at 30%+, you're probably underwater now, so cut the position unless you think he actually tanks the confirmation vote.",
-    "pub_iso": "2026-12-18T17:09:50+00:00",
-    "pub_display": "Dec 18"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHhveWpRNXZSV3FwbVlTYnZ5bEJSZnVENVozZHdXOTlCejFaQ09SMko0X01USDN3X1I0dWV4Z0dscjdZNDdsVWRVdEpEZVh0RlhYb3Zmbi1UaGl5R002cmpGWk9ERDhqYmJHQjMyRmVRNVhadFNISUM3TlB3T3MtZExnRS1ibEh0am1vVy1TX1NPVnJiem8wWE91MEFNbDZiX3dqY0dsOFJPU3VCbVUyR3VMSlNGdzc3?oc=5",
-    "title": "Kalshi Champions League Winner Market: Barcelona vs Real El Clasico",
-    "source": "Sports Illustrated",
-    "summary": "Kalshi is letting you bet on who wins the Champions League by filtering down to just El Clasico matchups, which is either genius market design or a sign they're running out of ways to slice soccer. Barcelona is the obvious favorite here, so the real money is probably on Real Madrid at plus odds if the market overweights recent Barca hype.",
-    "pub_iso": "2026-12-19T14:00:02+00:00",
-    "pub_display": "Dec 19"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaEhWTTdwbi0zZDVianlsMkpmQUZqd3k0bzFCMUo1cV85YWtnX1hLSG1kMlBIVU82TFdSeVNSQWs1bkVBVVd6RzF0Z2Z1LU56X1JadnV4S2p4ZF9yZ3RMYlVCbUNUdWRZamRUREd3RXpxS28wOFhpSTRXTWlWcVZzb2dsZnlNYW1VTU9xb2psTkJ1MmV4a3FvNWFfRm11VjJ0U1ZpSWx4TFhwLWt2N3VFT3lIUExzSlhFSGc1azNnRjVuY1NjTE9FM1FIeEdNWmVBWEp1WFJkWHRLUVNNVF8wVEpSZ0FpZw?oc=5",
-    "title": "AGs go big and bipartisan against prediction markets and Trump\u2019s CFTC",
-    "source": "Politico",
-    "summary": "State attorneys general just launched a coordinated, bipartisan crackdown on prediction markets, explicitly targeting Trump's CFTC deregulation push. If you're long on any U.S. prediction market expanding its user base or regulatory footprint, you're now fighting 50 state governments and should seriously consider exit positions.",
-    "pub_iso": "2026-12-19T12:00:00+00:00",
-    "pub_display": "Dec 19"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGNkSHhXcHZ3dHZuTFBGRmR3RDh6NGplbHQtRU81LTJfRmdkNlpmZWV2UUprbUdVTTJmZ0JweHUwa2lCX0xIbUFZNTBSNmpHR0pLcXpZYTgxSURnQmVVcUJacnRRODl3ZXFUcmlGOTR6YTVweTBVLXpiNmYwQzc5NDNvSUluWTFBNHdnOWxSdGtUOWVoYzQ1SWFYQ3U4d0M1VzVQcEw0TmF4WTlJOXNHM3AtUGtiQQ?oc=5",
-    "title": "Five Native American Tribal Nations, Kalshi Launch Prediction-Markets Platform",
-    "source": "WSJ",
-    "summary": "Five tribal nations just partnered with Kalshi to build a prediction-markets platform, potentially creating a new regulatory backdoor that could bypass CFTC restrictions. This matters because tribal sovereignty has historically carved out exemptions for gambling, so watch whether the CFTC actually tries to shut it down or quietly lets it operate.",
-    "pub_iso": "2026-12-18T17:26:00+00:00",
-    "pub_display": "Dec 18"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcWw2WXhPanVHR0JTUjdBektxTkNwS054bzhvR0lBbXhQVThxWTI1LWRjNU50Y0ZtTVBYXzB0YTBrSldGLW9rVEJhLU1UdTVsWTFaa2hraG5LcVNKZ3gtRWN6ZzJ3aUlPcERoQ2toUmtQSnlyQ0pFSnFGR1ota01BLTlNNEFvNWNNN0ozUkltS0xPMnpiY2NUS3JJemlyeElobVpMMzRJVnkxaXBONS1FcU44ZGFka3FXamh2dXU0Wk9SYm5DM19sb2JtSGVqb0JnQTBqVGtGUEtqUDNUTk1CaEQxS1AwX1VsU2pxTHBB?oc=5",
-    "title": "Democrats unveil changes to House rules led by Worcester lawmaker, addressing sexual harassment and prediction markets",
-    "source": "The Boston Globe",
-    "summary": "Democrats are cracking down on sexual harassment in the House and, apparently, treating prediction markets like they're the next crisis after FTX. The real money is on whether these new rules actually stick or become forgotten footnotes that nobody enforces.",
-    "pub_iso": "2026-12-18T14:45:00+00:00",
-    "pub_display": "Dec 18"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTHlQTmhhTkthMWdpbDVidXJfRlVsWGU0OFpzRUEwOEN5ZXFHTkZLdktJdDNrVkxhRktTNDZ6Mzl6N3BVRldvWkRxYmFtUFhhQTNOTUh1TVI0U1dnS1pOZHJZWGFzRC1sblUxOF90TVhhM1ZQdlVyUEtQSzhBM0g1cjc1clltTUpDVHlRVUtuemZ0VmEwdGlIaHRpWUswYzNCR244akppTDBtMDd0cTh3UVZQWjVlOUxQRTJ0MGtTZXRMQmVkdmdCc3JKdkttTWZHYkxfeFJHZ2w?oc=5",
-    "title": "Get nearly $400 in NFL prediction market promos for Seahawks-Eagles, Bills-Bears, NFL Saturday, Dec. 19",
-    "source": "CBS Sports",
-    "summary": "Sportsbooks are throwing roughly $400 in free bets at you if you place wagers on three specific NFL matchups this Saturday. Load up on the sharper books running these promos before they tighten their lines to account for the influx of degenerate capital.",
-    "pub_iso": "2026-12-19T15:40:18+00:00",
-    "pub_display": "Dec 19"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oLTIzcEV1bmFLdEFOeVFQTENjeFhNT00ydThCTFBTNDhMZnJoY0lnSXJKN0NWX2c0Q0J3emR4U1Y4WUZjOWh0Sy15bnBPbkhLdkhHUG41YTJxdlIyOWs5ZnNkeVpQcDVXdTJDMjlVN0UwUGpHTjBN?oc=5",
-    "title": "Kalshi prices Trump resignation odds at 23% after overnight spike near 45%",
-    "source": "Crypto Briefing",
-    "summary": "Kalshi's Trump resignation market hit 45% overnight before settling back to 23%, suggesting either a major headline spooked traders or someone fat-fingered a massive position. If you believe Trump actually finishes his term, that 23% is free money.",
-    "pub_iso": "2026-12-18T23:09:03+00:00",
-    "pub_display": "Dec 18"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSi1nZmZPbUJ2V3FhLUtwQ1A5OHc1RTlsd3dObWFlTktDZjRJZHZvSU1xLUhYZlBZVEdrWUhPMlZQalJzM1pZWHJQZ3lIWEhzMlFGLU9iUTlnUF9KZGt1aTZmT05zYlZxcVNsZmtzVUFBT2kyVnFjcmFKY1YxUnB3TEM0dTlXaDRobTRybUpoN2lWUGdsQXfSAZsBQVVfeXFMUEZ6U2pWcnlRNUx3QVVyZ2Rld2VFb1hzMTEyRy1XZGdEa0tZLXhMUTE4dml2LWJlTkdkdlYwVEVwN19reGVKdzZNdzQ2d2NQRFZYN1J2WGg2U3BjWUl2blotdmdGd0NQUG5aLXhSb2dGSG1RNmd4ancyRlhmVEVRTzVuMlVLMV9tX2o5WW5IWGFPcEZGMGFMLWpOSUE?oc=5",
     "title": "Sara Duterte conviction caps prediction market frenzy",
     "source": "Inquirer.net",
@@ -397,6 +341,62 @@
     "source": "BBC",
     "summary": "Congress just banned betting on death and war, which means goodbye to some of the spiciest markets that actually predicted real events better than traditional forecasters. If you're holding positions on assassination, terrorism, or mass casualty events, start converting them to cash before enforcement kicks in.",
     "pub_iso": "2026-12-22T02:55:57+00:00",
+    "pub_display": "Dec 22"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUFpbWtDUGVPNGw2UXVVb21nalo1RXBSdmxwd0p4TzRaSHpwYWw0WkpuRFJkUlRWR3B1ODcwaG45YXBnT1dMU2FtclZkSnhBQlNkODJSYTlBRTFTcWhiVVBfS1k0djM1THV2ZzVESF96QWJxWUZTQUJYc29xSWYyNjNYem5WY2l1?oc=5",
+    "title": "Trump Pardon Odds: Polymarket's Final December Predictions",
+    "source": "Action Network",
+    "summary": "Polymarket traders are pricing in something between \"Trump pardons a bunch of people\" and \"Trump pardons literally everyone,\" with odds shifting daily as we approach his term. If you think the pardon spree gets overblown in the final stretch, now's the time to fade the consensus before the actual announcements crater these prices.",
+    "pub_iso": "2026-12-23T16:53:00+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDkweWxNUERFUktTQWJQQ2ViTDdJWWpsTV9KN2dOaDV2LVVXVHR2dEhyVTBuUEdBdVJoRWk0YnBWLUI2Q3pSaWFPcDFTTml6dllhZmZrb09YdHdaeHJfQTlIb3VDZXE0NElEQnVCcGl3ZEVueVpTdTM3RXBCN1h5clAxNnU4S2dhVDF1cU5uWQ?oc=5",
+    "title": "Minnesota can seek Kalshi, Polymarket US contract records",
+    "source": "NEXTPredict",
+    "summary": "Minnesota's attorney general can now legally compel Kalshi and Polymarket to hand over their US customer records, a win for regulators trying to crack down on unregistered derivatives trading. If these platforms end up facing real enforcement action instead of just regulatory theater, their US growth gets crushed and the crypto trading crowd relocates to offshore alternatives that actually let you get paid when you're right.",
+    "pub_iso": "2026-12-23T16:28:53+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2k1ZmdwaDd5dFNCa1pwdXlrUGFGTkZnS1ZTaFdWQ0xubW1sb0JWMDlMZExxSFVJZWhQc0dXZVdTaDZES0lkOEYyZ3dzU1p5RTdxbGJVMjV6RXFuRDdjYmN0Q0ZGSTlBaXdNYk5jWlRuQnNTQ25kNS1fMlFJd0drU1N1Zl9nYmZvbUtYVTZuSW93cmU2emJ2RDZNN1FuZ01abGhYYw?oc=5",
+    "title": "Kevin Durant Next Shoe Partnership Market on Kalshi",
+    "source": "Sports Illustrated",
+    "summary": "Kevin Durant's next shoe deal is now tradable on Kalshi, meaning bettors can wager on which brand snags the basketball star once his current contract expires. If you think Nike fumbles the renewal and lose KD to Adidas or New Balance, there's actual money to be made on that outcome.",
+    "pub_iso": "2026-12-23T14:05:01+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblZONkZUYnRjNm9oM3hReUFoTzVQMVNsS2h2QWpqUWlEVXlORlN0OGVEeE0tNWJZbVlUaHQzejRFbkd0M016RXYwQkFDVEdBNFltQXlWWVlCV0kyZ0F0SjBZM0Z1VHNhZTVkRk9QeUdmSUdNQ3R4aWViNDBjRjJ3bW55WnVHM0IxSlp0dC1WUFJ3RDAtWkNPZQ?oc=5",
+    "title": "Better Collective CEO: Prediction markets an \u2018insane game changer\u2019",
+    "source": "NEXTPredict",
+    "summary": "Better Collective's CEO just called prediction markets a transformative force, which tracks because the company's betting on this space harder than a degenerate at the craps table. If a major player in the gambling infrastructure business is this bullish on prediction markets, the smart money should be front-running regulatory clarity and market growth in the next 2-3 years.",
+    "pub_iso": "2026-12-23T13:32:38+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0Nna3FPak83UXpaQW5vRGRhc0NqQllUNTdjRk1iRklFNWxWSDktVkV0R2VDX2Rlb3ZuWnVqLWJGVDY1VU54aE5reDVyTFRveXpfV1d4Z1lnYmlWNHNoNFJKaG5qQUdfQ1BZSU1NQmh2N1BOWm5iTmNrWEVySWtrUkxiUEFXOW9rSTY1VVdjWGRGbm1GTTB5OW83VG5aZ2JEaE9zeHJCWE1KWmxmeWpXdVdR?oc=5",
+    "title": "Prediction Markets Are Making Lawyers Rich",
+    "source": "Front Office Sports",
+    "summary": "Legal disputes over prediction market regulation are multiplying faster than the platforms can hire compliance teams, sending hourly rates for specialized attorneys through the roof. If you're betting on whether the CFTC actually enforces new rules this year, you're essentially betting on how many lawyers the agency can afford to hire.",
+    "pub_iso": "2026-12-23T13:04:57+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ19mQ3VUdkIxcGpNNUY1ZVJ2MVlkZ016RXY1djZIWEFpM1AybWVIYXJBdmxBSlg0Y3pSekhRSzA4UDU2aXVkQWRlOEJDTkx0R0dPMnhLSVlHSVgxWDdFTWE5M1pRWHZ6ZXByU214bXpBRDgyR0UyVkFleGdmQTJJQjNRWll3a3o1LWp6bmtYUnZ6NVIwV1FzcVNHakhZM3FRUzVfUFpYa0xiQVk?oc=5",
+    "title": "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers",
+    "source": "RG.org",
+    "summary": "Bitcoin's hovering around the $50K mark, which means traders are pricing in either stagnation or they've already priced in the next leg up and are waiting for confirmation. If you're seeing $50K as resistance and not support, the smart money is probably already short or waiting for a capitulation wick below $49K before buying back in.",
+    "pub_iso": "2026-12-23T12:39:38+00:00",
+    "pub_display": "Dec 23"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUE9KM2oyNDRNT29wc0M4Sk1CMTVtWnF5ODZxN010QU9jMjQwb0cycGx3ZUhyNmFkMFRXckR3cGQ5WEtUajZpU25VeW1kNTk3aE5kZVZncHNqV1pHMXRLRUtWWTZ1aUpRY3ZGdGhQdlU3eWw4VTF1QmU5NHBaMnNnakE2cmpGX0VGQmlwYlFGdzFuU29RY1E?oc=5",
+    "title": "Kamala Harris Says She\u2019s Actively Considering a 2028 Run, but Prediction Markets Aren\u2019t Convinced",
+    "source": "Yahoo",
+    "summary": "Harris is floating a 2028 presidential run, which is about as credible as a losing candidate's post-election memoir. The smart money is already priced in on her odds, so unless she actually builds an organization between now and Iowa, her chances stay exactly where they are: not great.",
+    "pub_iso": "2026-12-22T03:30:00+00:00",
     "pub_display": "Dec 22"
   }
 ]

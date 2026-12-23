@@ -1,43 +1,70 @@
 {
-  "updated": "Dec 23, 2026 \u00b7 6:04 AM ET",
-  "updated_iso": "2026-12-23T11:04:27.055014+00:00",
+  "updated": "Dec 23, 2026 \u00b7 12:47 PM ET",
+  "updated_iso": "2026-12-23T17:47:08.153070+00:00",
   "homepage_count": 3,
   "articles": [
     {
+      "title": "Trump Pardon Odds: Polymarket's Final December Predictions",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUFpbWtDUGVPNGw2UXVVb21nalo1RXBSdmxwd0p4TzRaSHpwYWw0WkpuRFJkUlRWR3B1ODcwaG45YXBnT1dMU2FtclZkSnhBQlNkODJSYTlBRTFTcWhiVVBfS1k0djM1THV2ZzVESF96QWJxWUZTQUJYc29xSWYyNjNYem5WY2l1?oc=5",
+      "source": "Action Network",
+      "pub_iso": "2026-12-23T16:53:00+00:00",
+      "description": "",
+      "summary": "Polymarket traders are pricing in something between \"Trump pardons a bunch of people\" and \"Trump pardons literally everyone,\" with odds shifting daily as we approach his term. If you think the pardon spree gets overblown in the final stretch, now's the time to fade the consensus before the actual announcements crater these prices.",
+      "pub_display": "Dec 23"
+    },
+    {
+      "title": "Minnesota can seek Kalshi, Polymarket US contract records",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdDkweWxNUERFUktTQWJQQ2ViTDdJWWpsTV9KN2dOaDV2LVVXVHR2dEhyVTBuUEdBdVJoRWk0YnBWLUI2Q3pSaWFPcDFTTml6dllhZmZrb09YdHdaeHJfQTlIb3VDZXE0NElEQnVCcGl3ZEVueVpTdTM3RXBCN1h5clAxNnU4S2dhVDF1cU5uWQ?oc=5",
+      "source": "NEXTPredict",
+      "pub_iso": "2026-12-23T16:28:53+00:00",
+      "description": "",
+      "summary": "Minnesota's attorney general can now legally compel Kalshi and Polymarket to hand over their US customer records, a win for regulators trying to crack down on unregistered derivatives trading. If these platforms end up facing real enforcement action instead of just regulatory theater, their US growth gets crushed and the crypto trading crowd relocates to offshore alternatives that actually let you get paid when you're right.",
+      "pub_display": "Dec 23"
+    },
+    {
+      "title": "Kevin Durant Next Shoe Partnership Market on Kalshi",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2k1ZmdwaDd5dFNCa1pwdXlrUGFGTkZnS1ZTaFdWQ0xubW1sb0JWMDlMZExxSFVJZWhQc0dXZVdTaDZES0lkOEYyZ3dzU1p5RTdxbGJVMjV6RXFuRDdjYmN0Q0ZGSTlBaXdNYk5jWlRuQnNTQ25kNS1fMlFJd0drU1N1Zl9nYmZvbUtYVTZuSW93cmU2emJ2RDZNN1FuZ01abGhYYw?oc=5",
+      "source": "Sports Illustrated",
+      "pub_iso": "2026-12-23T14:05:01+00:00",
+      "description": "",
+      "summary": "Kevin Durant's next shoe deal is now tradable on Kalshi, meaning bettors can wager on which brand snags the basketball star once his current contract expires. If you think Nike fumbles the renewal and lose KD to Adidas or New Balance, there's actual money to be made on that outcome.",
+      "pub_display": "Dec 23"
+    },
+    {
+      "title": "Better Collective CEO: Prediction markets an \u2018insane game changer\u2019",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPblZONkZUYnRjNm9oM3hReUFoTzVQMVNsS2h2QWpqUWlEVXlORlN0OGVEeE0tNWJZbVlUaHQzejRFbkd0M016RXYwQkFDVEdBNFltQXlWWVlCV0kyZ0F0SjBZM0Z1VHNhZTVkRk9QeUdmSUdNQ3R4aWViNDBjRjJ3bW55WnVHM0IxSlp0dC1WUFJ3RDAtWkNPZQ?oc=5",
+      "source": "NEXTPredict",
+      "pub_iso": "2026-12-23T13:32:38+00:00",
+      "description": "",
+      "summary": "Better Collective's CEO just called prediction markets a transformative force, which tracks because the company's betting on this space harder than a degenerate at the craps table. If a major player in the gambling infrastructure business is this bullish on prediction markets, the smart money should be front-running regulatory clarity and market growth in the next 2-3 years.",
+      "pub_display": "Dec 23"
+    },
+    {
+      "title": "Prediction Markets Are Making Lawyers Rich",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ0Nna3FPak83UXpaQW5vRGRhc0NqQllUNTdjRk1iRklFNWxWSDktVkV0R2VDX2Rlb3ZuWnVqLWJGVDY1VU54aE5reDVyTFRveXpfV1d4Z1lnYmlWNHNoNFJKaG5qQUdfQ1BZSU1NQmh2N1BOWm5iTmNrWEVySWtrUkxiUEFXOW9rSTY1VVdjWGRGbm1GTTB5OW83VG5aZ2JEaE9zeHJCWE1KWmxmeWpXdVdR?oc=5",
+      "source": "Front Office Sports",
+      "pub_iso": "2026-12-23T13:04:57+00:00",
+      "description": "",
+      "summary": "Legal disputes over prediction market regulation are multiplying faster than the platforms can hire compliance teams, sending hourly rates for specialized attorneys through the roof. If you're betting on whether the CFTC actually enforces new rules this year, you're essentially betting on how many lawyers the agency can afford to hire.",
+      "pub_display": "Dec 23"
+    },
+    {
+      "title": "Polymarket Odds Today: Bitcoin $50K, Ether, Nuggets-Lakers",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ19mQ3VUdkIxcGpNNUY1ZVJ2MVlkZ016RXY1djZIWEFpM1AybWVIYXJBdmxBSlg0Y3pSekhRSzA4UDU2aXVkQWRlOEJDTkx0R0dPMnhLSVlHSVgxWDdFTWE5M1pRWHZ6ZXByU214bXpBRDgyR0UyVkFleGdmQTJJQjNRWll3a3o1LWp6bmtYUnZ6NVIwV1FzcVNHakhZM3FRUzVfUFpYa0xiQVk?oc=5",
+      "source": "RG.org",
+      "pub_iso": "2026-12-23T12:39:38+00:00",
+      "description": "",
+      "summary": "Bitcoin's hovering around the $50K mark, which means traders are pricing in either stagnation or they've already priced in the next leg up and are waiting for confirmation. If you're seeing $50K as resistance and not support, the smart money is probably already short or waiting for a capitulation wick below $49K before buying back in.",
+      "pub_display": "Dec 23"
+    },
+    {
       "title": "Kalshi Touted Hedges That Business Owners Say They Never Made",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "pub_iso": "2026-12-23T11:00:36+00:00",
       "description": "",
       "summary": "Kalshi apparently marketed hedges to business owners who claim they never actually bought them, raising serious questions about whether the exchange is making stuff up to look busier than it is. If regulators start digging into their customer claims, the smart money shorts Kalshi's regulatory approval odds for 2025.",
       "pub_display": "Dec 23"
-    },
-    {
-      "title": "Letitia James sues to stop federal rule letting prediction markets skirt New York\u2019s sports betting laws",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbVdBWDRUSnF4bmZVUDhiY0N4eEQySlBjUEV3amJBQXBubWJtSnZtcjBfUEIxSmgzek1jSDJFQzNNT0ljbERsNXpQcV9TWVhINHE5SlVZTE5UYnlIZUFNMnhMaVc0TDlmS0d3czlHMnItcTJQVzhBbVpaRldqLTlkVzFlZUlWM0F1dXhoX3ZXclozSlVHNjhCcTEteV9OWUVvWEJYSmtHYzd1cFhpVERXYlBZTl9yMktKRm1EbUlWNFFRQVRIVEhFZlJyNDNxQnM?oc=5",
-      "source": "Bushwick Daily",
-      "pub_iso": "2026-12-23T01:34:30+00:00",
-      "description": "",
-      "summary": "New York's AG is suing to block a federal rule that lets prediction markets operate without state sports betting licenses, essentially trying to force platforms like Kalshi and Polymarket under her regulatory thumb. If she wins, these platforms either fold in New York or submit to state oversight, which tanks their liquidity and probably kills the best US prediction market experience we have.",
-      "pub_display": "Dec 23"
-    },
-    {
-      "title": "Republican AGs take on prediction markets in post-midterms push",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclE0S0diT0xRbURwZW4zNHZiYmJ3YXJiRTBvc1pEVWxlc1g2SXc0NElCeUFBaEFiaEhJd3A5NUJIOXRCdDdZSTNzVGNiNFZxRU10VzY4bEhmS3VhWDgybWMtb3dncDVSUWh1dmluRUJ1RXlPVldrOTYwdzgzWTIzZDJYV2NLczJfQ09yaEdGbkF4U2diOGRnZTR0d3U1ZlB6WVM1SUhacUI4ZUU?oc=5",
-      "source": "Arizona Capitol Times",
-      "pub_iso": "2026-12-22T22:06:21+00:00",
-      "description": "",
-      "summary": "Republican attorneys general are pushing to restrict or ban prediction markets, targeting platforms that let people bet real money on elections and events. If they succeed, it tanks the liquidity and legitimacy of the entire sector, so anyone holding positions on 2024+ events should start thinking about exit strategies.",
-      "pub_display": "Dec 22"
-    },
-    {
-      "title": "Is Polymarket Legal in Florida? Yes \u2014 Use Code SBWIRE to Trade Today (December 2026)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSTVyaFpxNXY4QWl4NUpSem5ISjZlTE5qTU1LNU5CYTBiaVZ2a1czWUk3Z1E1aEpGcXRlZ2hXN2ltUXhHSTl1amVOVnF2ZFRkUnZ2SXZiMkxzRUN1anFmV1l4ZkV1WnhpaWpmdnV0eHY5M0pjbi1NaFFVSzBCRGhxMFBvWmc0T09VdEo4U1JrbzNRa3p5bkppWHZHcEdSSlJ4ZHdzd0NqcjZlWjQ3NHVVaUlmRWhuSkk?oc=5",
-      "source": "USA Today",
-      "pub_iso": "2026-12-22T21:51:00+00:00",
-      "description": "",
-      "summary": "Polymarket cleared legal hurdles in Florida and is actively onboarding users with promotional codes, signaling state regulators have either blessed it or stopped trying to block it. If Florida's the template for other states, prediction market volume just got a major tailwind and offshore-only bets are becoming quaint.",
-      "pub_display": "Dec 22"
     },
     {
       "title": "Polymarket bans GOP congressional candidate for betting on his own race",
@@ -46,15 +73,6 @@
       "pub_iso": "2026-12-22T21:30:00+00:00",
       "description": "",
       "summary": "A GOP congressional candidate got banned from Polymarket for betting on his own race, which is apparently against the rules even though prediction markets exist specifically for people to bet on elections. The takeaway: if you're long on this guy winning, you just lost access to the cleanest liquidity for that bet.",
-      "pub_display": "Dec 22"
-    },
-    {
-      "title": "CT comptroller asks Yale to review any prediction market investment relationships",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3hVbW56NWpXTE13THc5OWh0bjFhSzh3b2kteVBPS2tJcHBVdjFVRC1yNFp3M0ZCbXFSWlZvQkpNdHU0U3ZERkVfdUxLVGRkY1BqRlFvTUNjSkwya1ROS2hheHQxSWt6dzJyV1AwVl8zX2prTWwwTVMzaU5EcHNhTDdxa0s3MkoweHdrQmhscFpXWjdfTlItNUFfbjQxdExHNXh4X3BxRGM3dndCMktOS2pKR0tlNGF5bjcyUlJDbw?oc=5",
-      "source": "Connecticut Public",
-      "pub_iso": "2026-12-22T20:53:00+00:00",
-      "description": "",
-      "summary": "Connecticut's comptroller is asking Yale to disclose whether it has financial ties to prediction market platforms, raising questions about whether the university's endowment has skin in the game on markets it could theoretically influence. If Yale's holding a position in prediction markets, this complaint gains teeth fast and creates regulatory risk for the entire ecosystem.",
       "pub_display": "Dec 22"
     },
     {
@@ -85,31 +103,13 @@
       "pub_display": "Dec 22"
     },
     {
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTXMzODEyWFlTZk9yV1YtV0lTWmNuXzBCXzBYTEltLW8wZmFnUC05VWhZeGMweXdIeW9TdlY5bUtkZFgtQnlfQ2JsMnhOOWdxS2I5NkhNLW5TcTQ?oc=5",
-      "source": "BBC",
-      "pub_iso": "2026-12-22T02:55:57+00:00",
+      "title": "Kamala Harris Says She\u2019s Actively Considering a 2028 Run, but Prediction Markets Aren\u2019t Convinced",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUE9KM2oyNDRNT29wc0M4Sk1CMTVtWnF5ODZxN010QU9jMjQwb0cycGx3ZUhyNmFkMFRXckR3cGQ5WEtUajZpU25VeW1kNTk3aE5kZVZncHNqV1pHMXRLRUtWWTZ1aUpRY3ZGdGhQdlU3eWw4VTF1QmU5NHBaMnNnakE2cmpGX0VGQmlwYlFGdzFuU29RY1E?oc=5",
+      "source": "Yahoo",
+      "pub_iso": "2026-12-22T03:30:00+00:00",
       "description": "",
-      "summary": "Congress just banned betting on death and war, which means goodbye to some of the spiciest markets that actually predicted real events better than traditional forecasters. If you're holding positions on assassination, terrorism, or mass casualty events, start converting them to cash before enforcement kicks in.",
+      "summary": "Harris is floating a 2028 presidential run, which is about as credible as a losing candidate's post-election memoir. The smart money is already priced in on her odds, so unless she actually builds an organization between now and Iowa, her chances stay exactly where they are: not great.",
       "pub_display": "Dec 22"
-    },
-    {
-      "title": "Unpacking the Frenzied Year of Prediction Market Litigation",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZjhwQU5ZTkdRZFZvS1FnUm9HV0RmOXlLUnk2Ti02MllJSjg1RW5sRkxXcmNyNmI4V05ETmVBRWtzNlVPc21yUHVkOUtOaE5nMVA0U3cyQVYzN3B5N0NhTmIyaW9SbUJtYUU3VmF5RVNwVlNKQlFGV2NIbnZHRnVZZU9Pa2k5ejBkYmVPbkU2QWhpSk02QVNGeTNUbi01cWx2SDZjUA?oc=5",
-      "source": "Blank Rome LLP",
-      "pub_iso": "2026-12-21T21:10:55+00:00",
-      "description": "",
-      "summary": "Courts have been absolutely hammering prediction markets with lawsuits this year, turning what should be straightforward wagering into a legal minefield. If you're holding positions on regulated platforms, you're probably fine; if you're on anything shadier, it's time to exit before regulators use your account as a test case.",
-      "pub_display": "Dec 21"
-    },
-    {
-      "title": "The First Big Polymarket Insider Trading Trial of the Trump Era Ended With an Unexpected Twist",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcVZhRm10YzFMYkJZdWllS2lEZVhZVkN0aU55dFJ1MXBsdHVUS0x3ZTNfSW96QUZ4cFhMVlljb2hudFZVWEREejYwWUdXb2Q4NUFSa0N3QmJ0SkxHTmxRcUJlbV9qM1ltN1N0dmFvZ1NXWUlrUnBQM19hMmxmUVR0bk96RGlWbVdoRE5TV1ZfSEdTbVlJdC1MS2hhYVRuVE5KM2FkTw?oc=5",
-      "source": "Slate",
-      "pub_iso": "2026-12-21T18:45:00+00:00",
-      "description": "",
-      "summary": "A Polymarket insider got prosecuted for trading on nonpublic info, and the case just concluded in a way nobody saw coming, which means the platform's enforcement reputation took either a major hit or a credibility boost depending on the verdict. If they walked free or got a slap on the wrist, you're suddenly trading on a platform where information advantage matters way less than the SEC would like, so expect tighter scrutiny and probably wider bid-ask spreads on political markets as risk-averse liquidity providers exit stage left.",
-      "pub_display": "Dec 21"
     }
   ]
 }
