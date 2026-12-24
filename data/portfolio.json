@@ -15575,10 +15575,10 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1474.47,
-      "total_pnl": 474.47,
-      "ytd_return_pct": 47.4,
-      "win_count": 16,
+      "current_balance": 1480.51,
+      "total_pnl": 480.51,
+      "ytd_return_pct": 48.1,
+      "win_count": 17,
       "loss_count": 0,
       "open_count": 10,
       "last_updated": "2026-12-24",
@@ -16226,10 +16226,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 5.0,
+          "exit_date": "2026-12-24",
+          "pnl": 6.04
         },
         {
           "trade_id": "c0149427",
@@ -16248,6 +16248,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "863fec17",
+          "market_id": "will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
+          "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+          "source": "Polymarket",
+          "display_category": "Crypto",
+          "entry_prob": 16.6,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-24",
+          "end_date_raw": "2027-01-01T05:00:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16259,12 +16277,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 100.0,
-      "total_pnl": -900.0,
-      "ytd_return_pct": -90.0,
+      "current_balance": 0.0,
+      "total_pnl": -1000.0,
+      "ytd_return_pct": -100.0,
       "win_count": 0,
-      "loss_count": 9,
-      "open_count": 2,
+      "loss_count": 10,
+      "open_count": 1,
       "last_updated": "2026-12-24",
       "trades": [
         {
@@ -16568,10 +16586,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 5.0,
+          "exit_date": "2026-12-24",
+          "pnl": -100.0
         },
         {
           "trade_id": "eed3a83b",
@@ -16606,7 +16624,7 @@
       "ytd_return_pct": 35.4,
       "win_count": 13,
       "loss_count": 0,
-      "open_count": 14,
+      "open_count": 15,
       "last_updated": "2026-12-24",
       "trades": [
         {
@@ -17522,6 +17540,24 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "34a66837",
+          "market_id": "cfb-sdst-unlv-2026-12-24",
+          "question": "San Diego State vs. UNLV",
+          "url": "https://polymarket.com/event/cfb-sdst-unlv-2026-12-24",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 27.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-24",
+          "end_date_raw": "2026-12-25T00:00:00Z",
+          "end_date": "Dec 25",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
