@@ -15580,8 +15580,8 @@
       "ytd_return_pct": 41.8,
       "win_count": 14,
       "loss_count": 0,
-      "open_count": 9,
-      "last_updated": "2026-12-23",
+      "open_count": 10,
+      "last_updated": "2026-12-24",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -16194,6 +16194,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "51fab629",
+          "market_id": "KXNBAGAME-26DEC23GSWLAC-GSW",
+          "question": "Golden State wins: Golden State",
+          "url": "https://kalshi.com/markets/kxnbagame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 10.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-24",
+          "end_date_raw": "2026-12-26T03:30:00Z",
+          "end_date": "Dec 26",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16211,7 +16229,7 @@
       "win_count": 0,
       "loss_count": 9,
       "open_count": 2,
-      "last_updated": "2026-12-23",
+      "last_updated": "2026-12-24",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16552,8 +16570,8 @@
       "ytd_return_pct": 33.0,
       "win_count": 12,
       "loss_count": 0,
-      "open_count": 14,
-      "last_updated": "2026-12-23",
+      "open_count": 15,
+      "last_updated": "2026-12-24",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -17414,6 +17432,24 @@
           "entry_date": "2026-12-23",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "6ec0c2da",
+          "market_id": "KXNBAGAME-26DEC23GSWLAC-GSW",
+          "question": "Golden State wins: Golden State",
+          "url": "https://kalshi.com/markets/kxnbagame",
+          "source": "Kalshi",
+          "display_category": "Sports",
+          "entry_prob": 10.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-24",
+          "end_date_raw": "2026-12-26T03:30:00Z",
+          "end_date": "Dec 26",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
