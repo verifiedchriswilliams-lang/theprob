@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3dwdDBieVpLY2d4djg5QzF1U2dWNjZHd2RSSi1uWjRoRXlyQUhSd0N0MDFDU0lsUzFSbWdhNUFXcGhJVUdieGRFWGs2ejNqRS04NTFWSDNuUHFKdi13TzRhRzB2ck53S1h4Um5ER3dBU0tCc2ZhSThIbXpWdVMzcHRUZU1SN3NwSlN3eWUxb1RHUUtBUEFtX1VQWEZSb3RmdTdGUE1xN2NuQ0ZxY1BZQXRPc3VRUQ?oc=5",
-    "title": "As Tribes Fight Prediction Markets in Court, a Handful See a Business Opportunity",
-    "source": "KQED",
-    "summary": "Native American tribes are suing prediction market operators while a few savvy ones are quietly building their own platforms to capture the action. Smart money says the regulatory chaos creates an opening for tribe-backed markets to operate in a gray zone where big competitors can't follow.",
-    "pub_iso": "2026-12-20T15:00:00+00:00",
-    "pub_display": "Dec 20"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcURTTi1GYndrWXIxTUtGcmFZQWhIcl9vMnhjRC1lbTZBazFmaHBKSUJYQ0ZoejJjUmI0RHQ5aUxoLWg1LXRWdGEtc3kyajBmTTVWMk10bEtxSzFxY1p5UE4zWHpYeEp1R280SHJTcmVKQdIBd0FVX3lxTFBUX3Y4Y3FkNm5ZV0J6QWlmUkwtVHdLZF9rZ1RoaVc5Vi1UNVNkQzdkR3JzaWlPc2xYZTJTMXdNUDJtTnJqdHBsVGZsWktCWkNGazJWNENrSDQ1d3c0WUJjazMyWGQyUmVRalMxSEFfcnNSZWtUTHpJ?oc=5",
-    "title": "Polymarket bans GOP congressional candidate for betting on his own race",
-    "source": "The Hill",
-    "summary": "A GOP congressional candidate got banned from Polymarket for betting on his own race, which is apparently against the rules even though prediction markets exist specifically for people to bet on elections. The takeaway: if you're long on this guy winning, you just lost access to the cleanest liquidity for that bet.",
-    "pub_iso": "2026-12-22T21:30:00+00:00",
-    "pub_display": "Dec 22"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3hVbW56NWpXTE13THc5OWh0bjFhSzh3b2kteVBPS2tJcHBVdjFVRC1yNFp3M0ZCbXFSWlZvQkpNdHU0U3ZERkVfdUxLVGRkY1BqRlFvTUNjSkwya1ROS2hheHQxSWt6dzJyV1AwVl8zX2prTWwwTVMzaU5EcHNhTDdxa0s3MkoweHdrQmhscFpXWjdfTlItNUFfbjQxdExHNXh4X3BxRGM3dndCMktOS2pKR0tlNGF5bjcyUlJDbw?oc=5",
     "title": "CT comptroller asks Yale to review any prediction market investment relationships",
     "source": "Connecticut Public",
@@ -398,5 +382,21 @@
     "summary": "Bitcoin hitting $100K by 2027 means the asset needs to gain 140% from current levels, a move that requires either sustained institutional adoption or a macro shift that makes crypto a genuine inflation hedge instead of a speculative casino chip. Betting on sub-$100K outcomes in 2027 is the smarter trade right now, since the prediction market is probably overweighting the narrative that this is inevitable.",
     "pub_iso": "2026-12-24T10:06:01+00:00",
     "pub_display": "Dec 24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXVhXzZiUTBKakRSM1pWVXAxTVhXUXZQS0ZMUHBibVZqTi14bjhHX1hySmtiSmRaLXlIeGJ1Q0JMZmQzZGY5YUFvcGZNT3phMHhaVEk4Mzl3cFY1YWUzUnkySDd0MjBPNjhhd0d2UWZIQmVYelpUQ2JvZXlyalBBbDYyaXItQTVvNU51eVYzUDRXNV9JSGRuMzA4U0RXMXV1amFYQWRKTFRoTEJScmNJLUlzNTdKOW9RREd4Sk5YZkRMcHFJZk5J?oc=5",
+    "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+    "source": "CoinDesk",
+    "summary": "The CFTC is suing California to block its legal action against Kalshi, extending a pattern of federal regulators fighting state-level attempts to shut down the prediction market platform. If the feds win, Kalshi's path to operating nationwide clears significantly, making YES bets on \"Kalshi operates in 5+ states by end of 2025\" look cheap right now.",
+    "pub_iso": "2026-12-22T16:39:20+00:00",
+    "pub_display": "Dec 22"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVhoMVNkM25Bc3FVVzZMVk5PMmNJQURSWmQ5SGt0NW5YYnB1aTVXUXpCcmxIWW1ubjZEM1BlbjA5U3BoNkRlbUlPeXJDVEtTWFJ3dS1rOVpGckRFSzFnR1AyVlk2V0dwY3BGSWNGLS00LW5CRFB2RGgyMjMwVEkzczI0bXFxbUU4c1lGUUlpdzlxRDJJc1h3Sl9MMU83TWpQOFVv?oc=5",
+    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+    "source": "WIRED",
+    "summary": "A U.S. soldier just got acquitted of insider trading charges tied to Polymarket bets, blowing up the case that was supposed to establish crypto prediction markets as securities-law territory. If regulators can't make insider trading stick against an active-duty serviceman betting on classified info, the entire legal framework for policing Polymarket gets a lot shakier, and you should be fading any shorts on PredictIt or similar platforms banking on tighter regulation.",
+    "pub_iso": "2026-12-18T23:41:00+00:00",
+    "pub_display": "Dec 18"
   }
 ]
