@@ -1,13 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3hVbW56NWpXTE13THc5OWh0bjFhSzh3b2kteVBPS2tJcHBVdjFVRC1yNFp3M0ZCbXFSWlZvQkpNdHU0U3ZERkVfdUxLVGRkY1BqRlFvTUNjSkwya1ROS2hheHQxSWt6dzJyV1AwVl8zX2prTWwwTVMzaU5EcHNhTDdxa0s3MkoweHdrQmhscFpXWjdfTlItNUFfbjQxdExHNXh4X3BxRGM3dndCMktOS2pKR0tlNGF5bjcyUlJDbw?oc=5",
-    "title": "CT comptroller asks Yale to review any prediction market investment relationships",
-    "source": "Connecticut Public",
-    "summary": "Connecticut's comptroller is asking Yale to disclose whether it has financial ties to prediction market platforms, raising questions about whether the university's endowment has skin in the game on markets it could theoretically influence. If Yale's holding a position in prediction markets, this complaint gains teeth fast and creates regulatory risk for the entire ecosystem.",
-    "pub_iso": "2026-12-22T20:53:00+00:00",
-    "pub_display": "Dec 22"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZElBREhOQkUxS0g2aGZWWk1QYjM3aUlsU0xZZzl6Yk9yeDdxRHZ0dUlrMy1SdUlHQ1Z0M09VNC1wUnpGN25kX0FORWwyN2pQaVlSd1FYU3k2eHRxWFJIOVU0QUVySTQ0cWZ6eFFZemFmTUJZa0RwY0ZtMGhEQzZ3SFE5eFNWNTU2WjdlUQ?oc=5",
     "title": "CFTC nearly doubles exchange approvals in 2026 boom",
     "source": "NEXTPredict",
@@ -392,11 +384,19 @@
     "pub_display": "Dec 22"
   },
   {
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVhoMVNkM25Bc3FVVzZMVk5PMmNJQURSWmQ5SGt0NW5YYnB1aTVXUXpCcmxIWW1ubjZEM1BlbjA5U3BoNkRlbUlPeXJDVEtTWFJ3dS1rOVpGckRFSzFnR1AyVlk2V0dwY3BGSWNGLS00LW5CRFB2RGgyMjMwVEkzczI0bXFxbUU4c1lGUUlpdzlxRDJJc1h3Sl9MMU83TWpQOFVv?oc=5",
-    "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
-    "source": "WIRED",
-    "summary": "A U.S. soldier just got acquitted of insider trading charges tied to Polymarket bets, blowing up the case that was supposed to establish crypto prediction markets as securities-law territory. If regulators can't make insider trading stick against an active-duty serviceman betting on classified info, the entire legal framework for policing Polymarket gets a lot shakier, and you should be fading any shorts on PredictIt or similar platforms banking on tighter regulation.",
-    "pub_iso": "2026-12-18T23:41:00+00:00",
-    "pub_display": "Dec 18"
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lc3VKZ2Y4Nmw0N2cyaXFUa1piNmpPVEtibVF5S3FHaF90MGdHNTRhQS1zUjJnbnQ4d3M4OWFSc3J2cTFZTGpqUTlkdVNfcmFQWi0zVzFneEtPNzBZX2R6MmJWa2dDN05ySUFQSDRDZ1J3WnVZMGtCdTdtbw?oc=5",
+    "title": "Kalshi pre-IPO perpetual futures on Liquid imply about $47 billion valuation",
+    "source": "Crypto Briefing",
+    "summary": "Kalshi's trading at a $47B valuation on Liquid's perpetual futures, which is roughly 10x higher than the $4.7B valuation it raised at in its last funding round, implying the prediction market platform has either gotten dramatically better or the market is pricing in some pretty bold expansion scenarios. If you're long the broader prediction market thesis, Kalshi's rally suggests real money is shifting from \"this is niche\" to \"this becomes financial infrastructure,\" but you should probably wait for actual IPO documents before FOMO-ing into pre",
+    "pub_iso": "2026-12-25T18:37:57+00:00",
+    "pub_display": "Dec 25"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YcURTTi1GYndrWXIxTUtGcmFZQWhIcl9vMnhjRC1lbTZBazFmaHBKSUJYQ0ZoejJjUmI0RHQ5aUxoLWg1LXRWdGEtc3kyajBmTTVWMk10bEtxSzFxY1p5UE4zWHpYeEp1R280SHJTcmVKQdIBd0FVX3lxTFBUX3Y4Y3FkNm5ZV0J6QWlmUkwtVHdLZF9rZ1RoaVc5Vi1UNVNkQzdkR3JzaWlPc2xYZTJTMXdNUDJtTnJqdHBsVGZsWktCWkNGazJWNENrSDQ1d3c0WUJjazMyWGQyUmVRalMxSEFfcnNSZWtUTHpJ?oc=5",
+    "title": "Polymarket bans GOP congressional candidate for betting on his own race",
+    "source": "The Hill",
+    "summary": "A Republican congressional candidate got kicked off Polymarket for the cardinal sin of betting on his own race, which apparently violates their terms even though it's the most honest thing a politician has ever done. If you're holding shares in any candidate market on Poly, assume you're now playing by stricter enforcement rules, and check your positions for any self-dealing angles before the platform finds them first.",
+    "pub_iso": "2026-12-22T21:30:00+00:00",
+    "pub_display": "Dec 22"
   }
 ]
