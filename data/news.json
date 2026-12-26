@@ -1,17 +1,8 @@
 {
-  "updated": "Dec 26, 2026 \u00b7 11:47 AM ET",
-  "updated_iso": "2026-12-26T16:47:32.828120+00:00",
+  "updated": "Dec 26, 2026 \u00b7 3:37 PM ET",
+  "updated_iso": "2026-12-26T20:37:03.654689+00:00",
   "homepage_count": 3,
   "articles": [
-    {
-      "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDlKNDhxbUwwclBRdmF6TXhTZ3dmTHVJRUE1czVOeVVmVEs0UHFMXzlKSjg1OTRDamRvbC1fOW5IbzRHQmZkOUxjNGlTUmN5NDl1bjE0UUlvMUlaUDlKMk53Ml9GTGcwXzVHRlJyejNqUmtOTXB0cUo5bTFST1NvY0dZVmVGOUFRNExpSmp1ckhoMnZwelF1ckZMUldWWl9kOUY3MUt0NEM?oc=5",
-      "source": "RG.org",
-      "pub_iso": "2026-12-26T12:17:25+00:00",
-      "description": "",
-      "summary": "Cuba's looking unstable enough that markets are pricing in some kind of strike or civil unrest, while Bitcoin's doing its usual weekend volatility dance and the NFL's about to give us something to actually bet on. If you're in Polymarket, the Cuba play is overcooked on fear and Bitcoin's too noisy to trade right now, but NFL Saturday is free money for anyone who actually watches tape instead of just reading talking heads.",
-      "pub_display": "Dec 26"
-    },
     {
       "title": "Prediction Markets Are Ruining Reality TV",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQV9EYU5jNFBvaEFGNWs4OEFsX3Z5RjhFOFkxTjdnWEV4ZmtTaDRwZ1V4TGNiMC01Qjg2blhfcV9kZmsxZXlja1lRc05tc1VZdnVydVlhQl9DUmh0bmQwNXpISEgxOHhDZlhxRFpxWnJaUHBMYjNGNHcwU2ZuTjUyM3UxQW4?oc=5",
@@ -28,6 +19,15 @@
       "pub_iso": "2026-12-25T18:37:57+00:00",
       "description": "",
       "summary": "Kalshi's trading at a $47B valuation on Liquid's perpetual futures, which is roughly 10x higher than the $4.7B valuation it raised at in its last funding round, implying the prediction market platform has either gotten dramatically better or the market is pricing in some pretty bold expansion scenarios. If you're long the broader prediction market thesis, Kalshi's rally suggests real money is shifting from \"this is niche\" to \"this becomes financial infrastructure,\" but you should probably wait for actual IPO documents before FOMO-ing into pre",
+      "pub_display": "Dec 25"
+    },
+    {
+      "title": "LeBron promotes prediction market with Bronny in awkward Christmas ad",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbHlhVkI0NDl0anNFZ1ZmcGhUalRnOTJfaDRYMXhMeUozRDNYVUV2VVFRR1VYc2Z3LTB1cWYyMVVSWE9DUmdqeWZfbG1JRG5hTXA4cXZZYnhhWTJBbGhoRmx6TkdzdU9FQlFBXzhvdDR3aEhPRjBIQ0tyU2lsYkFJRDFGQWRrLWFuX0tyV25PLWNid2JscW1wdVY0czJzUQ?oc=5",
+      "source": "Yahoo Sports",
+      "pub_iso": "2026-12-25T18:02:09+00:00",
+      "description": "",
+      "summary": "LeBron James just starred in a Christmas commercial hawking prediction markets alongside his son Bronny, cementing the moment when sports betting became as mainstream as celebrity endorsements for car insurance. If you're betting on \"will prediction markets go mainstream in 2025,\" just cash that ticket now because we've officially reached peak saturation.",
       "pub_display": "Dec 25"
     },
     {
@@ -67,6 +67,15 @@
       "pub_display": "Dec 24"
     },
     {
+      "title": "Would-be bellwether case on insider trading leaves more questions than answers",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnoya1paY0UxY3pFZkNKUnFnREx2Zk1uR3ZMY2Zia3BjNi1zVWNqWkVlNjkzTWxkWHBOTmdYQlBxeGpxMEpwSXlTWTNpWUw1UUtVX0h3a3drdjc3XzhiUlRMSHh0QVdoVHdzTW9wN1dsR3MxeThlUG8tcEhucTJLU2pZcWVWV2pkc2x3OXBKX0JNTmxnaGIzelZQbEtCYURsel9sbUg3WXhQM3JsTGl2a3ZYMXlsSEcxWWY0?oc=5",
+      "source": "Politico",
+      "pub_iso": "2026-12-23T13:00:00+00:00",
+      "description": "",
+      "summary": "A major insider trading prosecution just fizzled without settling the legal question everyone was watching, leaving regulators still fumbling to define what counts as illegal tipping. If you're betting on stricter enforcement or higher conviction rates, you should probably hedge those positions because courts still have no consensus playbook.",
+      "pub_display": "Dec 23"
+    },
+    {
       "title": "Kalshi Touted Hedges That Business Owners Say They Never Made",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
       "source": "Bloomberg.com",
@@ -83,15 +92,6 @@
       "description": "",
       "summary": "Congress just banned betting on death tolls and military outcomes, nuking an entire category of prediction market contracts that were actually useful for forecasting geopolitical risk. Time to dump any open positions in war and mortality markets before they get forcibly settled, because regulators just decided morbid accuracy was worse than comfortable ignorance.",
       "pub_display": "Dec 22"
-    },
-    {
-      "title": "Kalshi\u2019s $40 billion sports-betting empire faces a Supreme Court reckoning as soon as June",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQUxuYWtIUC1CaGlvZDNYZ1RUY3hBeHdKSEgxYy02dlFnc3lSeUlMUmlCWm5MZlliVndDd2VLZUNMQ0FqdHBlNno3UThkWkN5eDY4MnBBemtRR2VySlZWdzhB?oc=5",
-      "source": "Fortune",
-      "pub_iso": "2026-12-20T17:00:00+00:00",
-      "description": "",
-      "summary": "Kalshi's about to find out if the Supreme Court lets them keep operating their $40B sports betting operation, or if the CFTC's legal stranglehold actually holds up. If they lose, every prediction market platform betting on regulatory arbitrage just got a lot riskier to hold.",
-      "pub_display": "Dec 20"
     },
     {
       "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
