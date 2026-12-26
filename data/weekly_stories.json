@@ -1,29 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUl1ZHRXNV9xbkxyd3dvMmhVc1h1aDB0a0lsQ3g2bGhWRTRrSUdGb2plVzQ0anQ4YlZIcjZGWlFZV0hOZjJUWDJ4ZW5oVmlCMVQ4U1NHTzllS21XaDQ4MTZJVGVQRFQ2YUtkeFFmTmZiMTU1M1lVczJFX0JoZkJDMklOZF9Vb2U3TlFpS1puWXVSWFFnOHFGN05EYnVVQQ?oc=5",
-    "title": "Kalshi\u2019s $40 billion sports-betting empire faces a Supreme Court reckoning",
-    "source": "Yahoo Finance",
-    "summary": "Kalshi, the prediction market platform, is about to find out if the Supreme Court thinks it can actually offer sports betting or if the CFTC gets to kill the whole thing. If SCOTUS sides with regulators, every bet on sports outcomes becomes radioactive overnight.",
-    "pub_iso": "2026-12-20T17:00:00+00:00",
-    "pub_display": "Dec 20"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbVdBWDRUSnF4bmZVUDhiY0N4eEQySlBjUEV3amJBQXBubWJtSnZtcjBfUEIxSmgzek1jSDJFQzNNT0ljbERsNXpQcV9TWVhINHE5SlVZTE5UYnlIZUFNMnhMaVc0TDlmS0d3czlHMnItcTJQVzhBbVpaRldqLTlkVzFlZUlWM0F1dXhoX3ZXclozSlVHNjhCcTEteV9OWUVvWEJYSmtHYzd1cFhpVERXYlBZTl9yMktKRm1EbUlWNFFRQVRIVEhFZlJyNDNxQnM?oc=5",
-    "title": "Letitia James sues to stop federal rule letting prediction markets skirt New York\u2019s sports betting laws",
-    "source": "Bushwick Daily",
-    "summary": "New York's AG is suing to block a federal rule that lets prediction markets operate without state sports betting licenses, essentially trying to force platforms like Kalshi and Polymarket under her regulatory thumb. If she wins, these platforms either fold in New York or submit to state oversight, which tanks their liquidity and probably kills the best US prediction market experience we have.",
-    "pub_iso": "2026-12-23T01:34:30+00:00",
-    "pub_display": "Dec 23"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOclE0S0diT0xRbURwZW4zNHZiYmJ3YXJiRTBvc1pEVWxlc1g2SXc0NElCeUFBaEFiaEhJd3A5NUJIOXRCdDdZSTNzVGNiNFZxRU10VzY4bEhmS3VhWDgybWMtb3dncDVSUWh1dmluRUJ1RXlPVldrOTYwdzgzWTIzZDJYV2NLczJfQ09yaEdGbkF4U2diOGRnZTR0d3U1ZlB6WVM1SUhacUI4ZUU?oc=5",
-    "title": "Republican AGs take on prediction markets in post-midterms push",
-    "source": "Arizona Capitol Times",
-    "summary": "Republican attorneys general are pushing to restrict or ban prediction markets, targeting platforms that let people bet real money on elections and events. If they succeed, it tanks the liquidity and legitimacy of the entire sector, so anyone holding positions on 2024+ events should start thinking about exit strategies.",
-    "pub_iso": "2026-12-22T22:06:21+00:00",
-    "pub_display": "Dec 22"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlpnY0k0M2dGdEh0Snl1dmdoQzhHYU5JVGN2akRLdUpaQ0tHMlNlejl5UW1mSnRzQm54MzItV2VyNUdlV0I3Z0VFS3NXUC1HeUJ2c1NydEo1c0JWTXNaMVphWlBRTXNHZERsbGJvMGlZRDZqUGUyU0NiaWxIVnQzV0ZYdU1ySnduVGdOUHNUZ2lCdHhvOHM1aGtEblpIS1pTY3pNbzFsa0V5VzV1bkw2VnNqM09OZi15YzJNckpaNTI?oc=5",
     "title": "Kalshi Touted Hedges That Business Owners Say They Never Made",
     "source": "Bloomberg",
@@ -398,5 +374,29 @@
     "summary": "Coinbase just gave AI agents direct access to its prediction markets, meaning algorithmic money can now trade alongside humans without intermediaries. Expect tighter spreads, faster price discovery, and your edge shrinking unless you're running your own bot.",
     "pub_iso": "2026-12-24T21:18:32+00:00",
     "pub_display": "Dec 24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDlKNDhxbUwwclBRdmF6TXhTZ3dmTHVJRUE1czVOeVVmVEs0UHFMXzlKSjg1OTRDamRvbC1fOW5IbzRHQmZkOUxjNGlTUmN5NDl1bjE0UUlvMUlaUDlKMk53Ml9GTGcwXzVHRlJyejNqUmtOTXB0cUo5bTFST1NvY0dZVmVGOUFRNExpSmp1ckhoMnZwelF1ckZMUldWWl9kOUY3MUt0NEM?oc=5",
+    "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday",
+    "source": "RG.org",
+    "summary": "Cuba's looking unstable enough that markets are pricing in some kind of strike or civil unrest, while Bitcoin's doing its usual weekend volatility dance and the NFL's about to give us something to actually bet on. If you're in Polymarket, the Cuba play is overcooked on fear and Bitcoin's too noisy to trade right now, but NFL Saturday is free money for anyone who actually watches tape instead of just reading talking heads.",
+    "pub_iso": "2026-12-26T12:17:25+00:00",
+    "pub_display": "Dec 26"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQV9EYU5jNFBvaEFGNWs4OEFsX3Z5RjhFOFkxTjdnWEV4ZmtTaDRwZ1V4TGNiMC01Qjg2blhfcV9kZmsxZXlja1lRc05tc1VZdnVydVlhQl9DUmh0bmQwNXpISEgxOHhDZlhxRFpxWnJaUHBMYjNGNHcwU2ZuTjUyM3UxQW4?oc=5",
+    "title": "Prediction Markets Are Ruining Reality TV",
+    "source": "WIRED",
+    "summary": "Prediction markets have gotten so efficient at calling reality TV outcomes that viewers already know who's winning before the finale airs, killing the whole point of watching. If you're betting on reality TV at this point, you're basically just gambling on whether casuals will spoil themselves before Sunday night, which is a terrible edge.",
+    "pub_iso": "2026-12-26T11:00:00+00:00",
+    "pub_display": "Dec 26"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CQUxuYWtIUC1CaGlvZDNYZ1RUY3hBeHdKSEgxYy02dlFnc3lSeUlMUmlCWm5MZlliVndDd2VLZUNMQ0FqdHBlNno3UThkWkN5eDY4MnBBemtRR2VySlZWdzhB?oc=5",
+    "title": "Kalshi\u2019s $40 billion sports-betting empire faces a Supreme Court reckoning as soon as June",
+    "source": "Fortune",
+    "summary": "Kalshi's about to find out if the Supreme Court lets them keep operating their $40B sports betting operation, or if the CFTC's legal stranglehold actually holds up. If they lose, every prediction market platform betting on regulatory arbitrage just got a lot riskier to hold.",
+    "pub_iso": "2026-12-20T17:00:00+00:00",
+    "pub_display": "Dec 20"
   }
 ]
