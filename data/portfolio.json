@@ -15580,8 +15580,8 @@
       "ytd_return_pct": 51.2,
       "win_count": 18,
       "loss_count": 0,
-      "open_count": 9,
-      "last_updated": "2026-12-25",
+      "open_count": 8,
+      "last_updated": "2026-12-26",
       "trades": [
         {
           "trade_id": "ca4dee45",
@@ -16208,10 +16208,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2026-12-26T03:30:00Z",
           "end_date": "Dec 26",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-26",
+          "pnl": 0.0
         },
         {
           "trade_id": "62872c67",
@@ -16300,8 +16300,8 @@
       "ytd_return_pct": -100.0,
       "win_count": 0,
       "loss_count": 10,
-      "open_count": 2,
-      "last_updated": "2026-12-25",
+      "open_count": 3,
+      "last_updated": "2026-12-26",
       "trades": [
         {
           "trade_id": "07ded894",
@@ -16644,6 +16644,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "7948f1da",
+          "market_id": "will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
+          "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+          "source": "Polymarket",
+          "display_category": "Crypto",
+          "entry_prob": 5.1,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-26",
+          "end_date_raw": "2027-01-01T05:00:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16661,7 +16679,7 @@
       "win_count": 15,
       "loss_count": 0,
       "open_count": 14,
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-26",
       "trades": [
         {
           "trade_id": "7b1e04f8",
@@ -17540,10 +17558,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2026-12-26T03:30:00Z",
           "end_date": "Dec 26",
-          "status": "open",
+          "status": "closed",
           "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "exit_date": "2026-12-26",
+          "pnl": 0.0
         },
         {
           "trade_id": "90a7b728",
@@ -17628,6 +17646,24 @@
           "direction": "NO",
           "amount": 100.0,
           "entry_date": "2026-12-25",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "166a3789",
+          "market_id": "will-the-total-domestic-gross-for-the-hunger-games-sunrise-on-the-reaping-be-between-300m-and-320m-by-december-31",
+          "question": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be between $300M and $320M by December 31?",
+          "url": "https://polymarket.com/event/the-hunger-games-sunrise-on-the-reaping-total-domestic-gross-by-december-31",
+          "source": "Polymarket",
+          "display_category": "Culture",
+          "entry_prob": 91.1,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-26",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
           "status": "open",
