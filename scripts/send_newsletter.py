@@ -430,7 +430,21 @@ ANGLE: [which angle you chose]"""
     scores = qg.judge("subject line", candidates, context)
     if not scores:
         return candidates[0]
+    if all(sc["accuracy"] < 7 for sc in scores):
+        print("  [WARN] No subject passed the accuracy floor, asking for claim-free rewrites")
+        response = claude(
+            f"{context}\n\nThese subject lines claimed more than the data shows:\n"
+            + "\n".join(candidates)
+            + "\n\nWrite 3 replacements, 35-65 characters, still lively, using only the facts above. "
+            "No claims that a price is wrong, cheap or too low. Reply with a numbered list only.",
+            max_tokens=300)
+        retry = [clean_subject(m.group(1)) for m in re.finditer(r"^\d\.\s*(.+)$", response, re.M)]
+        retry = [c for c in retry if valid_subject(c) and not qg.lint_subject(c, recent)]
+        retry_scores = qg.judge("subject line", retry, context)
+        candidates, scores = candidates + retry[:len(retry_scores)], scores + retry_scores
     SUBJECT_OPTIONS[:] = [{"text": c, **sc} for c, sc in zip(candidates, scores)]
+    if all(sc["accuracy"] < 7 for sc in scores):
+        return topic_fallback()
     return candidates[qg.best_index(scores)]
 
 # ── GLOBAL STYLES (injected into <head>) ─────────────────────────────────────
