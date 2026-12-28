@@ -2,6 +2,15 @@ name: Build and Send Daily Newsletter
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Build and score, but do not email anyone'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
 
 jobs:
   build-newsletter:
@@ -18,10 +27,35 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
+      - name: Collect votes from the last scorecard
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/scorecard.py collect
+
       - name: Build and send newsletter
         env:
           ANTHROPIC_API_KEY:  ${{ secrets.ANTHROPIC_API_KEY }}
           RESEND_API_KEY:     ${{ secrets.RESEND_API_KEY }}
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          DRY_RUN:            ${{ inputs.dry_run }}
         run: python scripts/send_newsletter.py
+
+      - name: Publish scorecard issue
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/scorecard.py publish
+
+      - name: Save quality history
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in data/quality_log.jsonl data/votes.json; do [ -f "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Scorecard history"
+          git pull --rebase --autostash origin main && git push
 

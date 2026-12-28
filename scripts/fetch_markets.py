@@ -27,6 +27,8 @@ from datetime import datetime, timezone, timedelta, date
 #   4. Numbers as numerals ($2.8M not "two-point-eight million").
 #   5. Active voice only.
 #
+from quality_gate import clean_title
+
 HOUSE_STYLE_PROMPT = (
     "You write for The Prob, a prediction markets newsletter. "
     "The north star: help readers make money in prediction markets. "
@@ -40,7 +42,8 @@ HOUSE_STYLE_PROMPT = (
     "Undetectable as AI. Write like a sharp human who has real skin in the game. "
     "CRITICAL: Only state facts you are certain are true. Never invent specific competitors, "
     "dates, events, people, films, companies, or other named entities. If you are not certain "
-    "a specific fact is true, leave it out entirely. Use the market data provided, not invented context."
+    "a specific fact is true, leave it out entirely. Use the market data provided, not invented context. "
+    "Never claim 'smart money' or 'sharp money' is doing anything."
 )
 
 # ── CONFIG ───────────────────────────────────────────────────────────────────
@@ -1009,6 +1012,7 @@ def fetch_kalshi() -> list[dict]:
         series_24h[m["url"]] = series_24h.get(m["url"], 0.0) + (m.get("volume_24h", 0) or 0)
     kalshi_rank = {u: i + 1 for i, (u, _) in enumerate(sorted(series_24h.items(), key=lambda kv: -kv[1]))}
     for m in markets:
+        m["question"]           = clean_title(m["question"])
         m["event_volume_24h"]   = series_24h[m["url"]]
         m["kalshi_trend_rank"]  = kalshi_rank[m["url"]]
 

@@ -219,6 +219,11 @@ def estimate_read_time(markets: dict, news: dict) -> str:
     minutes = max(2, round(word_count / 200))
     return f"{minutes} min read"
 
+import quality_gate as qg
+
+SUBJECT_OPTIONS: list = []  # filled by generate_subject for the scorecard
+
+
 def generate_mover_takes(movers: list) -> dict:
     """
     Call Claude once with all movers, return dict of {question -> one-line trade implication}.
@@ -237,7 +242,8 @@ def generate_mover_takes(movers: list) -> dict:
     prompt = (
         "These are today's biggest prediction market movers. "
         "For each one, write a single punchy sentence: the trade implication for a bettor RIGHT NOW. "
-        "Lead with whether to bet YES or NO and why. Be direct and opinionated. "
+        "Say which side you lean and why, in a natural sentence. Never start with a bare YES or NO. "
+        "Never claim smart money or sharp money is doing anything. "
         "No hedging. No em dashes. Under 20 words per line. "
         "Reply with ONLY a numbered list matching the input numbering.\n\n"
         + "\n".join(lines)
@@ -273,7 +279,7 @@ def generate_mover_takes(movers: list) -> dict:
                 if 0 <= idx < len(movers):
                     q = movers[idx].get("question", "")
                     take = m_obj.group(2).strip().replace("—", ",").replace(" -- ", ", ")
-                    result[q] = take
+                    result[q] = qg.clean_take(take)
         return result
     except Exception as e:
         print(f"  [WARN] mover takes failed: {e}")
@@ -323,13 +329,8 @@ def generate_subject(hero: dict, daily_take: dict, movers: list = None, articles
         for a in articles[:3]:
             news_lines += f"  - {a.get('title','')}\n"
 
-    # Load recent subjects to avoid repetition
-    recent_subjects = ""
-    try:
-        with open("newsletter/latest-subject.txt") as f:
-            recent_subjects = f.read().strip()
-    except Exception:
-        pass
+    recent = [r["subject"] for r in qg.read_log()[-10:]]
+    recent_subjects = "\n".join(recent)
 
     prompt = f"""You write subject lines for The Prob, a prediction markets intelligence newsletter.
 
@@ -407,32 +408,30 @@ ANGLE: [which angle you chose]"""
         banned = {"what happened?", "what is the market currently pricing?"}
         return len(s) >= 15 and s.lower() not in banned and not s.upper().startswith(("CANDIDATES", "ANGLE", "STEP"))
 
+    candidates = []
     for attempt in range(2):
         response = claude(prompt, max_tokens=1000)
-        if not response:
-            continue
-
-        # Preferred: the SELECTED line
-        for line in response.split("\n"):
-            if line.strip().upper().startswith("SELECTED:"):
-                subject = clean_subject(line.split(":", 1)[1])
-                if valid_subject(subject):
-                    return subject
-
-        # Fallback: first numbered line AFTER the CANDIDATES: header only
-        if "CANDIDATES:" in response.upper():
-            after = response[response.upper().index("CANDIDATES:") + len("CANDIDATES:"):]
-            for line in after.split("\n"):
-                m = re.match(r"^1\.\s*(.+)$", line.strip())
+        # Only numbered lines after the CANDIDATES: header count, never leaked analysis
+        start = response.upper().find("CANDIDATES:")
+        if start >= 0:
+            for line in response[start:].split("\n"):
+                m = re.match(r"^\d\.\s*(.+)$", line.strip())
                 if m:
-                    subject = clean_subject(m.group(1).strip("[]"))
-                    if valid_subject(subject):
-                        return subject
-                    break
+                    c = clean_subject(m.group(1).strip("[]"))
+                    if valid_subject(c) and not qg.lint_subject(c, recent) and c not in candidates:
+                        candidates.append(c)
+        if len(candidates) >= 3:
+            break
+        print(f"  [WARN] Attempt {attempt + 1}: {len(candidates)} usable subjects so far")
 
-        print(f"  [WARN] Subject generation attempt {attempt + 1} produced no usable subject. Raw: {response[:200]!r}")
-
-    return topic_fallback()
+    if not candidates:
+        return topic_fallback()
+    context = f"Lead market: {q} at {prob}%, {chg_str}.\nOther movers:\n{mover_lines}\nNews:\n{news_lines}"
+    scores = qg.judge("subject line", candidates, context)
+    if not scores:
+        return candidates[0]
+    SUBJECT_OPTIONS[:] = [{"text": c, **sc} for c, sc in zip(candidates, scores)]
+    return candidates[qg.best_index(scores)]
 
 # ── GLOBAL STYLES (injected into <head>) ─────────────────────────────────────
 
@@ -1327,8 +1326,13 @@ def main():
         print(f"  [ERROR] {e} — run fetch_markets.py and fetch_news.py first")
         return
 
+    for m in markets.get("movers", []):
+        m["question"] = qg.clean_title(m.get("question", ""))
+    lead, lead_options = qg.pick_lead(markets)
+    markets["hero"] = lead or {}
     hero       = markets.get("hero", {})
     daily_take = markets.get("daily_take", {})
+    dry_run    = os.environ.get("DRY_RUN", "").lower() == "true"
 
     if not hero:
         print("  [ERROR] No hero market in markets.json")
@@ -1358,8 +1362,24 @@ def main():
     print("\nSaving newsletter...")
     success = save_newsletter(subject, html_full, html_no_ftr, subtitle)
 
-    print("\nSending via Resend...")
-    sent = send_via_resend(subject, html_full)
+    if dry_run:
+        print("\nDRY RUN: not sending")
+        sent = False
+    else:
+        print("\nSending via Resend...")
+        sent = send_via_resend(subject, html_full)
+
+    chosen = next((o for o in SUBJECT_OPTIONS if o["text"] == subject), None)
+    lead_score = next((o for o in lead_options if o["text"] == hero.get("question")), None)
+    totals = [o["total"] for o in (chosen, lead_score) if o]
+    if sent or dry_run:
+        qg.log_issue({
+            "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "dry_run": dry_run,
+            "subject": subject, "subject_options": SUBJECT_OPTIONS,
+            "lead": hero.get("question", ""), "lead_options": lead_options,
+            "leaders": qg.platform_leaders(markets),
+            "score": round(sum(totals) / len(totals), 2) if totals else None,
+        })
 
     if success and sent:
         print("\n✓ Newsletter sent via Resend and saved to newsletter/latest.html")
