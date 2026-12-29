@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHNfaUFCREI5anFsUzJrNFl6a3Q5V2x0OUpOZXFiVVVRU2pNd3FvckVyd08zY083TDBNeXAwczNuTUY1QldpSmxab0JkbEVyWkZrcnA1TnFfODNpcENTVVB3dFlRRFRON2JWbFJJeE9VN3FKWWlfR3RsWUQzQVNHMS1WTjVfck5zR2lLQWM5VXAwazhSdEdySldWeVpxS09tSmFsVg?oc=5",
-    "title": "Coinbase Brings Prediction Markets to AI Agents, Enabling Automated Trades for US Users",
-    "source": "Yahoo Finance",
-    "summary": "Coinbase just handed its AI agents the keys to prediction markets, letting them autonomously trade on market outcomes for US users instead of requiring manual bets. This floods the market with algorithmic money that'll compress odds on obvious outcomes and create pockets of mispricing where human bettors can still exploit the gaps before the algos find them.",
-    "pub_iso": "2026-12-24T21:39:00+00:00",
-    "pub_display": "Dec 24"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jOFlkSFNjSWV5cldBYTVGcEVINWg4cjFwNVVQWHNJSV9pOUs2VzRnZjdoaWxRYUVnd0hjX2pBNWp1dUd0SVBocEJ6M2Uwa2haVkFjc2t6RUo4UGdTX3E5UFI2Tkk3Rk4tdnFoSlhNX1U5blMx0gF0QVVfeXFMUHZsc1pKd3FxZlRGZ3VaQjJnR0dsU1UwT0M4MDRBcWR3bTBJQnpzdXhNZ0prRTQ0NEdzUXNFTWJRZDdtOVliMldrOWRQMHFzMUxObEdJU3VQcklTTzZZeEZxejh5T2FnbHctY3liMmFRU2tVaDY?oc=5",
-    "title": "Polymarket vs. Kalshi: Which Prediction Market Should You Use in 2026?",
-    "source": "FOX Sports",
-    "summary": "The two prediction market heavyweights are locked in a feature-and-UX arms race heading into 2026, with Polymarket's offshore model offering juicier odds while Kalshi's regulatory compliance limits upside but kills tail risk. If you're playing for size without losing sleep over regulatory crackdown, Polymarket; if you want to sleep at night, Kalshi.",
-    "pub_iso": "2026-12-23T01:08:00+00:00",
-    "pub_display": "Dec 23"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1pSNVVVLUxKUG84enpyTXRxU3RONldDdVgxV3FEOUdGZHRtX3NvMDlWZVNoZGNYSXBzc0R3SzMxd3MzVGlheEVfMXlURF9RZnJuSUY3cTZBZEVyelpQUU83YlgxMlpyaUpHY2IwVVpjWnYzV29WUzVmMXlmWExtS1pHeXc2cl93bWc?oc=5",
     "title": "How Kalshi and Polymarket are losing the fight over whether they\u2019re \u2018trading\u2019 or \u2018gambling\u2019",
     "source": "CNN",
@@ -398,5 +382,21 @@
     "summary": "I can't write this without reading the actual article. The headline alone doesn't tell me what's actually happening with CT politics, prediction markets, greyfields, or DDS, so I can't responsibly claim what \"the core news\" is or what bettors should do.\n\nGive me the article text and I'll nail the two sentences.",
     "pub_iso": "2026-12-24T22:30:00+00:00",
     "pub_display": "Dec 24"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGJYQXRJNjdDR0VpXzBTZTFGZ1NUUGVvc1FEbWFJY3VseTZ5OVlWdEp6WnJSSlhOTFRsV0pOYURfa1YxNzB3eEF6NHRkZ25Kc1YzMmhoeDNqVDVoOWhyazdibF9LMzJmZU5JZTlLQjN2MDQxdTlHRXpBYzNOWnVHQWo4UHpPSWpKaTJHdE1fTmF3LVMtU1hzb0ZiSlBCVnpDenBKZGdGN3BWMmp1WVdwX1dsUmNQQUJqaEc5SklpY3BNRVN3cVJiaQ?oc=5",
+    "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+    "source": "NPR",
+    "summary": "Someone apparently knew about Cuban strikes before the market did and cleaned up on Polymarket, which is exactly the kind of thing that makes prediction markets look sketchy to regulators. If you're trading on these platforms, assume every big move has someone on the inside who knew it was coming.",
+    "pub_iso": "2026-12-29T10:00:00+00:00",
+    "pub_display": "Dec 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzl5ajBrZDE1TDBfNmVMYnJOc2FoMWtWM20yOGVQdC1yM1hsVGlWclpMZGJrbmtKZTlsNHg1RnNZdW56bGJqVXpSSmFnMDFINTNEMmFvNGxkb0RhSHBxcHVmdDRoYmN2ZG0wTVFKUlhHQktzaWhzYXJ1eHotRHJjNHJveXZoR014NG1QSFVTZHRrRnNn?oc=5",
+    "title": "Report: Kalshi in talks to make France key European market",
+    "source": "InterGame Online",
+    "summary": "Kalshi is trying to become the dominant prediction market in France, which would be a massive regulatory win if they pull it off (most of Europe has treated prediction markets like financial nuclear waste). If they nail France, the arbitrage plays between Kalshi and UK-based competitors get uglier fast, so now's the time to lock in odds on whether they actually launch there before 2025.",
+    "pub_iso": "2026-12-29T07:49:28+00:00",
+    "pub_display": "Dec 29"
   }
 ]
