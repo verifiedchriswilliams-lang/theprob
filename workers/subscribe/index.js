@@ -1,5 +1,7 @@
+import { WELCOME_SUBJECT, WELCOME_HTML } from './welcome.js';
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method === 'OPTIONS') {
       return corsResponse(null, 204);
     }
@@ -20,6 +22,15 @@ export default {
       return corsResponse({ error: 'Invalid email address' }, 400);
     }
 
+    // Someone already subscribed gets no second welcome email
+    const existing = await fetch(
+      `https://api.resend.com/audiences/${env.RESEND_AUDIENCE_ID}/contacts/${encodeURIComponent(email)}`,
+      { headers: { 'Authorization': `Bearer ${env.RESEND_API_KEY}` } }
+    );
+    if (existing.ok && !(await existing.json()).unsubscribed) {
+      return corsResponse({ success: true }, 200);
+    }
+
     const res = await fetch(
       `https://api.resend.com/audiences/${env.RESEND_AUDIENCE_ID}/contacts`,
       {
@@ -38,9 +49,30 @@ export default {
       return corsResponse({ error: 'Signup failed. Please try again.' }, 502);
     }
 
+    // Sent in the background: a failed welcome email must not fail the signup
+    ctx.waitUntil(sendWelcome(email, env));
     return corsResponse({ success: true }, 200);
   },
 };
+
+async function sendWelcome(email, env) {
+  const res = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${env.RESEND_API_KEY}`,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({
+      from: 'Chris @ The Prob <newsletter@theprob.ai>',
+      to: [email],
+      reply_to: 'chris@theprob.ai',
+      subject: WELCOME_SUBJECT,
+      html: WELCOME_HTML,
+      headers: { 'List-Unsubscribe': '<mailto:newsletter@theprob.ai?subject=Unsubscribe>' },
+    }),
+  });
+  if (!res.ok) console.error(`Welcome email error ${res.status}: ${await res.text()}`);
+}
 
 function corsResponse(body, status) {
   const headers = {
