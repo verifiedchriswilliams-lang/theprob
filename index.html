@@ -1313,7 +1313,7 @@
       function fmtBal(n) { return '$' + n.toLocaleString('en-US', {minimumFractionDigits:2,maximumFractionDigits:2}); }
       function fmtYtd(n) { return (n >= 0 ? '+' : '') + n.toFixed(1) + '%'; }
       fetch(MARKETS_URL).then(function(r){ return r.json(); }).then(function(d) {
-        var ps = d.portfolio_summary || {};
+        var ps = (d.portfolio && d.portfolio.variants) || {};
         [['a','idx-exp3a'],['b','idx-exp3b'],['c','idx-exp3c']].forEach(function(pair) {
           var key = 'exp3_' + pair[0];
           var pfx = pair[1];
