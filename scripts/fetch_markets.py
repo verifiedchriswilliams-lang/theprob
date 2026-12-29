@@ -2996,63 +2996,52 @@ def save_portfolio(portfolio: dict) -> None:
     with open(PORTFOLIO_FILE, "w") as f:
         json.dump(portfolio, f, indent=2)
 
+def official_outcome(trade: dict) -> bool | None:
+    """True if YES won, False if NO won, None until the exchange has settled the market."""
+    mid = trade.get("market_id", "")
+    try:
+        if trade.get("source") == "Kalshi":
+            for path in ("markets/", "historical/markets/"):
+                r = requests.get("https://api.elections.kalshi.com/trade-api/v2/" + path + mid, timeout=20)
+                if r.ok:
+                    return {"yes": True, "no": False}.get(r.json().get("market", {}).get("result"))
+            return None
+        r = requests.get("https://gamma-api.polymarket.com/markets",
+                         params={"slug": mid, "closed": "true"}, timeout=20)
+        r.raise_for_status()
+        rows = r.json()
+        if not rows:
+            return None
+        first = float(json.loads(rows[0].get("outcomePrices") or "[]")[0])
+        return {1.0: True, 0.0: False}.get(first)
+    except Exception as e:
+        print(f"  [WARN] No official result for {mid[:40]}: {e}")
+        return None
+
+
+def traded_ids(key: str) -> set:
+    """Markets a variant has already bought, so it never buys one twice."""
+    variant = load_portfolio().get("variants", {}).get(key, {})
+    return {t["market_id"] for t in variant.get("trades", [])}
+
+
 def update_portfolio_variant(variant: dict, trade_market: dict | None, trade_direction: str,
                               market_lookup: dict, today_str: str, label: str) -> dict:
     """
     Update a single portfolio variant dict in-place.
-    1. Close any open trades that have resolved (prob >= 95 or <= 5).
-    2. Open a new $100 trade if direction is not NO_PLAY.
+    1. Close open trades whose market has an official result. Nothing else closes a trade.
+    2. Open a new $100 trade if direction is not NO_PLAY and the market is new to this variant.
     Returns updated variant dict.
     """
-    # ── 1. Check open trades for resolution ──────────────────────────────────
+    # ── 1. Check open trades for an official result ──────────────────────────
     for trade in variant["trades"]:
         if trade["status"] != "open":
             continue
-        mid          = trade.get("market_id", "")
-        current_prob = market_lookup.get(mid)
-
-        # Market dropped off the feed -- check if end_date has passed
-        if current_prob is None:
-            end_raw = trade.get("end_date_raw", "")
-            if end_raw:
-                try:
-                    end_dt = datetime.fromisoformat(str(end_raw).replace("Z", "+00:00"))
-                    if end_dt < datetime.now(timezone.utc):
-                        # Market resolved but we missed the outcome.
-                        # Close at neutral ($0 PnL) to clear the position honestly.
-                        trade["status"]    = "closed"
-                        trade["exit_prob"] = None
-                        trade["exit_date"] = today_str
-                        trade["pnl"]       = 0.0
-                        variant["current_balance"] = round(variant["current_balance"], 2)
-                        print(f"  [{label}] EXPIRED (missed outcome) '{trade['question'][:40]}' $0.00")
-                except Exception:
-                    pass
-            continue
-
-        resolved = False
-        win      = False
-        if current_prob >= 95:
-            resolved = True
-            win = (trade["direction"] == "YES")
-        elif current_prob <= 5:
-            resolved = True
-            win = (trade["direction"] == "NO")
-        else:
-            # Force-close on expiry: if end_date_raw has passed, settle at current prob
-            end_raw = trade.get("end_date_raw", "")
-            if end_raw:
-                try:
-                    end_dt = datetime.fromisoformat(str(end_raw).replace("Z", "+00:00"))
-                    if end_dt < datetime.now(timezone.utc):
-                        resolved = True
-                        # Majority-probability determines outcome
-                        if trade["direction"] == "YES":
-                            win = current_prob >= 50
-                        else:
-                            win = current_prob < 50
-                except Exception:
-                    pass
+        yes_won  = official_outcome(trade)
+        resolved = yes_won is not None
+        if resolved:
+            win          = (trade["direction"] == "YES") == yes_won
+            current_prob = 100 if yes_won else 0
 
         if resolved:
             ep  = trade["entry_prob"] / 100.0
@@ -3079,11 +3068,8 @@ def update_portfolio_variant(variant: dict, trade_market: dict | None, trade_dir
     # ── 2. Open new trade ─────────────────────────────────────────────────────
     if trade_market and trade_direction != "NO_PLAY":
         trade_id     = trade_market.get("slug") or trade_market.get("url", "")
-        already_open = any(
-            t["market_id"] == trade_id and t["status"] == "open"
-            for t in variant["trades"]
-        )
-        if not already_open:
+        already_traded = any(t["market_id"] == trade_id for t in variant["trades"])
+        if not already_traded:
             trade = {
                 "trade_id":         str(uuid.uuid4())[:8],
                 "market_id":        trade_id,
@@ -3566,7 +3552,7 @@ def main():
 
     # ── Pick trades for Experiment 3 variants (exp3_a, exp3_b, exp3_c) ───────
     # exp3_a: same as Model A (follow consensus 65/35)
-    trade_market_exp3_a = pick_trade(all_markets, exclude_slugs=excl)
+    trade_market_exp3_a = pick_trade(all_markets, exclude_slugs=excl | traded_ids("exp3_a"))
     if trade_market_exp3_a:
         tp = trade_market_exp3_a.get("prob", 50)
         trade_direction_exp3_a = "YES" if tp >= 65 else "NO"
@@ -3576,7 +3562,7 @@ def main():
         print("  [exp3_a] NO_PLAY — no qualifying market today")
 
     # exp3_b: fade consensus (YES when prob <= 35%, NO when prob >= 65%)
-    trade_market_exp3_b = pick_trade_exp3_b(all_markets, exclude_slugs=excl)
+    trade_market_exp3_b = pick_trade_exp3_b(all_markets, exclude_slugs=excl | traded_ids("exp3_b"))
     if trade_market_exp3_b:
         tp = trade_market_exp3_b.get("prob", 50)
         trade_direction_exp3_b = "YES" if tp <= 35 else "NO"
@@ -3586,7 +3572,7 @@ def main():
         print("  [exp3_b] NO_PLAY — no qualifying fade market today")
 
     # exp3_c: follow consensus only on high-volume markets (volume > 50K)
-    trade_market_exp3_c = pick_trade_exp3_c(all_markets, exclude_slugs=excl)
+    trade_market_exp3_c = pick_trade_exp3_c(all_markets, exclude_slugs=excl | traded_ids("exp3_c"))
     if trade_market_exp3_c:
         tp = trade_market_exp3_c.get("prob", 50)
         trade_direction_exp3_c = "YES" if tp >= 65 else "NO"

@@ -215,6 +215,11 @@
   <h1 class="page-title">Experiment 3 is live.</h1>
   <p class="page-subtitle">3 models. $1,000 each. Running head-to-head for the month of December. The goal: find a prediction market system that yields reliable returns. Scores update daily.</p>
 
+  <div id="exp3-correction" style="border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:8px;background:var(--surface);padding:18px 20px;margin-top:24px;font-size:14px;line-height:1.7;">
+    <strong>Correction, December 29: our scoring was wrong. Scores below are provisional.</strong><br>
+    Trades whose markets left our data feed were booked at $0, which hid losses, and trades were closed as wins or losses before the exchange had settled them. We rescored every Experiment 3 trade on official Polymarket and Kalshi results. At the time of the fix, A went from $1,636.52 (25-0) to $1,409.20 (24-2), B from $915.79 (1-13) to $1,768.17 (2-13), and C from $1,527.86 (23-0) to $1,175.84 (36-6). Trades now close only on official results, and each model buys a market once. B's earlier repeat buys stay in its ledger.
+  </div>
+
   <!-- EXP 3 LIVE SCOREBOARD -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;" class="experiment-grid" id="exp3-scoreboard">
     <div style="background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:8px;padding:24px;">
@@ -338,12 +343,12 @@
     <div class="how-card">
       <div class="how-num">02</div>
       <div class="how-title">No retroactive edits. Ever.</div>
-      <div class="how-body">Every trade is logged at the moment it's picked, before the outcome is known. The system runs on autopilot via GitHub Actions. We don't touch the ledger manually. Win or lose, it stays in the record.</div>
+      <div class="how-body">Every trade is logged at the moment it's picked, before the outcome is known. The system runs on autopilot via GitHub Actions. We don't edit picks. Win or lose, they stay in the record. On December 29 we rescored Experiment 3 after finding a scoring bug, and said so at the top of this page.</div>
     </div>
     <div class="how-card">
       <div class="how-num">03</div>
       <div class="how-title">P&amp;L closes when the market resolves.</div>
-      <div class="how-body">When a market resolves YES or NO, the trade closes automatically. Wins scale with the odds. A bold call at 70% pays less than a contrarian call at 30%. Losses are capped at $100. The goal: find systematic edge, not luck.</div>
+      <div class="how-body">When the exchange officially settles a market YES or NO, the trade closes automatically. Wins scale with the odds. A bold call at 70% pays less than a contrarian call at 30%. Losses are capped at $100. The goal: find systematic edge, not luck.</div>
     </div>
   </div>
 </div>

@@ -15575,12 +15575,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1636.52,
-      "total_pnl": 636.52,
-      "ytd_return_pct": 63.7,
-      "win_count": 25,
-      "loss_count": 0,
-      "open_count": 6,
+      "current_balance": 1409.2,
+      "total_pnl": 409.2,
+      "ytd_return_pct": 40.9,
+      "win_count": 24,
+      "loss_count": 2,
+      "open_count": 18,
       "last_updated": "2026-12-29",
       "trades": [
         {
@@ -15597,9 +15597,9 @@
           "end_date_raw": "2026-12-04T02:00:00Z",
           "end_date": "Dec 4",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-04",
-          "pnl": 0.0
+          "pnl": 12.99
         },
         {
           "trade_id": "776d4b32",
@@ -15615,9 +15615,9 @@
           "end_date_raw": "2026-12-05T03:30:00Z",
           "end_date": "Dec 5",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-05",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "0dbda34d",
@@ -15633,9 +15633,9 @@
           "end_date_raw": "2026-12-06T03:00:00Z",
           "end_date": "Dec 6",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-06",
-          "pnl": 0.0
+          "pnl": 9.29
         },
         {
           "trade_id": "ef98c5f2",
@@ -15651,7 +15651,7 @@
           "end_date_raw": "2026-12-13T04:59:00Z",
           "end_date": "Dec 13",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-12",
           "pnl": 20.48
         },
@@ -15669,9 +15669,9 @@
           "end_date_raw": "2026-12-07T02:30:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-07",
-          "pnl": 0.0
+          "pnl": 34.23
         },
         {
           "trade_id": "6786f314",
@@ -15687,7 +15687,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
           "pnl": 14.29
         },
@@ -15705,7 +15705,7 @@
           "end_date_raw": "2026-12-07T20:29:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": 88.5,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
           "pnl": 37.93
         },
@@ -15723,7 +15723,7 @@
           "end_date_raw": "2026-12-15T20:29:00Z",
           "end_date": "Dec 15",
           "status": "closed",
-          "exit_prob": 96.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
           "pnl": 49.25
         },
@@ -15741,9 +15741,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 6.95
         },
         {
           "trade_id": "5fb51bc5",
@@ -15759,9 +15759,9 @@
           "end_date_raw": "2026-12-12T04:59:00Z",
           "end_date": "Dec 12",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-12",
-          "pnl": 0.0
+          "pnl": 14.94
         },
         {
           "trade_id": "c29be0d7",
@@ -15777,9 +15777,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 9.05
         },
         {
           "trade_id": "c301fd97",
@@ -15795,9 +15795,9 @@
           "end_date_raw": "2026-12-14T03:00:00Z",
           "end_date": "Dec 14",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-14",
-          "pnl": 0.0
+          "pnl": 41.84
         },
         {
           "trade_id": "4d70545c",
@@ -15813,7 +15813,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-15",
           "pnl": 43.68
         },
@@ -15831,7 +15831,7 @@
           "end_date_raw": "2026-12-23T04:59:00Z",
           "end_date": "Dec 23",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-20",
           "pnl": 52.67
         },
@@ -15849,7 +15849,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 99.6,
+          "exit_prob": 100,
           "exit_date": "2026-12-15",
           "pnl": 8.11
         },
@@ -15867,9 +15867,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 19.05
         },
         {
           "trade_id": "1b21de17",
@@ -15885,7 +15885,7 @@
           "end_date_raw": "2026-12-19T04:59:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
           "pnl": 16.96
         },
@@ -15903,7 +15903,7 @@
           "end_date_raw": "2026-12-17T00:00:00Z",
           "end_date": "Dec 17",
           "status": "closed",
-          "exit_prob": 0.0,
+          "exit_prob": 0,
           "exit_date": "2026-12-17",
           "pnl": 45.99
         },
@@ -15921,9 +15921,9 @@
           "end_date_raw": "2026-12-19T02:30:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-19",
-          "pnl": 0.0
+          "pnl": 27.39
         },
         {
           "trade_id": "d97ce68b",
@@ -15939,7 +15939,7 @@
           "end_date_raw": "2026-12-19T04:59:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": 100.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
           "pnl": 36.05
         },
@@ -15957,7 +15957,7 @@
           "end_date_raw": "2026-12-26T04:59:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-24",
           "pnl": 32.45
         },
@@ -15975,9 +15975,9 @@
           "end_date_raw": "2026-12-20T00:00:00Z",
           "end_date": "Dec 20",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-20",
-          "pnl": 0.0
+          "pnl": 16.96
         },
         {
           "trade_id": "802a6507",
@@ -15992,10 +15992,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.4,
-          "exit_date": "2026-12-21",
-          "pnl": 16.55
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "5e381976",
@@ -16010,10 +16010,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 4.5,
-          "exit_date": "2026-12-20",
-          "pnl": 14.94
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "0efc5d2d",
@@ -16028,10 +16028,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 3.6,
-          "exit_date": "2026-12-21",
-          "pnl": 53.37
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "41e4f32a",
@@ -16046,10 +16046,10 @@
           "entry_date": "2026-12-19",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 4.1,
-          "exit_date": "2026-12-25",
-          "pnl": 31.23
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "bc6b43a7",
@@ -16100,10 +16100,10 @@
           "entry_date": "2026-12-21",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.6,
-          "exit_date": "2026-12-28",
-          "pnl": 19.76
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "def19497",
@@ -16118,10 +16118,10 @@
           "entry_date": "2026-12-21",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.1,
-          "exit_date": "2026-12-28",
-          "pnl": 48.15
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "ca6589a1",
@@ -16137,9 +16137,9 @@
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
           "status": "closed",
-          "exit_prob": 95.8,
+          "exit_prob": 0,
           "exit_date": "2026-12-22",
-          "pnl": 7.53
+          "pnl": -100.0
         },
         {
           "trade_id": "37c7c40d",
@@ -16155,9 +16155,9 @@
           "end_date_raw": "2026-12-25T02:30:00Z",
           "end_date": "Dec 25",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-25",
-          "pnl": 0.0
+          "pnl": 22.7
         },
         {
           "trade_id": "8c6a4a88",
@@ -16172,10 +16172,10 @@
           "entry_date": "2026-12-23",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 0.6,
-          "exit_date": "2026-12-28",
-          "pnl": 17.1
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "2fd6bf28",
@@ -16191,7 +16191,7 @@
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
           "status": "closed",
-          "exit_prob": 100.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-24",
           "pnl": 24.22
         },
@@ -16209,9 +16209,9 @@
           "end_date_raw": "2026-12-26T03:30:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-26",
-          "pnl": 0.0
+          "pnl": 11.73
         },
         {
           "trade_id": "62872c67",
@@ -16226,10 +16226,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 5.0,
-          "exit_date": "2026-12-24",
-          "pnl": 6.04
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "c0149427",
@@ -16262,10 +16262,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 3.8,
-          "exit_date": "2026-12-28",
-          "pnl": 19.9
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "f9fa7bbb",
@@ -16316,10 +16316,10 @@
           "entry_date": "2026-12-28",
           "end_date_raw": "2027-01-09T04:59:00Z",
           "end_date": "Jan 9",
-          "status": "closed",
-          "exit_prob": 96.4,
-          "exit_date": "2026-12-29",
-          "pnl": 6.16
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "162c7393",
@@ -16334,10 +16334,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 97.7,
-          "exit_date": "2026-12-29",
-          "pnl": 5.6
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "eb9cad1c",
@@ -16352,10 +16352,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 98.7,
-          "exit_date": "2026-12-29",
-          "pnl": 8.11
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "2e8241b2",
@@ -16385,12 +16385,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 915.79,
-      "total_pnl": -84.21,
-      "ytd_return_pct": -8.4,
-      "win_count": 1,
+      "current_balance": 1768.17,
+      "total_pnl": 768.17,
+      "ytd_return_pct": 76.8,
+      "win_count": 2,
       "loss_count": 13,
-      "open_count": 1,
+      "open_count": 7,
       "last_updated": "2026-12-29",
       "trades": [
         {
@@ -16407,7 +16407,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
           "pnl": -100.0
         },
@@ -16425,9 +16425,9 @@
           "end_date_raw": "2026-12-05T03:30:00Z",
           "end_date": "Dec 5",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-05",
-          "pnl": 0.0
+          "pnl": 852.38
         },
         {
           "trade_id": "b05d6e9d",
@@ -16443,9 +16443,9 @@
           "end_date_raw": "2026-12-07T02:30:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-07",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "ce7fe166",
@@ -16461,9 +16461,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "733747b9",
@@ -16479,9 +16479,9 @@
           "end_date_raw": "2026-12-11T00:00:00Z",
           "end_date": "Dec 11",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-11",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "a2b09ee7",
@@ -16497,7 +16497,7 @@
           "end_date_raw": "2026-12-13T04:59:00Z",
           "end_date": "Dec 13",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-12",
           "pnl": -100.0
         },
@@ -16515,9 +16515,9 @@
           "end_date_raw": "2026-12-14T03:00:00Z",
           "end_date": "Dec 14",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-14",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "5215dfdf",
@@ -16533,7 +16533,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 96.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
           "pnl": -100.0
         },
@@ -16551,7 +16551,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-15",
           "pnl": -100.0
         },
@@ -16569,7 +16569,7 @@
           "end_date_raw": "2026-12-26T04:59:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": 95.1,
+          "exit_prob": 100,
           "exit_date": "2026-12-17",
           "pnl": -100.0
         },
@@ -16587,9 +16587,9 @@
           "end_date_raw": "2026-12-19T00:00:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-19",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "4efad653",
@@ -16605,9 +16605,9 @@
           "end_date_raw": "2026-12-19T02:30:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-19",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "36a19749",
@@ -16623,7 +16623,7 @@
           "end_date_raw": "2026-12-19T04:59:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": 100.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
           "pnl": -100.0
         },
@@ -16640,10 +16640,10 @@
           "entry_date": "2026-12-17",
           "end_date_raw": "2026-12-31T17:00:00Z",
           "end_date": "Dec 31",
-          "status": "closed",
-          "exit_prob": 95.2,
-          "exit_date": "2026-12-20",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "978fd469",
@@ -16659,7 +16659,7 @@
           "end_date_raw": "2026-12-26T04:59:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": 95.2,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
           "pnl": -100.0
         },
@@ -16676,10 +16676,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 2.6,
-          "exit_date": "2026-12-22",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "3425f1ab",
@@ -16694,10 +16694,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 5.0,
-          "exit_date": "2026-12-24",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "eed3a83b",
@@ -16713,7 +16713,7 @@
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
           "status": "closed",
-          "exit_prob": 99.8,
+          "exit_prob": 100,
           "exit_date": "2026-12-28",
           "pnl": 1215.79
         },
@@ -16730,10 +16730,10 @@
           "entry_date": "2026-12-25",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 95.5,
-          "exit_date": "2026-12-26",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "7948f1da",
@@ -16748,10 +16748,10 @@
           "entry_date": "2026-12-26",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 3.8,
-          "exit_date": "2026-12-26",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "af42db0f",
@@ -16766,10 +16766,10 @@
           "entry_date": "2026-12-28",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 2.5,
-          "exit_date": "2026-12-28",
-          "pnl": -100.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "2079caee",
@@ -16799,12 +16799,12 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1527.86,
-      "total_pnl": 527.86,
-      "ytd_return_pct": 52.8,
-      "win_count": 23,
-      "loss_count": 0,
-      "open_count": 8,
+      "current_balance": 1175.84,
+      "total_pnl": 175.84,
+      "ytd_return_pct": 17.6,
+      "win_count": 36,
+      "loss_count": 6,
+      "open_count": 18,
       "last_updated": "2026-12-29",
       "trades": [
         {
@@ -16821,9 +16821,9 @@
           "end_date_raw": "2026-12-09T20:00:00Z",
           "end_date": "Dec 9",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-10",
-          "pnl": 0.0
+          "pnl": 29.87
         },
         {
           "trade_id": "6338a0cd",
@@ -16839,9 +16839,9 @@
           "end_date_raw": "2026-12-04T02:00:00Z",
           "end_date": "Dec 4",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-04",
-          "pnl": 0.0
+          "pnl": 12.99
         },
         {
           "trade_id": "5cdd8bb4",
@@ -16857,9 +16857,9 @@
           "end_date_raw": "2026-12-05T03:30:00Z",
           "end_date": "Dec 5",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-05",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "df8493b3",
@@ -16875,9 +16875,9 @@
           "end_date_raw": "2026-12-06T03:00:00Z",
           "end_date": "Dec 6",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-06",
-          "pnl": 0.0
+          "pnl": 9.29
         },
         {
           "trade_id": "2b2f4780",
@@ -16893,7 +16893,7 @@
           "end_date_raw": "2026-12-15T04:59:00Z",
           "end_date": "Dec 15",
           "status": "closed",
-          "exit_prob": 0.0,
+          "exit_prob": 0,
           "exit_date": "2026-12-12",
           "pnl": 18.34
         },
@@ -16911,9 +16911,9 @@
           "end_date_raw": "2026-12-11T09:00:00Z",
           "end_date": "Dec 11",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-11",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "349af933",
@@ -16929,9 +16929,9 @@
           "end_date_raw": "2026-12-07T02:30:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-07",
-          "pnl": 0.0
+          "pnl": 8.11
         },
         {
           "trade_id": "a5e3a276",
@@ -16947,7 +16947,7 @@
           "end_date_raw": "2026-12-13T04:59:00Z",
           "end_date": "Dec 13",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-12",
           "pnl": 27.39
         },
@@ -16965,9 +16965,9 @@
           "end_date_raw": "2026-12-07T20:00:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
-          "pnl": 0.0
+          "pnl": 9.29
         },
         {
           "trade_id": "a0487538",
@@ -16983,9 +16983,9 @@
           "end_date_raw": "2026-12-08T03:00:00Z",
           "end_date": "Dec 8",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
-          "pnl": 0.0
+          "pnl": 27.39
         },
         {
           "trade_id": "8447904b",
@@ -17001,7 +17001,7 @@
           "end_date_raw": "2026-12-07T20:29:00Z",
           "end_date": "Dec 7",
           "status": "closed",
-          "exit_prob": 88.5,
+          "exit_prob": 100,
           "exit_date": "2026-12-08",
           "pnl": 21.95
         },
@@ -17019,9 +17019,9 @@
           "end_date_raw": "2026-12-09T01:00:00Z",
           "end_date": "Dec 9",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-09",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "a26f6029",
@@ -17037,7 +17037,7 @@
           "end_date_raw": "2026-12-13T20:30:00Z",
           "end_date": "Dec 13",
           "status": "closed",
-          "exit_prob": 0.0,
+          "exit_prob": 0,
           "exit_date": "2026-12-14",
           "pnl": 25.79
         },
@@ -17055,9 +17055,9 @@
           "end_date_raw": "2026-12-10T02:00:00Z",
           "end_date": "Dec 10",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-10",
-          "pnl": 0.0
+          "pnl": 5.82
         },
         {
           "trade_id": "c0d127a3",
@@ -17073,9 +17073,9 @@
           "end_date_raw": "2026-12-15T09:00:00Z",
           "end_date": "Dec 15",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-15",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "a2de1197",
@@ -17091,9 +17091,9 @@
           "end_date_raw": "2026-12-12T04:59:00Z",
           "end_date": "Dec 12",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-12",
-          "pnl": 0.0
+          "pnl": 14.94
         },
         {
           "trade_id": "38605b2e",
@@ -17109,9 +17109,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 9.05
         },
         {
           "trade_id": "3ad500c0",
@@ -17127,9 +17127,9 @@
           "end_date_raw": "2026-12-14T03:00:00Z",
           "end_date": "Dec 14",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-14",
-          "pnl": 0.0
+          "pnl": 41.84
         },
         {
           "trade_id": "5bab7881",
@@ -17145,9 +17145,9 @@
           "end_date_raw": "2026-12-19T15:00:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-19",
-          "pnl": 0.0
+          "pnl": 30.72
         },
         {
           "trade_id": "d1b96c7c",
@@ -17163,7 +17163,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 0.7,
+          "exit_prob": 0,
           "exit_date": "2026-12-15",
           "pnl": 43.68
         },
@@ -17181,9 +17181,9 @@
           "end_date_raw": "2026-12-15T23:00:00Z",
           "end_date": "Dec 15",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 14.29
         },
         {
           "trade_id": "eafb9a06",
@@ -17199,7 +17199,7 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": 99.6,
+          "exit_prob": 100,
           "exit_date": "2026-12-15",
           "pnl": 8.11
         },
@@ -17217,9 +17217,9 @@
           "end_date_raw": "2026-12-16T04:59:00Z",
           "end_date": "Dec 16",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-16",
-          "pnl": 0.0
+          "pnl": 19.05
         },
         {
           "trade_id": "acdb3232",
@@ -17235,7 +17235,7 @@
           "end_date_raw": "2026-12-19T04:59:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
           "pnl": 16.96
         },
@@ -17253,7 +17253,7 @@
           "end_date_raw": "2026-12-23T04:59:00Z",
           "end_date": "Dec 23",
           "status": "closed",
-          "exit_prob": 95.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-20",
           "pnl": 36.99
         },
@@ -17271,7 +17271,7 @@
           "end_date_raw": "2026-12-17T00:00:00Z",
           "end_date": "Dec 17",
           "status": "closed",
-          "exit_prob": 0.0,
+          "exit_prob": 0,
           "exit_date": "2026-12-17",
           "pnl": 45.99
         },
@@ -17289,9 +17289,9 @@
           "end_date_raw": "2026-12-19T02:30:00Z",
           "end_date": "Dec 19",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-19",
-          "pnl": 0.0
+          "pnl": 27.39
         },
         {
           "trade_id": "0774a902",
@@ -17307,9 +17307,9 @@
           "end_date_raw": "2026-12-24T08:15:00Z",
           "end_date": "Dec 24",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-24",
-          "pnl": 0.0
+          "pnl": 36.99
         },
         {
           "trade_id": "f8e34da3",
@@ -17325,9 +17325,9 @@
           "end_date_raw": "2026-12-24T14:30:00Z",
           "end_date": "Dec 24",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-24",
-          "pnl": 0.0
+          "pnl": 9.29
         },
         {
           "trade_id": "96cfc982",
@@ -17343,9 +17343,9 @@
           "end_date_raw": "2026-12-18T08:00:00Z",
           "end_date": "Dec 18",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-18",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "76a5ab3a",
@@ -17361,9 +17361,9 @@
           "end_date_raw": "2026-12-20T00:00:00Z",
           "end_date": "Dec 20",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-20",
-          "pnl": 0.0
+          "pnl": 21.21
         },
         {
           "trade_id": "9682869e",
@@ -17378,10 +17378,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.4,
-          "exit_date": "2026-12-21",
-          "pnl": 16.55
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "405e011e",
@@ -17396,10 +17396,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 4.5,
-          "exit_date": "2026-12-20",
-          "pnl": 14.94
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "20883a80",
@@ -17414,10 +17414,10 @@
           "entry_date": "2026-12-18",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 3.6,
-          "exit_date": "2026-12-21",
-          "pnl": 53.37
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "10a37e2a",
@@ -17432,10 +17432,10 @@
           "entry_date": "2026-12-19",
           "end_date_raw": "2027-01-01T05:00:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 4.1,
-          "exit_date": "2026-12-25",
-          "pnl": 31.23
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "180c035a",
@@ -17451,7 +17451,7 @@
           "end_date_raw": "2026-12-26T17:30:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": 3.0,
+          "exit_prob": 0,
           "exit_date": "2026-12-26",
           "pnl": 15.61
         },
@@ -17469,9 +17469,9 @@
           "end_date_raw": "2026-12-21T20:30:00Z",
           "end_date": "Dec 21",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-21",
-          "pnl": 0.0
+          "pnl": 27.39
         },
         {
           "trade_id": "ad9fc3ea",
@@ -17523,9 +17523,9 @@
           "end_date_raw": "2026-12-28T11:35:00Z",
           "end_date": "Dec 28",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-28",
-          "pnl": 0.0
+          "pnl": 37.93
         },
         {
           "trade_id": "92bb9dbb",
@@ -17541,9 +17541,9 @@
           "end_date_raw": "2026-12-22T01:30:00Z",
           "end_date": "Dec 22",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-22",
-          "pnl": 0.0
+          "pnl": 6.38
         },
         {
           "trade_id": "75a78638",
@@ -17559,9 +17559,9 @@
           "end_date_raw": "2026-12-28T20:45:00Z",
           "end_date": "Dec 28",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-29",
-          "pnl": 0.0
+          "pnl": 11.11
         },
         {
           "trade_id": "d8e6eb8c",
@@ -17577,9 +17577,9 @@
           "end_date_raw": "2026-12-29T10:00:00Z",
           "end_date": "Dec 29",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 100,
           "exit_date": "2026-12-29",
-          "pnl": 0.0
+          "pnl": -100.0
         },
         {
           "trade_id": "7a85544e",
@@ -17594,10 +17594,10 @@
           "entry_date": "2026-12-22",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.1,
-          "exit_date": "2026-12-28",
-          "pnl": 15.61
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "85cb7815",
@@ -17612,10 +17612,10 @@
           "entry_date": "2026-12-22",
           "end_date_raw": "2026-12-29T20:45:00Z",
           "end_date": "Dec 29",
-          "status": "closed",
-          "exit_prob": 2.1,
-          "exit_date": "2026-12-29",
-          "pnl": 11.23
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "c11a97bc",
@@ -17631,9 +17631,9 @@
           "end_date_raw": "2026-12-25T02:30:00Z",
           "end_date": "Dec 25",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-25",
-          "pnl": 0.0
+          "pnl": 22.7
         },
         {
           "trade_id": "5cbd5008",
@@ -17648,10 +17648,10 @@
           "entry_date": "2026-12-23",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 0.6,
-          "exit_date": "2026-12-28",
-          "pnl": 17.1
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "dde52e73",
@@ -17667,7 +17667,7 @@
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
           "status": "closed",
-          "exit_prob": 100.0,
+          "exit_prob": 100,
           "exit_date": "2026-12-24",
           "pnl": 24.22
         },
@@ -17685,9 +17685,9 @@
           "end_date_raw": "2026-12-26T03:30:00Z",
           "end_date": "Dec 26",
           "status": "closed",
-          "exit_prob": null,
+          "exit_prob": 0,
           "exit_date": "2026-12-26",
-          "pnl": 0.0
+          "pnl": 11.73
         },
         {
           "trade_id": "90a7b728",
@@ -17702,10 +17702,10 @@
           "entry_date": "2026-12-24",
           "end_date_raw": "2026-12-30T10:00:00Z",
           "end_date": "Dec 30",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 100,
+          "exit_date": "2026-12-29",
+          "pnl": 8.11
         },
         {
           "trade_id": "c3d0ac11",
@@ -17739,7 +17739,7 @@
           "end_date_raw": "2026-12-25T00:00:00Z",
           "end_date": "Dec 25",
           "status": "closed",
-          "exit_prob": 0.1,
+          "exit_prob": 0,
           "exit_date": "2026-12-25",
           "pnl": 37.93
         },
@@ -17756,10 +17756,10 @@
           "entry_date": "2026-12-25",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 1.6,
-          "exit_date": "2026-12-28",
-          "pnl": 25.0
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "e9800b34",
@@ -17828,10 +17828,10 @@
           "entry_date": "2026-12-28",
           "end_date_raw": "2027-01-09T04:59:00Z",
           "end_date": "Jan 9",
-          "status": "closed",
-          "exit_prob": 96.4,
-          "exit_date": "2026-12-29",
-          "pnl": 6.16
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "8440b998",
@@ -17846,10 +17846,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 97.7,
-          "exit_date": "2026-12-29",
-          "pnl": 5.6
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "dd0aeed1",
@@ -17864,10 +17864,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "closed",
-          "exit_prob": 98.7,
-          "exit_date": "2026-12-29",
-          "pnl": 8.11
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         },
         {
           "trade_id": "e44a83cc",
