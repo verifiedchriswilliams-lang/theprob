@@ -311,23 +311,13 @@ def generate_subtitle(hero: dict, movers: list, daily_take: dict) -> str:
     return subtitle
 
 
-def generate_subject(hero: dict, daily_take: dict, movers: list = None, articles: list = None) -> str:
+def generate_subject(hero: dict) -> str:
+    """Subject for the lead story. Only the lead's data goes in, so it cannot drift."""
     q      = hero.get("question", "")
     prob   = hero.get("prob", 50)
     change = hero.get("change_pts", 0)
-    take_headline = daily_take.get("headline", "") if daily_take else ""
+    lead_take = hero.get("hero_take", "")
     chg_str = f"{'+' if change > 0 else ''}{change} pts"
-
-    mover_lines = ""
-    if movers:
-        for m in movers[:3]:
-            mc = m.get("change_pts", 0)
-            mover_lines += f"  - {m.get('question','')} — {m.get('prob',50)}%, {'+' if mc>0 else ''}{mc} pts\n"
-
-    news_lines = ""
-    if articles:
-        for a in articles[:3]:
-            news_lines += f"  - {a.get('title','')}\n"
 
     recent = [r["subject"] for r in qg.read_log()[-10:]]
     recent_subjects = "\n".join(recent)
@@ -336,15 +326,13 @@ def generate_subject(hero: dict, daily_take: dict, movers: list = None, articles
 
 The Prob sells intelligence, not headlines. Readers open because they think there's something that might help them make a better trading decision, spot a mispriced market, or avoid a losing position.
 
-TODAY'S DATA:
-- Hero market: {q}
+TODAY'S LEAD STORY (the first thing in the email):
+- Market: {q}
 - Probability: {prob}%
 - 24h change: {chg_str}
-- Editorial take: {take_headline or '(none)'}
-- Other movers:
-{mover_lines or '  (none)'}
-- Top news:
-{news_lines or '  (none)'}
+- Our take: {lead_take or '(none)'}
+
+Every subject line MUST be about this lead story and no other.
 
 RECENT SUBJECT LINES (avoid repeating these constructions):
 {recent_subjects or '  (none)'}
@@ -397,7 +385,9 @@ ANGLE: [which angle you chose]"""
         short_q = re.sub(r"\s+", " ", q).strip().rstrip("?")
         if len(short_q) > 48:
             short_q = short_q[:47].rstrip() + "…"
-        return f"{short_q}: odds moved {abs(change)} pts today" if short_q else "Today's biggest move in prediction markets"
+        if not short_q:
+            return "Today's biggest move in prediction markets"
+        return f"{short_q}: odds moved {abs(change)} pts today" if change else f"{short_q}: now {prob}%"
 
     def clean_subject(s: str) -> str:
         """Strip markdown formatting characters from a subject line."""
@@ -426,26 +416,32 @@ ANGLE: [which angle you chose]"""
 
     if not candidates:
         return topic_fallback()
-    context = f"Lead market: {q} at {prob}%, {chg_str}.\nOther movers:\n{mover_lines}\nNews:\n{news_lines}"
-    scores = qg.judge("subject line", candidates, context)
+    context = f"Lead market: {q} at {prob}%, {chg_str}.\nOur take: {lead_take or '(none)'}"
+    scores = qg.judge("subject line", candidates, context, require_lead=True)
     if not scores:
         return candidates[0]
-    if all(sc["accuracy"] < 7 for sc in scores):
-        print("  [WARN] No subject passed the accuracy floor, asking for claim-free rewrites")
+
+    def eligible(sc: dict) -> bool:
+        return sc["on_lead"] and sc["accuracy"] >= 7
+
+    if not any(eligible(sc) for sc in scores):
+        print("  [WARN] No subject was both accurate and about the lead, asking for rewrites")
         response = claude(
-            f"{context}\n\nThese subject lines claimed more than the data shows:\n"
+            f"{context}\n\nThese subject lines were off the lead story or claimed more than the data shows:\n"
             + "\n".join(candidates)
-            + "\n\nWrite 3 replacements, 35-65 characters, still lively, using only the facts above. "
-            "No claims that a price is wrong, cheap or too low. Reply with a numbered list only.",
+            + "\n\nWrite 3 replacements about the lead market only, 35-65 characters, still lively, using "
+            "only the facts above. No claims that a price is wrong, cheap or too low. No em dashes. "
+            "Reply with a numbered list only.",
             max_tokens=300)
         retry = [clean_subject(m.group(1)) for m in re.finditer(r"^\d\.\s*(.+)$", response, re.M)]
         retry = [c for c in retry if valid_subject(c) and not qg.lint_subject(c, recent)]
-        retry_scores = qg.judge("subject line", retry, context)
+        retry_scores = qg.judge("subject line", retry, context, require_lead=True)
         candidates, scores = candidates + retry[:len(retry_scores)], scores + retry_scores
     SUBJECT_OPTIONS[:] = [{"text": c, **sc} for c, sc in zip(candidates, scores)]
-    if all(sc["accuracy"] < 7 for sc in scores):
+    ok = [i for i, sc in enumerate(scores) if eligible(sc)]
+    if not ok:
         return topic_fallback()
-    return candidates[qg.best_index(scores)]
+    return candidates[ok[qg.best_index([scores[i] for i in ok])]]
 
 # ── GLOBAL STYLES (injected into <head>) ─────────────────────────────────────
 
@@ -1357,13 +1353,12 @@ def main():
     print(f"  News:    {len(news.get('articles', []))}")
 
     print("\nGenerating subject line and subtitle...")
-    filtered_movers = [m for m in markets.get("movers", []) if abs(m.get("change_pts", 0)) >= 5][:5]
     subject_override = os.environ.get("SUBJECT_OVERRIDE", "").strip()
     if subject_override:
         subject = subject_override
         print(f"  Subject:  {subject} (OVERRIDE)")
     else:
-        subject = generate_subject(hero, daily_take, movers=filtered_movers, articles=news.get("articles", [])[:3])
+        subject = generate_subject(hero)
         print(f"  Subject:  {subject}")
     subtitle = generate_subtitle(hero, markets.get("movers", []), daily_take)
     print(f"  Subtitle: {subtitle}")

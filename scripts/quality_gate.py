@@ -59,7 +59,7 @@ def read_votes() -> list:
         return []
 
 
-def judge(kind: str, candidates: list, context: str) -> list:
+def judge(kind: str, candidates: list, context: str, require_lead: bool = False) -> list:
     """Return one {scores..., total} dict per candidate, or [] if the judge is unavailable."""
     key = os.environ.get("ANTHROPIC_API_KEY", "")
     if not key or not candidates:
@@ -74,6 +74,9 @@ def judge(kind: str, candidates: list, context: str) -> list:
         + '\n\nReply with only a JSON array: [{"i":0,"curiosity":0,"entertainment":0,'
         '"accuracy":0,"talked_about":0}, ...]'
     )
+    if require_lead:
+        prompt += ('\nAlso give each object "on_lead": true only if the option is clearly about '
+                   'the lead market in the context, false if it is about any other story.')
     try:
         r = requests.post(
             "https://api.anthropic.com/v1/messages",
@@ -88,6 +91,9 @@ def judge(kind: str, candidates: list, context: str) -> list:
         rows = json.loads(re.search(r"\[.*\]", text, re.S).group(0))
         by_i = {int(x["i"]): {k: float(x[k]) for k in CRITERIA} for x in rows}
         out = [by_i[i] for i in range(len(candidates))]
+        if require_lead:
+            for i, s in enumerate(out):
+                s["on_lead"] = next(x for x in rows if int(x["i"]) == i).get("on_lead") is True
         for s in out:
             s["total"] = round(sum(s[k] for k in CRITERIA) / len(CRITERIA), 2)
         return out
