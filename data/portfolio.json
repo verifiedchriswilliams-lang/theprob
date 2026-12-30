@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 40.9,
       "win_count": 24,
       "loss_count": 2,
-      "open_count": 20,
+      "open_count": 21,
       "last_updated": "2026-12-30",
       "trades": [
         {
@@ -16410,6 +16410,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "da885970",
+          "market_id": "next-russia-ukraine-senior-diplomatic-meeting-by-december-31-2026",
+          "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+          "url": "https://polymarket.com/event/next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 10.2,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16426,7 +16444,7 @@
       "ytd_return_pct": 76.8,
       "win_count": 2,
       "loss_count": 13,
-      "open_count": 9,
+      "open_count": 10,
       "last_updated": "2026-12-30",
       "trades": [
         {
@@ -16860,6 +16878,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "76f4b27a",
+          "market_id": "houthis-capture-taiz-city-by-december-31",
+          "question": "Houthis capture Taiz city by December 31?",
+          "url": "https://polymarket.com/event/houthis-capture-taiz-byptptpt-castle",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 13.8,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16871,10 +16907,10 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1187.07,
-      "total_pnl": 187.07,
-      "ytd_return_pct": 18.7,
-      "win_count": 37,
+      "current_balance": 1228.91,
+      "total_pnl": 228.91,
+      "ytd_return_pct": 22.9,
+      "win_count": 38,
       "loss_count": 6,
       "open_count": 19,
       "last_updated": "2026-12-30",
@@ -17990,6 +18026,24 @@
           "entry_date": "2026-12-30",
           "end_date_raw": "2027-01-01T01:00:00Z",
           "end_date": "Jan 1",
+          "status": "closed",
+          "exit_prob": 100,
+          "exit_date": "2026-12-30",
+          "pnl": 41.84
+        },
+        {
+          "trade_id": "11db33bc",
+          "market_id": "itf-bax1-matsud1-2026-12-30",
+          "question": "M25 Bali: Florent Bax vs Ryuki Matsuda",
+          "url": "https://polymarket.com/event/itf-bax1-matsud1-2026-12-30",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 23.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-06T04:00:00Z",
+          "end_date": "Jan 6",
           "status": "open",
           "exit_prob": null,
           "exit_date": null,
