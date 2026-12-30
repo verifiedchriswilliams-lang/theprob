@@ -1,21 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTGMwNnhWbU9hSDFJa25wcHJ0UU5WUG91aHFNUlpFZkFQWkNlNjdpTjM1SFI2Mk1FY053d0lWVGdqM3NhTFRBRHE1RWVhVmtrWGQwZlBLUmtudjlPenBXV0hXcklCalFjLW4yWGFISlYzVmR2TjdqbG5fQmNDSldZdHBJOWNBZWRLU0lWeFZ4SDR2emFjdDh4WTFLUlhPeFUyTEh2MjJtUXIzUQ?oc=5",
-    "title": "Warren Buffett's \"Casino\" Warning Fits the Prediction-Market Boom",
-    "source": "The Motley Fool",
-    "summary": "Buffett just called prediction markets a casino, which is rich coming from a guy whose entire fortune depends on people mispricing risk. If you're betting on markets he's publicly dunking on, the smart money is probably already priced in his skepticism, so contrarian positions just got cheaper.",
-    "pub_iso": "2026-12-25T11:53:01+00:00",
-    "pub_display": "Dec 25"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SN1JoX1RZLUxqbC1fQ1hHbXpyM3J0bkFGb0Y4SUMwbzBESjFnM25UUFlNZzZrNm9naVR1THY2NzBmWTFwQkNQZXI0bVdSa2VHNENtenRFQUFZcXVzc1owV3AxQ0ZGRFM1c0FCb1M0VW9jNUk?oc=5",
-    "title": "Coinbase opens prediction markets to AI agents",
-    "source": "Crypto Briefing",
-    "summary": "Coinbase just gave AI agents direct access to its prediction markets, meaning algorithmic money can now trade alongside humans without intermediaries. Expect tighter spreads, faster price discovery, and your edge shrinking unless you're running your own bot.",
-    "pub_iso": "2026-12-24T21:18:32+00:00",
-    "pub_display": "Dec 24"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDlKNDhxbUwwclBRdmF6TXhTZ3dmTHVJRUE1czVOeVVmVEs0UHFMXzlKSjg1OTRDamRvbC1fOW5IbzRHQmZkOUxjNGlTUmN5NDl1bjE0UUlvMUlaUDlKMk53Ml9GTGcwXzVHRlJyejNqUmtOTXB0cUo5bTFST1NvY0dZVmVGOUFRNExpSmp1ckhoMnZwelF1ckZMUldWWl9kOUY3MUt0NEM?oc=5",
     "title": "Polymarket Odds Today: Cuba Strike, Bitcoin, NFL Saturday",
     "source": "RG.org",
@@ -397,6 +381,22 @@
     "source": "Action Network",
     "summary": "The 49ers are sitting pretty with 29% odds to win Super Bowl 58, meaning Vegas thinks they're the team to beat going into the final stretch. If you've been holding 49ers futures, this is your sell signal, since playoff chalk rarely delivers against the market consensus that heavily.",
     "pub_iso": "2026-12-29T14:34:00+00:00",
+    "pub_display": "Dec 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHhpNmpHc3Q1Yjc5bXNtLXA2UjZkUVVvcVBxQXFfZU9tRzlERGNOOWNCOEJCNEktUEUxeE95bFN0RHAwWkVZNzhiVEJNRTh3UlJVa2laQ3FuNUVqZ1lKSFQyN0hwM3lPdW0td3pkWmFRU0t5a1dnRERDUXIxVFUwSUZnSjY3QjNkN3pwT0pXTXFHSlExR18xTXoyb1BUcDdENU13?oc=5",
+    "title": "Congress Targets Prediction Markets That Allow Betting On FDA Drug Approvals",
+    "source": "Yahoo",
+    "summary": "Congress is trying to ban prediction markets that let people bet on FDA drug approvals, which would strip out some of the most profitable and liquid contracts in the entire space. If this passes, you're shorting biotech volatility and going long on offshore prediction market platforms that don't play by US rules.",
+    "pub_iso": "2026-12-29T19:17:47+00:00",
+    "pub_display": "Dec 29"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUh6Vm9LMHdKWWpsYVF6YkxpMDdHZl9saS1VVWhuY0lodUNwbjF2Z2FMaWstNmpHT3ZsdDFkOUcwRm5XSG5yX3VLZEthSWVyX19ibUJhMjQ0OGpyTDcwdDlPQUJCNnQ0TUZmSEppS2p4ZnNzcjBsdnBSczN5dndBWWQxWGNpSGxaZk5aRnN1S3pNYjZFeXBZUlNHaFJqb05qWndoa2VjTUV6bHBlSVN1WTlESmtRVGNKRzQzTU1mQmRJX0VjQjJVSXpmbTNTU1NtTklmZFNCQQ?oc=5",
+    "title": "Best prediction market combos at Polymarket, Novig: Picks for Oregon-Houston, Clemson-Oklahoma State, NBA",
+    "source": "CBS Sports",
+    "summary": "We found three college football matchups and an NBA slate where prediction market odds are mispriced relative to sharp action. The play is simple: stack the underdog combinations in Oregon-Houston and Clemson-Oklahoma State rather than chasing the chalk favorites.",
+    "pub_iso": "2026-12-29T16:26:32+00:00",
     "pub_display": "Dec 29"
   }
 ]

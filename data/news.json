@@ -1,6 +1,6 @@
 {
-  "updated": "Dec 29, 2026 \u00b7 5:33 PM ET",
-  "updated_iso": "2026-12-29T22:33:33.510995+00:00",
+  "updated": "Dec 29, 2026 \u00b7 10:21 PM ET",
+  "updated_iso": "2026-12-30T03:21:03.381498+00:00",
   "homepage_count": 3,
   "articles": [
     {
@@ -13,39 +13,21 @@
       "pub_display": "Dec 29"
     },
     {
-      "title": "US judge blocks Kalshi, Coinbase stock perpetuals",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZm9Uckp3ZUFKVmw1WkR3OWo0RGZpdUktdEJlR2NSMDVSSi1MSG1ZeTJsak5mNHN2OUJ6OWFWOVNQYWRiREVnaDhHR1d4anJJdmg5WFkwb0Y5cTNJUEtubzNUeGd4UEt3cXllbjFKVmplWktfbmd3VTJ5Q2RBSlhldmt6Rmc0ZWc1LWg4di1SU3FqMUJPYkZ1VDlMdXhJNnNLd2dBNw?oc=5",
-      "source": "Reuters",
-      "pub_iso": "2026-12-29T20:26:50+00:00",
+      "title": "Congress Targets Prediction Markets That Allow Betting On FDA Drug Approvals",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHhpNmpHc3Q1Yjc5bXNtLXA2UjZkUVVvcVBxQXFfZU9tRzlERGNOOWNCOEJCNEktUEUxeE95bFN0RHAwWkVZNzhiVEJNRTh3UlJVa2laQ3FuNUVqZ1lKSFQyN0hwM3lPdW0td3pkWmFRU0t5a1dnRERDUXIxVFUwSUZnSjY3QjNkN3pwT0pXTXFHSlExR18xTXoyb1BUcDdENU13?oc=5",
+      "source": "Yahoo",
+      "pub_iso": "2026-12-29T19:17:47+00:00",
       "description": "",
-      "summary": "A federal judge just shut down Kalshi and Coinbase's plans to offer stock perpetual futures contracts, handing a win to the CFTC in its turf war with the SEC over who gets to regulate crypto derivatives. If you were planning to short meme stocks through crypto exchanges instead of traditional brokers, that door just slammed shut, so the real action stays on regulated venues where the spreads actually matter.",
-      "pub_display": "Dec 29"
-    },
-    {
-      "title": "Pok\u00e9mon Card Values: Latest Prices and Kalshi Markets",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR3lXRHdON25sZWdPWWtkWEdOenJJY1dxUG92WGhYNFZENnVOVVNyWkhNZWdBenZ6VnZXRmhGc24xc2V5TC1SS2g2M1R6X21fMmxzX1ZzU2xPMVZDOUdRaHF2SGxyMll2aXJLQW42MVc3OUpWVW1YWTNxQkNWTDRiNTNoUkxwV1UxSi1B?oc=5",
-      "source": "Action Network",
-      "pub_iso": "2026-12-29T18:33:00+00:00",
-      "description": "",
-      "summary": "Pok\u00e9mon card prices are getting tracked and monetized through Kalshi's new prediction markets, turning nostalgia into a tradeable asset class. If you think the TCG bubble deflates before the next Pokemon release cycle, shorts are printing money right now.",
+      "summary": "Congress is trying to ban prediction markets that let people bet on FDA drug approvals, which would strip out some of the most profitable and liquid contracts in the entire space. If this passes, you're shorting biotech volatility and going long on offshore prediction market platforms that don't play by US rules.",
       "pub_display": "Dec 29"
     },
     {
       "title": "2026 Year In Review: The year that prediction markets went mainstream",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGRHMWdTU0lSekdjRUJ6NFFCSUVxUGYwakJnQkoxTFdaM24zSWNiV19Ybmsza3cyTW1hUFkwNC11MjFKcjdpUVQyYWtUdVNRblpYeWxoMWc4Q2U5Q1RRSUpKTHhXVVVtNTVzcFNaWVlWdFBhQ3p5QXpXS3BreXBmZVdKSE91TFc4NURncE1Idw?oc=5",
       "source": "iGaming Business",
-      "pub_iso": "2026-12-29T18:12:52+00:00",
+      "pub_iso": "2026-12-29T18:34:12+00:00",
       "description": "",
       "summary": "Prediction markets stopped being a niche gambling product for nerds and actually became the place where serious money goes to price uncertainty. If you weren't already in the game by 2026, you missed the arbitrage window and now you're just another retail player fighting for scraps against institutions that got there first.",
-      "pub_display": "Dec 29"
-    },
-    {
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action \u2013 report",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUjQ0QmFVd3lvdl9kLTQ2c2k2OUVhMmQ1RWJvX05FdWxxblVpQVMzeXpraDVqcWljR2RBUEl3TXYyVzZRSWVjTWJXUHpvX0V2eG01aDdBYlc0NDhsWU9SdHZjMDB2aDhUX3pKWWFUcS1IbzZPYmZuYVN6cmRvQ1p1Y3dn?oc=5",
-      "source": "The Guardian",
-      "pub_iso": "2026-12-29T17:22:00+00:00",
-      "description": "",
-      "summary": "Traders on Polymarket knew about a US military strike on Cuba before it happened, betting dozens of accounts on it hours prior, which screams either leaked intelligence or coordinated insider trading. If this holds up, it nukes the credibility of prediction markets as genuine price discovery mechanisms and probably triggers a regulatory crackdown that tanks volume across all geopolitical contracts.",
       "pub_display": "Dec 29"
     },
     {
@@ -58,12 +40,12 @@
       "pub_display": "Dec 29"
     },
     {
-      "title": "2027 Super Bowl Odds: 49ers Lead 29% at Polymarket Post-Week 16",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM0V2T3hLNGhuWDlybm84ZjFQLUI4V1lYdHUtZktFMmh4RHdPRllTeHFXWUUzQlVUT2lDcHV4eU9oSUdzMm5nQjNyWkc3UXZxbG1YUVdxaHhMbmk1MkNZNDI0WGgwOW41Z3doYTkydkdfWWNaQXp4bVN6eGxUb1FLd1NxN1pQNEQtVmJOdTFfZElIdnhfTmR5dkxIMURjZDUtTWNGNlBKTWppZGdKOEtVSWtteEtDR3ROSUE?oc=5",
-      "source": "Action Network",
-      "pub_iso": "2026-12-29T14:34:00+00:00",
+      "title": "Best prediction market combos at Polymarket, Novig: Picks for Oregon-Houston, Clemson-Oklahoma State, NBA",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeUh6Vm9LMHdKWWpsYVF6YkxpMDdHZl9saS1VVWhuY0lodUNwbjF2Z2FMaWstNmpHT3ZsdDFkOUcwRm5XSG5yX3VLZEthSWVyX19ibUJhMjQ0OGpyTDcwdDlPQUJCNnQ0TUZmSEppS2p4ZnNzcjBsdnBSczN5dndBWWQxWGNpSGxaZk5aRnN1S3pNYjZFeXBZUlNHaFJqb05qWndoa2VjTUV6bHBlSVN1WTlESmtRVGNKRzQzTU1mQmRJX0VjQjJVSXpmbTNTU1NtTklmZFNCQQ?oc=5",
+      "source": "CBS Sports",
+      "pub_iso": "2026-12-29T16:26:32+00:00",
       "description": "",
-      "summary": "The 49ers are sitting pretty with 29% odds to win Super Bowl 58, meaning Vegas thinks they're the team to beat going into the final stretch. If you've been holding 49ers futures, this is your sell signal, since playoff chalk rarely delivers against the market consensus that heavily.",
+      "summary": "We found three college football matchups and an NBA slate where prediction market odds are mispriced relative to sharp action. The play is simple: stack the underdog combinations in Oregon-Houston and Clemson-Oklahoma State rather than chasing the chalk favorites.",
       "pub_display": "Dec 29"
     },
     {
@@ -85,30 +67,21 @@
       "pub_display": "Dec 29"
     },
     {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGJYQXRJNjdDR0VpXzBTZTFGZ1NUUGVvc1FEbWFJY3VseTZ5OVlWdEp6WnJSSlhOTFRsV0pOYURfa1YxNzB3eEF6NHRkZ25Kc1YzMmhoeDNqVDVoOWhyazdibF9LMzJmZU5JZTlLQjN2MDQxdTlHRXpBYzNOWnVHQWo4UHpPSWpKaTJHdE1fTmF3LVMtU1hzb0ZiSlBCVnpDenBKZGdGN3BWMmp1WVdwX1dsUmNQQUJqaEc5SklpY3BNRVN3cVJiaQ?oc=5",
-      "source": "NPR",
-      "pub_iso": "2026-12-29T10:00:00+00:00",
+      "title": "Polymarket bets placed before US strikes on Cuba, report says",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRURxbTU1eWNtX3F0RFlZN3FDZDFzXzFxVTFxb2M1UWJKcmNTU0NoSmRaMUlmZmZxeXZwY2dVaDlTdC1faEhEYVlZRUZKUy1BQXI2SjNEdE9GZ21ETGtXR1VrX1VRcllPbC1lN3BsWEpBRWZjX3dSOU5laUswS3RPVWZWbUNZVFE2aGtsd1JVNEt0VV9zMEthYUI0WTJkcmRQbEJBdA?oc=5",
+      "source": "Reuters",
+      "pub_iso": "2026-12-28T19:35:21+00:00",
       "description": "",
-      "summary": "Someone apparently knew about Cuban strikes before the market did and cleaned up on Polymarket, which is exactly the kind of thing that makes prediction markets look sketchy to regulators. If you're trading on these platforms, assume every big move has someone on the inside who knew it was coming.",
-      "pub_display": "Dec 29"
+      "summary": "Someone bet big on Polymarket before the US struck Cuba, raising the obvious question of whether they had inside information or just good timing. If the trades happened minutes before official announcement, regulators are going to have a field day, and it's a reminder that prediction markets are still the Wild West when it comes to insider trading enforcement.",
+      "pub_display": "Dec 28"
     },
     {
-      "title": "Cuba strike bet spotlights Arizona\u2019s prediction market fight",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNZQkxOVTJLT2hhcEQwejk2dmdRdzQzRHp6YjQ2OEdWY0tlakVnRko5ckVfcXNQVE40dmZPaC1uTUhwa3hqZFlvZ1ZrSkpiM2NkMHJUR2dEandvT244clh3YzZhZE9yWXE3UkczNkxUM0Rua0MxXzZOYlhERVJRa3gxcFI1VGYya2cwcHdlSGFRcl9oRFVyOVRBTWTSAbABQVVfeXFMT0F6NkFxNjJnTlVBcl83WUp5X01qeHVWeTlVVm9nZmhCZXBSam5TUUk5cVVLVUlCbGZXOWVvZ2xoeXI2dEptVWROSzNrUEx0eU1QY3VBalVVeUNUbHNqRG5SOG1NLThDdnJyNkZjNWVneTdwYXR0Qi1uUjlNSTFBRlpLT0NwSkp2aGlrcl9XMlBjOVlSdTFXYU5qZ3FLMkVfTHlSQlhwSnFNS2Yya0R6dkw?oc=5",
-      "source": "AZ Family",
-      "pub_iso": "2026-12-29T05:15:00+00:00",
+      "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
+      "source": "Bloomberg",
+      "pub_iso": "2026-12-27T21:00:27+00:00",
       "description": "",
-      "summary": "Someone's betting real money on whether Cuba's about to implode, and Arizona politicians are losing their minds over it. If you're long on prediction market regulation passing this year, this is your catalyst.",
-      "pub_display": "Dec 29"
-    },
-    {
-      "title": "Vt. joins lawsuit over federal rule on sports betting through prediction markets",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1J0Y3M5SEhLYWxwdURWWWVuZ2ZxWC1GMWVsZlpUQVFoQ0pVcFZDc2tIeE1JblRXbjFFQ3FNaWtzVldGVndMdUJsUEdkZkRSZXFDYjZNQk5RVlNxV3NFaDVFR1RZZEswYldCbW9qWlhSME5iY2lMWFdqX09GNjVtb2lpbFdIWkVZWm5fRjFVYUl5QTNLMnpMWkdsRC1sMWotSHJkUVU2TWVJb3N3ZnfSAcIBQVVfeXFMTTJLeDRXSVpxYmFTT0dUeVFsVng0bktaTXVQbDVMdHFwWllOVnRJa2VGRTNMVWU1OTJ6dkMzeGFQWkNVZVF5Q1B0d1Z3dDFMQ1dpc3JFRVRIWmFhNWI5R3BzZWhFYmtINVdhUGpHZkM1aC1HVDh2MW91aU9JblcxNXlmeEFpbGxwZHlhaDE0OXp1STRpUUc0TkNRVHBHNDNCVDdULXJPWjl0cGpobEdNNk5KOGRBQ3NfOEluYWFTQ1EyRmc?oc=5",
-      "source": "WCAX",
-      "pub_iso": "2026-12-27T23:59:00+00:00",
-      "description": "",
-      "summary": "Vermont just joined a lawsuit challenging a federal rule that could restrict how prediction markets operate around sports betting. If the states win, prediction market platforms get regulatory clarity and probably expand their sports betting integration, making those \"will Congress act on prediction markets\" contracts suddenly look cheap.",
+      "summary": "Some kid just blew up spectacularly while someone else turned $1 into $11 on a single trade, and apparently 10 other absolutely bonkers bets went down in 2026. If you're not actively hunting for the next 1,000% move in prediction markets, you're leaving money on the table while everyone else gets rich off volatility you could've seen coming.",
       "pub_display": "Dec 27"
     }
   ]
