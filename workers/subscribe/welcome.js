@@ -65,7 +65,6 @@ ${block(`<div style="text-align:center;">` + p('Your first issue is on its way. 
   ${wordmark(chip(20, 5, 13), 16)}<br>
   Prediction market intelligence, daily.<br>
   Not financial advice. For informational purposes only.<br>
-  ${link(SITE, 'theprob.ai', BRAND)} &middot; ${link(SITE + '/portfolio.html', 'Portfolio')} &middot; ${link(SITE + '/prediction-markets-101.html', 'Markets 101')}<br>
-  <a href="mailto:newsletter@theprob.ai?subject=Unsubscribe" style="color:${INK3};">Unsubscribe</a>
+  ${link(SITE, 'theprob.ai', BRAND)} &middot; ${link(SITE + '/portfolio.html', 'Portfolio')} &middot; ${link(SITE + '/prediction-markets-101.html', 'Markets 101')}
 </td></tr>
 </table></td></tr></table></body></html>`;

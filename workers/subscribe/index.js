@@ -68,7 +68,6 @@ async function sendWelcome(email, env) {
       reply_to: 'chris@theprob.ai',
       subject: WELCOME_SUBJECT,
       html: WELCOME_HTML,
-      headers: { 'List-Unsubscribe': '<mailto:newsletter@theprob.ai?subject=Unsubscribe>' },
     }),
   });
   if (!res.ok) console.error(`Welcome email error ${res.status}: ${await res.text()}`);
