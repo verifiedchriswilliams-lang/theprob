@@ -15580,7 +15580,7 @@
       "ytd_return_pct": 40.9,
       "win_count": 24,
       "loss_count": 2,
-      "open_count": 21,
+      "open_count": 22,
       "last_updated": "2026-12-30",
       "trades": [
         {
@@ -16428,6 +16428,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "8664feae",
+          "market_id": "us-x-cuba-effective-ceasefire-continues-through-december-31-2026",
+          "question": "US x Cuba effective ceasefire continues through December 31, 2026?",
+          "url": "https://polymarket.com/event/us-cuba-effective-ceasefire-continues-through",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 94.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16444,7 +16462,7 @@
       "ytd_return_pct": 76.8,
       "win_count": 2,
       "loss_count": 13,
-      "open_count": 10,
+      "open_count": 11,
       "last_updated": "2026-12-30",
       "trades": [
         {
@@ -16896,6 +16914,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "28077b30",
+          "market_id": "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130",
+          "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+          "url": "https://polymarket.com/event/us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+          "source": "Polymarket",
+          "display_category": "Politics",
+          "entry_prob": 74.0,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-09T04:59:00Z",
+          "end_date": "Jan 9",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16907,10 +16943,10 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1228.91,
-      "total_pnl": 228.91,
-      "ytd_return_pct": 22.9,
-      "win_count": 38,
+      "current_balance": 1259.63,
+      "total_pnl": 259.63,
+      "ytd_return_pct": 26.0,
+      "win_count": 39,
       "loss_count": 6,
       "open_count": 19,
       "last_updated": "2026-12-30",
@@ -18043,6 +18079,24 @@
           "amount": 100.0,
           "entry_date": "2026-12-30",
           "end_date_raw": "2027-01-06T04:00:00Z",
+          "end_date": "Jan 6",
+          "status": "closed",
+          "exit_prob": 0,
+          "exit_date": "2026-12-30",
+          "pnl": 30.72
+        },
+        {
+          "trade_id": "130d5cf4",
+          "market_id": "itf-ahouda1-dlimi1-2026-12-30",
+          "question": "M25 Marrakech: Walid Ahouda vs Yassine Dlimi",
+          "url": "https://polymarket.com/event/itf-ahouda1-dlimi1-2026-12-30",
+          "source": "Polymarket",
+          "display_category": "Sports",
+          "entry_prob": 10.5,
+          "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-30",
+          "end_date_raw": "2027-01-06T11:00:00Z",
           "end_date": "Jan 6",
           "status": "open",
           "exit_prob": null,
