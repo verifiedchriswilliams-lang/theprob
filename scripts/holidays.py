@@ -32,8 +32,8 @@ def holiday(d: date = None):
     y = d.year
     may31 = date(y, 5, 31)
     table = {
-        date(y, 1, 1): ("New Year's Day", "Happy New Year.", ["new year", "resolution", "college football playoff", "cfp", "rose bowl"]),
-        date(y, 12, 31): ("New Year's Eve", "Happy New Year's Eve.", ["new year", "times square", "college football playoff", "cfp", "by december 31"]),
+        date(y, 1, 1): ("New Year's Day", "Happy New Year.", ["new year", "resolution", "college football", "ncaa football", "cfp", "rose bowl"]),
+        date(y, 12, 31): ("New Year's Eve", "Happy New Year's Eve.", ["new year", "times square", "college football", "ncaa football", "cfp", "by december 31"]),
         _nth(y, 2, 6, 2): ("Super Bowl Sunday", "Happy Super Bowl Sunday.", ["super bowl", "halftime"]),
         date(y, 2, 14): ("Valentine's Day", "Happy Valentine's Day.", ["engaged", "engagement", "wedding", "married", "valentine"]),
         _easter(y): ("Easter", "Happy Easter.", ["easter", "masters", "pope"]),

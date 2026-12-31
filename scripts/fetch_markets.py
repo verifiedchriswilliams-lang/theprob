@@ -27,7 +27,7 @@ from datetime import datetime, timezone, timedelta, date
 #   4. Numbers as numerals ($2.8M not "two-point-eight million").
 #   5. Active voice only.
 #
-from quality_gate import clean_title
+from quality_gate import clean_title, pick_leads
 
 HOUSE_STYLE_PROMPT = (
     "You write for The Prob, a prediction markets newsletter. "
@@ -3392,6 +3392,20 @@ def main():
                         print(f"  Hero ROTATED after {hours_held:.1f}h: {candidate_hero['question'][:60]}")
     except Exception as e:
         print(f"  [WARN] hero hold check failed: {e}")
+
+    # The exchanges' own front pages decide the hero; the buzz score above is the fallback
+    try:
+        best, _ = pick_leads({"all_markets": all_markets})
+        if best:
+            previous = (prev.get("hero") or {}) if 'prev' in dir() else {}
+            kept = next((m for m in best if m.get("url") == previous.get("url")), None)
+            # Hold the current hero while it stays in the top three, so it does not flicker
+            hero = dict(kept or best[0])
+            hero["held_since"] = previous.get("held_since") if kept else None
+            hero_top3 = [hero] + [m for m in best if m.get("url") != hero.get("url")][:2]
+            print(f"  Spotlight hero: {hero['question'][:70]} {hero.get('spotlight')}")
+    except Exception as e:
+        print(f"  [WARN] Spotlight hero failed, using buzz score: {e}")
 
     # Stamp held_since on new heroes so hold logic knows when they first appeared
     if hero and not hero.get("held_since"):

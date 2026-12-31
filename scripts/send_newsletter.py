@@ -290,23 +290,19 @@ def generate_mover_takes(movers: list) -> dict:
         return {}
 
 
-def generate_subtitle(hero: dict, movers: list, daily_take: dict) -> str:
+def generate_subtitle(hero: dict) -> str:
+    """Preview text. Only the lead's facts go in, so there is nothing to embellish from."""
     q      = hero.get("question", "")
     prob   = hero.get("prob", 50)
     change = hero.get("change_pts", 0)
-    top_movers = ", ".join(m.get("question", "")[:50] for m in movers[:3])
-    take_headline = daily_take.get("headline", "") if daily_take else ""
     now_et = datetime.now(timezone.utc) + timedelta(hours=-5)
     date_str = now_et.strftime("%B %-d")
     prompt = (
-        f"Today's top market: {q} — currently at {prob}%, moved {'+' if change > 0 else ''}{change}pts today\n"
-        f"Other movers: {top_movers}\n"
-        f"Today's take: {take_headline}\n\n"
-        f"Write ONE short email preview/subtitle for The Prob newsletter dated {date_str}. "
-        "This is the preview text shown under the subject line in an inbox. "
-        "Max 80 characters. Make it feel like something is actually happening today — "
-        "specific, punchy, tied to the actual markets. "
-        "No em dashes. No quotes. Don't repeat the subject line. "
+        f"Today's lead market: {q} Currently {prob}%, moved {change:+}pts today.\n\n"
+        "Write ONE short inbox preview line for The Prob newsletter. Max 80 characters. "
+        "Use only the facts above: no other people, events or numbers, and no claims about "
+        "who is betting, why it moved or what happens next. "
+        "No em dashes. No quotes. Don't repeat the question word for word. "
         "Just the preview text, nothing else."
     )
     hol = holidays.holiday()
@@ -1320,7 +1316,7 @@ def main():
     else:
         subject = generate_subject(hero)
         print(f"  Subject:  {subject}")
-    subtitle = generate_subtitle(hero, markets.get("movers", []), daily_take)
+    subtitle = generate_subtitle(hero)
     print(f"  Subtitle: {subtitle}")
 
     print("\nBuilding newsletter HTML...")

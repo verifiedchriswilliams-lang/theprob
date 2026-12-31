@@ -7,6 +7,7 @@ from datetime import date
 import requests
 
 import holidays
+import spotlight
 
 LOG_PATH = "data/quality_log.jsonl"
 VOTES_PATH = "data/votes.json"
@@ -121,20 +122,14 @@ def _stem(q: str) -> str:
     return re.sub(r"[\d,.$%?]+|\s+", " ", q).strip()
 
 
-def lead_pool(markets: dict, day, hol: dict, limit: int = 24) -> list:
-    """Candidates for the email's lead, drawn from the whole board."""
-    everything = markets.get("all_markets", [])
-    by_volume = sorted(everything, key=lambda m: -(m.get("volume_24h") or 0))
-    ranked = [m for m in everything if (m.get("poly_trend_rank") or 99) <= 10
-              or (m.get("kalshi_trend_rank") or 99) <= 10]
-    swings = sorted(everything, key=lambda m: -abs(m.get("change_pts") or 0))[:10]
-    themed = [m for m in by_volume if holidays.matches(m.get("question", ""), hol)][:8]
-    featured = [markets.get("hero")] + markets.get("hero_trending", [])
-
+def lead_pool(items: list, day, hol: dict, limit: int = 30) -> list:
+    """Filter promoted markets down to ones that could honestly be today's story."""
     pool, seen = [], set()
-    for m in themed + featured + ranked + swings + by_volume:
-        if not m or len(pool) >= limit:
-            continue
+    ordered = sorted(items, key=lambda m: (not holidays.matches(m.get("question", ""), hol),
+                                           -len(m.get("spotlight", []))))
+    for m in ordered:
+        if len(pool) >= limit:
+            break
         q = clean_title(m.get("question", ""))
         end = str(m.get("end_date_raw") or "")[:10]
         days = (date.fromisoformat(end) - day).days if re.match(r"\d{4}-\d\d-\d\d$", end) else None
@@ -144,39 +139,55 @@ def lead_pool(markets: dict, day, hol: dict, limit: int = 24) -> list:
         # A far-off market that barely moved is not today's story
         if days is not None and days > 120 and move < 5:
             continue
-        if m.get("is_sports") and not holidays.matches(q, hol):
+        # Sports only when it belongs to the day (holiday match) or both exchanges push it
+        if m.get("is_sports") and not (holidays.matches(f"{q} {m.get('category', '')}", hol)
+                                       or len({p.split()[0] for p in m.get("spotlight", [])}) > 1):
             continue
         seen.add(_stem(q))
         pool.append({**m, "question": q})
     return pool
 
 
-def pick_lead(markets: dict, headlines: list = ()):
-    """Choose the email's lead. Returns (market, options)."""
+def pick_leads(markets: dict, headlines: list = (), n: int = 3):
+    """Rank what the exchanges are promoting. Returns (best n markets, scored options)."""
     day = holidays.today()
     hol = holidays.holiday(day)
-    pool = lead_pool(markets, day, hol)
+    pool = lead_pool(spotlight.fetch_spotlight(), day, hol)
+    if len(pool) < 3:
+        print("  [WARN] Exchange spotlight thin, falling back to the whole board")
+        pool = lead_pool(markets.get("all_markets", []), day, hol)
     if not pool:
-        return markets.get("hero"), []
+        return [], []
     labels = [f"{m['question']} ({m.get('prob')}%, {m.get('change_pts')} pts today, "
-              f"{m.get('volume_fmt')}, resolves {m.get('end_date')})" for m in pool]
+              f"{m.get('volume_fmt')}, resolves {m.get('end_date')}; promoted by: "
+              f"{', '.join(m.get('spotlight', [])) or 'nobody'})" for m in pool]
     context = (f"Today is {day:%A, %B %-d, %Y}." + (f" It is {hol['name']}." if hol else "")
-               + " Pick what should open today's email. Readers want what people are talking about "
-                 "right now, not a slow long-range race."
+               + " Pick what should open today's email and website. Readers want what people are "
+                 "talking about right now, not a slow long-range race."
                + ("\nRecent headlines:\n" + "\n".join(headlines) if headlines else ""))
     extra = {"timely": "tied to today or this week's events"}
     if hol:
         extra["holiday"] = f"fits {hol['name']}; 1 if unrelated"
     scores = judge("lead story", labels, context, extra=extra)
     if not scores:
-        return pool[0], []
-    for s in scores:
-        s["lead_score"] = round((2 * s["timely"] + 2 * s["talked_about"] + s["curiosity"]
-                                 + s["entertainment"] + s.get("holiday", 0)) / (7 if hol else 6), 2)
-    best = max(range(len(pool)), key=lambda i: scores[i]["lead_score"])
-    options = sorted(({"text": m["question"], **s} for m, s in zip(pool, scores)),
-                     key=lambda o: -o["lead_score"])
-    return pool[best], options
+        return pool[:n], []
+    for m, s in zip(pool, scores):
+        base = (2 * s["timely"] + 2 * s["talked_about"] + s["curiosity"]
+                + s["entertainment"] + s.get("holiday", 0)) / (7 if hol else 6)
+        # Front-page placement on the exchanges is evidence people are looking at it
+        s["lead_score"] = round(base + min(0.4 * (len(m.get("spotlight", [])) - 1), 0.8)
+                                + (0.4 if any("homepage" in p or "trending" in p
+                                              for p in m.get("spotlight", [])) else 0), 2)
+    order = sorted(range(len(pool)), key=lambda i: -scores[i]["lead_score"])
+    options = [{"text": pool[i]["question"], "spotlight": pool[i].get("spotlight", []), **scores[i]}
+               for i in order]
+    return [pool[i] for i in order[:n]], options
+
+
+def pick_lead(markets: dict, headlines: list = ()):
+    """The single email lead. Returns (market, options)."""
+    best, options = pick_leads(markets, headlines, n=1)
+    return (best[0] if best else markets.get("hero")), options
 
 
 def platform_leaders(markets: dict) -> dict:
