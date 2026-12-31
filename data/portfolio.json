@@ -15575,10 +15575,10 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1424.81,
-      "total_pnl": 424.81,
-      "ytd_return_pct": 42.5,
-      "win_count": 25,
+      "current_balance": 1432.92,
+      "total_pnl": 432.92,
+      "ytd_return_pct": 43.3,
+      "win_count": 26,
       "loss_count": 2,
       "open_count": 24,
       "last_updated": "2026-12-31",
@@ -16352,10 +16352,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 100,
+          "exit_date": "2026-12-31",
+          "pnl": 8.11
         },
         {
           "trade_id": "2e8241b2",
@@ -16500,6 +16500,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "07693938",
+          "market_id": "will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd",
+          "question": "Will the 5-year Treasury yield hit 5.00% before 2027?",
+          "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027",
+          "source": "Polymarket",
+          "display_category": "Finance",
+          "entry_prob": 86.2,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-31",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -16516,7 +16534,7 @@
       "ytd_return_pct": 66.8,
       "win_count": 2,
       "loss_count": 14,
-      "open_count": 13,
+      "open_count": 14,
       "last_updated": "2026-12-31",
       "trades": [
         {
@@ -17040,6 +17058,24 @@
           "exit_prob": null,
           "exit_date": null,
           "pnl": null
+        },
+        {
+          "trade_id": "7286efdc",
+          "market_id": "will-5-jensen-huang-affairs-be-reported-by-december-31",
+          "question": "Will 5 Jensen Huang affairs be reported by December 31?",
+          "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+          "source": "Polymarket",
+          "display_category": "Technology",
+          "entry_prob": 34.5,
+          "direction": "YES",
+          "amount": 100.0,
+          "entry_date": "2026-12-31",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
         }
       ]
     },
@@ -17051,10 +17087,10 @@
       "start_date": "2026-12-01",
       "end_date": "2026-12-31",
       "starting_balance": 1000.0,
-      "current_balance": 1286.97,
-      "total_pnl": 286.97,
-      "ytd_return_pct": 28.7,
-      "win_count": 41,
+      "current_balance": 1295.08,
+      "total_pnl": 295.08,
+      "ytd_return_pct": 29.5,
+      "win_count": 42,
       "loss_count": 6,
       "open_count": 20,
       "last_updated": "2026-12-31",
@@ -18116,10 +18152,10 @@
           "entry_date": "2026-12-29",
           "end_date_raw": "2027-01-01T04:59:00Z",
           "end_date": "Jan 1",
-          "status": "open",
-          "exit_prob": null,
-          "exit_date": null,
-          "pnl": null
+          "status": "closed",
+          "exit_prob": 100,
+          "exit_date": "2026-12-31",
+          "pnl": 8.11
         },
         {
           "trade_id": "e44a83cc",
@@ -18256,6 +18292,24 @@
           "display_category": "Politics",
           "entry_prob": 10.3,
           "direction": "NO",
+          "amount": 100.0,
+          "entry_date": "2026-12-31",
+          "end_date_raw": "2027-01-01T04:59:00Z",
+          "end_date": "Jan 1",
+          "status": "open",
+          "exit_prob": null,
+          "exit_date": null,
+          "pnl": null
+        },
+        {
+          "trade_id": "b54fdec4",
+          "market_id": "will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd",
+          "question": "Will the 5-year Treasury yield hit 5.00% before 2027?",
+          "url": "https://polymarket.com/event/how-high-will-5-year-treasury-yield-go-before-2027",
+          "source": "Polymarket",
+          "display_category": "Finance",
+          "entry_prob": 86.2,
+          "direction": "YES",
           "amount": 100.0,
           "entry_date": "2026-12-31",
           "end_date_raw": "2027-01-01T04:59:00Z",
