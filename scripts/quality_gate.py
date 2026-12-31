@@ -190,6 +190,36 @@ def pick_lead(markets: dict, headlines: list = ()):
     return (best[0] if best else markets.get("hero")), options
 
 
+def verify_pairs(pairs: list) -> list:
+    """Keep only cross-exchange pairs that ask the same question. Fails closed."""
+    key = os.environ.get("ANTHROPIC_API_KEY", "")
+    if not key or not pairs:
+        return []
+    listing = "\n".join(f"{i}. A: {p.get('poly_question')} | B: {p.get('kalshi_question')} "
+                        f"| B ticker: {p.get('kalshi_ticker')}" for i, p in enumerate(pairs))
+    prompt = (
+        "Each line pairs two prediction markets. Return the numbers of the pairs where A and B "
+        "would ALWAYS resolve the same way: same subject, same outcome, same threshold and same "
+        "time window. A season title is not one game. A candidate is not a group of candidates. "
+        "If anything is uncertain, leave the pair out.\n\n" + listing
+        + "\n\nReply with only a JSON array of numbers, e.g. [0,3] or [].")
+    try:
+        r = requests.post(
+            "https://api.anthropic.com/v1/messages",
+            headers={"x-api-key": key, "anthropic-version": "2023-06-01",
+                     "content-type": "application/json"},
+            json={"model": JUDGE_MODEL, "max_tokens": 2000,
+                  "messages": [{"role": "user", "content": prompt}]},
+            timeout=90)
+        r.raise_for_status()
+        text = "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
+        keep = json.loads(re.findall(r"\[[\d,\s]*\]", text)[-1])
+        return [pairs[i] for i in keep if 0 <= i < len(pairs)]
+    except Exception as e:
+        print(f"  [WARN] Spread check unavailable, showing no gaps: {e}")
+        return []
+
+
 def platform_leaders(markets: dict) -> dict:
     """What each exchange ranks highest today, for comparison with our lead."""
     out = {}

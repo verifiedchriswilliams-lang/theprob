@@ -616,49 +616,34 @@ def _eyebrow(label):
     )
 
 
-def build_experiment3_launch(_today=None) -> str:
-    """Experiment 3 launch section — appears only in the Dec 1, 2026 send."""
-    from datetime import date
-    today = _today or date.today()
-    if today != date(2026, 12, 1):
+def build_experiment3_close(variants: dict, _today=None) -> str:
+    """Experiment 3 wrap-up, shown in the January 1, 2027 email."""
+    if (_today or holidays.today()) != datetime(2027, 1, 1).date():
         return ""
-
+    rows, open_total = "", 0
+    for key, name in (("exp3_a", "The Crowd"), ("exp3_b", "The Contrarian"), ("exp3_c", "Sharp Crowd")):
+        v = variants.get(key, {})
+        open_total += v.get("open_count", 0)
+        rows += ('<tr><td style="padding:6px 0;color:#FFFFFF;">' + name + '</td>'
+                 '<td style="padding:6px 0;color:#FFFFFF;text-align:right;">'
+                 f"${v.get('current_balance', 0):,.2f}</td>"
+                 '<td style="padding:6px 0;color:#94B8CC;text-align:right;">'
+                 f"{v.get('win_count', 0)} won, {v.get('loss_count', 0)} lost, "
+                 f"{v.get('open_count', 0)} open</td></tr>")
     return (
-        '  <tr><td style="padding:0 24px 24px;">\n'
-        '    <table width="100%" cellpadding="0" cellspacing="0" style="'
-        'background:#0B2A3D;border-radius:8px;overflow:hidden;">\n'
-        '      <tr><td style="padding:28px 28px 24px;">\n'
-        "        <div style=\"font-family:'Courier New',monospace;font-size:9px;"
-        'font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#5BB8F5;'
-        'margin-bottom:10px;">Launching today</div>\n'
-        "        <div style=\"font-family:'Instrument Serif',Georgia,'Times New Roman',serif;"
-        'font-size:22px;font-weight:400;color:#FFFFFF;line-height:1.3;margin-bottom:14px;">'
-        'The Prob Paper Portfolio &mdash; Experiment 3</div>\n'
-        '        <div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;'
-        'color:#CBD5E0;line-height:1.7;margin-bottom:24px;">'
-        '3 models. $1,000 each. Running head-to-head for the month of December. '
-        'The goal: identify a prediction market system that yields reliable returns.</div>\n'
-        '        <table cellpadding="0" cellspacing="0"><tr>\n'
-        '          <td style="background:#0077B6;border-radius:4px;padding-right:8px;">\n'
-        '            <a href="' + SITE_URL + '/portfolio.html#experiment-3" '
-        'style="display:inline-block;padding:12px 22px;'
-        "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
-        'letter-spacing:0.12em;text-transform:uppercase;color:#ffffff;'
-        'text-decoration:none;">See the setup &#8594;</a>\n'
-        '          </td>\n'
-        '          <td style="padding-left:8px;">\n'
-        '            <a href="' + SITE_URL + '/portfolio.html" '
-        'style="display:inline-block;padding:12px 22px;border:1px solid #4A6FA5;border-radius:4px;'
-        "font-family:'Courier New',monospace;font-size:10px;font-weight:600;"
-        'letter-spacing:0.12em;text-transform:uppercase;color:#94B8CC;'
-        'text-decoration:none;">Exp 1 &amp; 2 results &#8594;</a>\n'
-        '          </td>\n'
-        '        </tr></table>\n'
-        '      </td></tr>\n'
-        '    </table>\n'
-        '  </td></tr>'
+        '  <tr><td style="padding:20px 24px;">\n'
+        '    <div style="background:#0B2A3D;border-radius:8px;padding:24px;'
+        'font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#CBD5E0;">\n'
+        "      <div style=\"font-family:'Instrument Serif',Georgia,serif;font-size:22px;"
+        'color:#FFFFFF;margin-bottom:8px;">Experiment 3 is closed to new trades</div>\n'
+        f'      Three models started December with $1,000 each. {open_total} positions are still '
+        'settling, so these are not final. We also corrected a scoring error on December 29.\n'
+        '      <table width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0;'
+        'font-size:13px;">' + rows + '</table>\n'
+        '      <a href="' + SITE_URL + '/portfolio.html" style="color:#5BB8F5;">'
+        'See every trade and the correction &#8594;</a>\n'
+        '    </div>\n  </td></tr>'
     )
-
 
 def build_html(markets, news, subject, with_footer=True, **kwargs):
     hero       = markets.get("hero", {})
@@ -969,7 +954,7 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
         )
 
     # ── EXPERIMENT 3 LAUNCH SECTION ──
-    countdown_section = build_experiment3_launch(_today=kwargs.get("_today"))
+    countdown_section = build_experiment3_close(variants, _today=kwargs.get("_today"))
 
     # ── CTA ──
     cta_section = (

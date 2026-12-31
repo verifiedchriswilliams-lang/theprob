@@ -27,7 +27,7 @@ from datetime import datetime, timezone, timedelta, date
 #   4. Numbers as numerals ($2.8M not "two-point-eight million").
 #   5. Active voice only.
 #
-from quality_gate import clean_title, pick_leads
+from quality_gate import clean_title, pick_leads, verify_pairs
 
 HOUSE_STYLE_PROMPT = (
     "You write for The Prob, a prediction markets newsletter. "
@@ -3328,7 +3328,9 @@ def main():
 
     # Compute The Spread — surfaces where Poly and Kalshi disagree by 8+ pts
     print("\nComputing The Spread...")
-    spread_markets = compute_spread(poly_markets, kalshi_markets)
+    candidates = compute_spread(poly_markets, kalshi_markets)
+    spread_markets = verify_pairs(candidates[:60])
+    print(f"  Spread check: {len(spread_markets)} of {len(candidates)} pairs are the same question")
     if spread_markets:
         top = spread_markets[0]
         print(f"  Found {len(spread_markets)} divergence pair(s). "
