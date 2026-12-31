@@ -14,6 +14,7 @@ import re
 import json
 import requests
 from resend_broadcast import send_broadcast
+import holidays
 from datetime import datetime, timezone, timedelta
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
@@ -314,6 +315,7 @@ def build_email_html(stories: list, enriched: list, subject: str, subtitle: str,
   </td></tr>
 
   <!-- SUNDAY 5 HERO -->
+  {holidays.banner_row(holidays.holiday())}
   <tr><td class="pad" style="padding:32px 32px 24px;background:#FFFFFF;border-bottom:1px solid rgba(11,14,20,.08);text-align:center;">
     <div style="font-family:'Courier New',monospace;font-size:9px;letter-spacing:0.2em;
                 text-transform:uppercase;color:#0077B6;margin-bottom:10px;">

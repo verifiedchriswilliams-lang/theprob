@@ -222,6 +222,8 @@ def estimate_read_time(markets: dict, news: dict) -> str:
     return f"{minutes} min read"
 
 import quality_gate as qg
+import holidays
+from fetch_markets import generate_hero_take
 
 SUBJECT_OPTIONS: list = []  # filled by generate_subject for the scorecard
 
@@ -307,6 +309,9 @@ def generate_subtitle(hero: dict, movers: list, daily_take: dict) -> str:
         "No em dashes. No quotes. Don't repeat the subject line. "
         "Just the preview text, nothing else."
     )
+    hol = holidays.holiday()
+    if hol:
+        prompt += f" Today is {hol['name']}: open with \"{hol['greeting']}\""
     subtitle = claude(prompt, max_tokens=80)
     if not subtitle:
         subtitle = f"The crowd's read on {date_str}. Markets, movers, and what it means."
@@ -324,6 +329,7 @@ def generate_subject(hero: dict) -> str:
     recent = [r["subject"] for r in qg.read_log()[-10:]]
     recent_subjects = "\n".join(recent)
 
+    hol = holidays.holiday()
     prompt = f"""You write subject lines for The Prob, a prediction markets intelligence newsletter.
 
 The Prob sells intelligence, not headlines. Readers open because they think there's something that might help them make a better trading decision, spot a mispriced market, or avoid a losing position.
@@ -382,6 +388,9 @@ CANDIDATES:
 
 SELECTED: [the best one]
 ANGLE: [which angle you chose]"""
+
+    if hol:
+        prompt += f"\n\nToday is {hol['name']}. A nod to it is welcome if it fits the lead naturally."
 
     def topic_fallback() -> str:
         short_q = re.sub(r"\s+", " ", q).strip().rstrip("?")
@@ -1035,7 +1044,7 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
     )
 
     sections = [
-        header, countdown_section, hero_section, game5_html, movers_section,
+        header, holidays.banner_row(holidays.holiday()), countdown_section, hero_section, game5_html, movers_section,
         news_section, spread_html, take_section,
         builder_html, cta_section,
     ]
@@ -1280,7 +1289,16 @@ def main():
 
     for m in markets.get("movers", []):
         m["question"] = qg.clean_title(m.get("question", ""))
-    lead, lead_options = qg.pick_lead(markets)
+    hol = holidays.holiday()
+    if hol:
+        print(f"  Holiday: {hol['name']}")
+    lead, lead_options = qg.pick_lead(markets, [a.get("title", "") for a in news.get("articles", [])[:12]])
+    if lead:
+        if not lead.get("prob_take"):
+            lead["prob_take"] = generate_hero_take(lead)["take"]
+        markets["movers"] = [m for m in markets.get("movers", []) if m.get("question") != lead.get("question")]
+    for o in lead_options[:5]:
+        print(f"    lead option {o['lead_score']}: {o['text'][:70]}")
     markets["hero"] = lead or {}
     hero       = markets.get("hero", {})
     daily_take = markets.get("daily_take", {})
