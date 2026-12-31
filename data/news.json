@@ -1,8 +1,35 @@
 {
-  "updated": "Dec 31, 2026 \u00b7 6:48 AM ET",
-  "updated_iso": "2026-12-31T11:48:26.920129+00:00",
+  "updated": "Dec 31, 2026 \u00b7 1:31 PM ET",
+  "updated_iso": "2026-12-31T18:31:57.233912+00:00",
   "homepage_count": 3,
   "articles": [
+    {
+      "title": "King County judge says Kalshi used brokers to keep illegal betting available in Washington",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNY21HNG1pWGxmeHFfWGY4VzNocXlISG8xd01HRWd2WGVMT1JIak1xVnpEUXpOdUd2MFlpcVEydFhzVEhZbE9LMVpLT1dZMWxsdE95MU5OMVFfbEZBMWp6Wl9paHVYa01HU1BMSzAyZXZLZENvcFpCcWUwYVdNLXd5ZU9pakltRzRzQkdYYlJKdlR3T2hYT2RiQjNIVXFiNmxPVEN4aEtZNnhmTXJrMTZYekJOOTBJRVhqOGtRd05ZS2w4UFdoWGtFYl80S0l6VG0ybGMwVTk4cnhFRFZocEthNTJ1ZXVidFpoS0RMSTJzTVJTVE9lU01FMllnd1RkLVRMTkRVV0loMV9EWVNDQ1RzSjFVTmJTdHA0d3lXNEFxTDNJWHFpTlhXYkU1STF3NkFpZnBOcWFvWDMtNTNSaDdGckRFWHozQTk4eXhEMllWa215dl9hb1gzalh4V1Zna3dhbWw2bzZDNElFMk12WENsQ3UtWQ?oc=5",
+      "source": "KOMO",
+      "pub_iso": "2026-12-31T18:16:17+00:00",
+      "description": "",
+      "summary": "A King County judge claims Kalshi circumvented Washington's gambling ban by routing bets through third-party brokers, potentially exposing the prediction market platform to legal liability in a state that explicitly prohibits such activity. If the ruling sticks, Kalshi's already limited US footprint shrinks further, which is good news for competitors like Polymarket that haven't yet faced similar enforcement action.",
+      "pub_display": "Dec 31"
+    },
+    {
+      "title": "Bucky Irving Next Team Market on Kalshi Sending Mixed Signals",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzItVzgxVWZhdlpDRy1sSjhkQXBTQnlyYXJ0YVNrWTZfdjlvcGQwVHZKYlRWbUVEUkotZkZyZFdJcnUwN01MdVQybmlsS3ZhSnB1Nmh3YUVHb0Q2NmM1VWhnXzJzeW5qRGpQaWJSZDVUdFliOFNvUlZSWjhIVWc4WGZMZXhWaGd1VEVJR1h6cGxZWVM5YWNOMUpJXzhCSkRkc0t1MmJiZEd1clJ3ZGk3QXJB?oc=5",
+      "source": "Sports Illustrated",
+      "pub_iso": "2026-12-31T14:00:02+00:00",
+      "description": "",
+      "summary": "Bucky Irving's next NFL team is becoming a messy prediction market, with Kalshi's odds bouncing around like a rookie in his first preseason game. If you're seeing volatility this early, the smart move is waiting for actual draft intel before chasing any single outcome.",
+      "pub_display": "Dec 31"
+    },
+    {
+      "title": "Inside the \u2018Truth Machine\u2019\u2014 What Kalshi Doesn\u2019t Tell You",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
+      "source": "WSJ",
+      "pub_iso": "2026-12-31T05:30:28+00:00",
+      "description": "",
+      "summary": "Kalshi's marketing machine glosses over some gnarly structural problems with how their binary contracts actually resolve, and if you're betting there, you're basically trusting their judgment calls more than the market's. Short version: read the fine print before you go all-in, because the house always gets the final word on what counts as \"true.\"",
+      "pub_display": "Dec 31"
+    },
     {
       "title": "Prediction Markets Eye Idle Users, Data Business for 2027 Growth",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY0FtbElneEdwT3RDdTg3TDVpQ251a1VKcERjRDRYUmtCSjJHd19XVDRLR3UyVHMwS09zWWF5ZHJWRjhmWUxmakNCbHBJbzcyNDRBX1FHSkJYU0kwM1BDTDJxcWpsanFXeTZ4Nnpwa2ZLSXJZSUwtejlEaUtEVGUwT3JtTjNtYlNBS3d6MXA4NjZGbVZFU0hLWVc1VW45c2VEZkdXQmxNWEtOUXJI?oc=5",
@@ -31,30 +58,12 @@
       "pub_display": "Dec 30"
     },
     {
-      "title": "\u2018They are everywhere\u2019: Dems target prediction markets for \u201928 attacks",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekktT1V1dkpGSGMwWWtyTEFZaTNULTRIYVdsc2Zxb000VFRNUnl3V3UyTzdBOTBUdXNXcVZGZ3ZSWWtwUzlHS0R1XzdnVTE3cGV2eTQxaGotRzhkcjg4a1YyTjVlU3dVU0tTSGhhUDB1WEFGUE5pSUJTdkJWSkxLQloxbTB5UmVRcG5FUWJPSnFiS01pbWhkVVBR?oc=5",
-      "source": "Politico",
-      "pub_iso": "2026-12-30T13:15:00+00:00",
-      "description": "",
-      "summary": "Democrats are gearing up to attack prediction markets as a 2028 campaign issue, claiming they're breeding grounds for misinformation and manipulation. If they win the narrative war, expect regulatory crackdowns that tank market liquidity and odds on whoever the GOP nominee is.",
-      "pub_display": "Dec 30"
-    },
-    {
       "title": "Prediction markets in 2026: We don\u2019t offer gambling. Judges: Yes you do.",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0h1Mk9ObzhpdkxEaEVEYUowUGUtLVdFbmJhcTRQYl9HZG5CeXBkMnFXaWxiSHBFcGNnNTNfZGhUWWdBX0R6bV9RczRfSlo5Smc2d3YxMGFMSHQxQl9jUkxQMS1kLVpJZllIUktaWGxHaVdBRDhpTFZsRGNJM3NoeDhNYzNSSGNXQVhsSEhxdWQ2RHVGSDNUUGx3V3doSkJvTGVEUnZlVGtTcy15VDY5NzJ3?oc=5",
       "source": "Ars Technica",
       "pub_iso": "2026-12-30T12:00:04+00:00",
       "description": "",
       "summary": "Prediction market platforms are getting slapped by judges who aren't buying the \"we're not gambling\" defense, which could tank regulatory clarity in 2026. If you're holding positions, the smart move is cashing out before the lawsuits force a shutdown or massive operational restrictions.",
-      "pub_display": "Dec 30"
-    },
-    {
-      "title": "Inside the \u2018Truth Machine\u2019\u2014 What Kalshi Doesn\u2019t Tell You",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
-      "source": "WSJ",
-      "pub_iso": "2026-12-30T02:00:00+00:00",
-      "description": "",
-      "summary": "Kalshi's marketing machine glosses over some gnarly structural problems with how their binary contracts actually resolve, and if you're betting there, you're basically trusting their judgment calls more than the market's. Short version: read the fine print before you go all-in, because the house always gets the final word on what counts as \"true.\"",
       "pub_display": "Dec 30"
     },
     {
@@ -82,15 +91,6 @@
       "pub_iso": "2026-12-29T12:30:00+00:00",
       "description": "",
       "summary": "Regulators are finally getting serious about actually overseeing Kalshi instead of just waving it through, which means the CFTC might actually enforce the rules it's been too lazy to enforce for years. If they do this right, it crushes the anything-goes vibe that made prediction markets fun and prints money for anyone holding compliance-heavy platforms like Manifold while Kalshi's growth grinds to a halt.",
-      "pub_display": "Dec 29"
-    },
-    {
-      "title": "\u2018Probability\u2019 was everywhere in 2026. How do you turn it off? \u2013 Stateside with Kai and Carter",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOemp5dFRUNU5LbkVjVlJNRVUyUWpxN3ltNElqVjR4OEMyUEMyQm1EVkVaY3ZtZXhKVEVPMm0wSDFSNWNpeTdjVXpzcjVMS3VSSGtqQmotOFdSMG80eXJ6Z05WZS1DNjc0RS1NeTRLMjdoNVUtVHVydnA2emxSYy0zZExKSnF0alQ5UEJ4ZTU5V3VaSngxZGpUbnJZaTYxOTlscU1ib3pQVDJVa3phMUdmeWhwOA?oc=5",
-      "source": "The Guardian",
-      "pub_iso": "2026-12-29T11:00:00+00:00",
-      "description": "",
-      "summary": "Probability frameworks have become so ubiquitous in 2026 that people are actively looking for ways to opt out, suggesting we've hit peak quantification culture. Bet against any new prediction market platform launching this year claiming to democratize forecasting, because the market's clearly oversaturated.",
       "pub_display": "Dec 29"
     },
     {
