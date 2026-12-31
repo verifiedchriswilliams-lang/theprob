@@ -9,9 +9,11 @@ Sends via Resend Audiences API. Writes newsletter/latest*.html + archive.
 """
 
 import os
+import sys
 import re
 import json
 import requests
+from resend_broadcast import send_broadcast
 from datetime import datetime, timezone, timedelta
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
@@ -402,68 +404,18 @@ function copyHTML(){
 
 # ── RESEND ────────────────────────────────────────────────────────────────────
 
-def fetch_audience_contacts() -> list:
-    if not RESEND_API_KEY or not RESEND_AUDIENCE_ID:
-        return []
-    contacts = []
-    cursor = None
-    while True:
-        url = f"https://api.resend.com/audiences/{RESEND_AUDIENCE_ID}/contacts"
-        if cursor:
-            url += f"?cursor={cursor}"
-        try:
-            r = requests.get(url, headers={"Authorization": f"Bearer {RESEND_API_KEY}"}, timeout=15)
-            r.raise_for_status()
-            data = r.json()
-            for c in data.get("data", []):
-                if not c.get("unsubscribed", False):
-                    contacts.append(c["email"])
-            if data.get("has_more") and data.get("next"):
-                cursor = data["next"]
-            else:
-                break
-        except Exception as e:
-            print(f"  [WARN] Could not fetch contacts: {e}")
-            break
-    return contacts
-
-
 def send_via_resend(subject: str, html: str) -> bool:
-    if not RESEND_API_KEY:
-        print("  [INFO] RESEND_API_KEY not set — skipping send")
+    """Send as a Resend Broadcast. Resend skips unsubscribed contacts itself."""
+    if not RESEND_API_KEY or not RESEND_AUDIENCE_ID:
+        print("  [INFO] Resend key or audience ID not set — skipping send")
         return False
-    if not RESEND_AUDIENCE_ID:
-        print("  [INFO] RESEND_AUDIENCE_ID not set — skipping send")
-        return False
-
-    subscribers = fetch_audience_contacts()
-    if not subscribers:
-        print("  [INFO] No subscribers in audience — skipping send")
-        return False
-
-    print(f"  Sending Sunday 5 to {len(subscribers)} subscribers via Resend...")
-    sent = failed = 0
-    for email in subscribers:
-        try:
-            r = requests.post(
-                "https://api.resend.com/emails",
-                headers={"Authorization": f"Bearer {RESEND_API_KEY}", "Content-Type": "application/json"},
-                json={
-                    "from":    FROM_ADDRESS,
-                    "to":      [email],
-                    "subject": subject,
-                    "html":    html,
-                    "headers": {"List-Unsubscribe": "<mailto:newsletter@theprob.ai?subject=Unsubscribe>"},
-                },
-                timeout=30,
-            )
-            r.raise_for_status()
-            sent += 1
-        except Exception as e:
-            print(f"  [WARN] Failed to send to {email}: {e}")
-            failed += 1
-    print(f"  Sunday 5 Resend: {sent} sent, {failed} failed")
-    return sent > 0
+    try:
+        broadcast_id = send_broadcast(subject, html, FROM_ADDRESS)
+    except Exception as e:
+        # Fail the workflow run so a missed send is noticed
+        sys.exit(f"  [ERROR] Sunday 5 Resend broadcast failed: {e}")
+    print(f"  ✓ Sunday 5 Resend: broadcast {broadcast_id} sent")
+    return True
 
 
 # ── INDEX ─────────────────────────────────────────────────────────────────────
