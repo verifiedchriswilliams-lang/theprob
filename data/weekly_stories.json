@@ -1,37 +1,5 @@
 [
   {
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHRQTEtnSl91Z3RURWkxQU9vQXlVQmx4UjBBN3FTUlpkTTF3bnRlYzB6Y2paZ0FIRHRIUS00NUVLMTJ3UVNpVng1Ql9oY2tyTzZIQU1MdHFIdWs4cnFqLWM0RTNLaDkydGlrak1Jd1hNNzZnSFBOR2YwMVpkMDVhZlhObndtU1lZN3hB?oc=5",
-    "title": "Top 10 prediction market ads of 2026, from LeBron to Sweeney",
-    "source": "NEXTPredict",
-    "summary": "Prediction markets broke through mainstream advertising in 2026, with 10 major campaigns featuring celebrities like LeBron James and Tim Sweeney. If betting platforms are spending this hard on celebrity endorsements, the category's just crossed the threshold where it becomes culturally unavoidable, which means serious money is flowing in and regulatory arbitrage is closing.",
-    "pub_iso": "2026-12-28T14:37:38+00:00",
-    "pub_display": "Dec 28"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1J0Y3M5SEhLYWxwdURWWWVuZ2ZxWC1GMWVsZlpUQVFoQ0pVcFZDc2tIeE1JblRXbjFFQ3FNaWtzVldGVndMdUJsUEdkZkRSZXFDYjZNQk5RVlNxV3NFaDVFR1RZZEswYldCbW9qWlhSME5iY2lMWFdqX09GNjVtb2lpbFdIWkVZWm5fRjFVYUl5QTNLMnpMWkdsRC1sMWotSHJkUVU2TWVJb3N3ZnfSAcIBQVVfeXFMTTJLeDRXSVpxYmFTT0dUeVFsVng0bktaTXVQbDVMdHFwWllOVnRJa2VGRTNMVWU1OTJ6dkMzeGFQWkNVZVF5Q1B0d1Z3dDFMQ1dpc3JFRVRIWmFhNWI5R3BzZWhFYmtINVdhUGpHZkM1aC1HVDh2MW91aU9JblcxNXlmeEFpbGxwZHlhaDE0OXp1STRpUUc0TkNRVHBHNDNCVDdULXJPWjl0cGpobEdNNk5KOGRBQ3NfOEluYWFTQ1EyRmc?oc=5",
-    "title": "Vt. joins lawsuit over federal rule on sports betting through prediction markets",
-    "source": "WCAX",
-    "summary": "Vermont just joined a lawsuit challenging a federal rule that restricts how prediction markets can operate around sports betting, marking the first state to formally push back on the restriction. If Vermont wins, prediction market platforms get clearer regulatory room to expand sports-adjacent betting products, which probably means higher liquidity and tighter spreads on election and event markets that currently live in legal gray zones.",
-    "pub_iso": "2026-12-27T23:59:00+00:00",
-    "pub_display": "Dec 27"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1Z2d0xDZjdxR3gtMjlZT09Qbkx0UHlHSkJwVlBEbk5FUUlMbjRkWVcxdkxLQjVJaXliS1NYS0NvVDdrd1ZheDV4QlhQS29tZFNMeWxyRUpmWHRLS1R3WXpCWTJESDUyQThsUDF3Z1ZGOWhRNzBKWkR4bGhtSWFQd3piWGdHYkZKak9WTzc2OFo0Njc3bUVQUllOVQ?oc=5",
-    "title": "Prediction Markets Raise Odds of Trump Impeachment Over Cuba",
-    "source": "Yahoo",
-    "summary": "Betting markets are now pricing in a higher probability of Trump getting impeached, apparently over some Cuba-related incident or policy move that apparently matters more than the other dozen things he does weekly. If you've got Trump impeachment contracts from before this news dropped, you're probably sitting on losses, which means the smart move is waiting to see if this actually sticks or dissolves into the usual noise within 48 hours.",
-    "pub_iso": "2026-12-28T20:53:50+00:00",
-    "pub_display": "Dec 28"
-  },
-  {
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa29uZ25WSWhBblNOc3R5RGhSS1lQSjZGcUNEX0o4bGN3RjBDWFlMMUtncnlxQlZMWkk5LVdEMG1Gc1pPYTlJbTRxdVJ2MDg5QUxOVFp3bFJ3ZjNHeFJQY2Q3Y0RGVXhkVVlZTmJMblJubWxlSUFYUFZGaEFGVHllZy1tdThhckJMdTNTNjFXdEZQM3lCcHRNSWl2djdyTG9FNTc4UnVfRQ?oc=5",
-    "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-    "source": "Yahoo Finance",
-    "summary": "Regulators are finally noticing that prediction markets are basically legal insider trading venues, and 2026 is when the crackdown stops being theoretical. Short everything that relies on information asymmetry staying unregulated, because Congress moves slow but it does move.",
-    "pub_iso": "2026-12-27T15:01:03+00:00",
-    "pub_display": "Dec 27"
-  },
-  {
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGJYQXRJNjdDR0VpXzBTZTFGZ1NUUGVvc1FEbWFJY3VseTZ5OVlWdEp6WnJSSlhOTFRsV0pOYURfa1YxNzB3eEF6NHRkZ25Kc1YzMmhoeDNqVDVoOWhyazdibF9LMzJmZU5JZTlLQjN2MDQxdTlHRXpBYzNOWnVHQWo4UHpPSWpKaTJHdE1fTmF3LVMtU1hzb0ZiSlBCVnpDenBKZGdGN3BWMmp1WVdwX1dsUmNQQUJqaEc5SklpY3BNRVN3cVJiaQ?oc=5",
     "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
     "source": "NPR",
@@ -397,6 +365,38 @@
     "source": "TipRanks",
     "summary": "Robinhood just crushed its prediction markets record by hitting an 11% jump in trading volume, which suggests retail crypto degens are flooding into event betting faster than the platform can probably handle. If volume keeps accelerating like this, liquidity spreads are about to tighten and the real money moves will happen before the casual crowd figures out what's actually happening.",
     "pub_iso": "2026-12-31T16:43:43+00:00",
+    "pub_display": "Dec 31, 2026"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSVJ2WEQxVFRCZnFRZHhYMnFTdThiaEViX3U1a3RZSnVjay00UVlMQktVNkZtY0R6dVJGS0ZzeW9EM0dFSDM5MHVYWUU5YmNnUGdqT1ZWUUNhZ3plT3AwZkdFTlFOUXNsdl81OVVVaGVnZ19tUDVvMnFYb0VFS2hCaUJUOGtra3RTU040R0E4eFN0YUZUUkE?oc=5",
+    "title": "Best Apps Like Polymarket: Download Apps Similar to Polymarket",
+    "source": "RotoWire",
+    "summary": "Polymarket has so many competitors now that someone wrote a whole guide ranking them, which means the prediction market space just shifted from \"new thing\" to \"crowded thing\" faster than anyone expected. If you're still on Polymarket thinking it's your only play, you're leaving edge on the table by not shopping around for better odds on the same events.",
+    "pub_iso": "2027-01-01T10:33:00+00:00",
+    "pub_display": "Jan 1"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZDhHX2pQVHdiYm9vSENYTkVVWkZUXzBjcHZHc2pGYWpjVGFEZ01MUVRncjRwUW9CeU5qbzV5cG5jUk1IU0hkNlFpWG1qWmEzemZ4dU42RWNuX2NhcGdVemVnN0cycXp6aGZYOV95ZTFZcktaNEdQT3ZadlItRlVkRWdnckJVUEFpSEZOWHREOXRpRkpfR3lSZUlBdHE5VXpE0gGmAUFVX3lxTE85ZVI2M0pSZFhidnpFWjlWQzdzbUptbjM2Z2xlbW5UV0NqZUhtZy1iMy0wUnJkY1VtcHg5WVRYYUtsdnoyOFNOdDN0RXJFZF9UOUV2UGp3RzVqNlgwY1NMYWJDRC1fNjEzRGFweXN5NVhQOXRybUpxbC1ESzNOZENDSDhKQ2IwdF9XbjVOUDVCdmQ4bGpEb2poX0VwRGdwSGtzLVl4TXc?oc=5",
+    "title": "'Survival is at stake': Inside prediction markets' race to curb inside trading - ABC News",
+    "source": "Breaking News, Latest News and Videos",
+    "summary": "Prediction markets are getting serious about insider trading because one major scandal could tank the whole industry with regulators. If they actually crack down, the markets that survive will have real integrity premiums, so you should be betting on platforms investing in compliance now, not the wild west operators.",
+    "pub_iso": "2027-01-01T08:14:12+00:00",
+    "pub_display": "Jan 1"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BendicTlfS3pZOXE2NzAxb2Rnazd5TDRLcmRCOERkNzBNUXNCOXg5QTc2ZWZjTGN6X0RueFF5SEItYmdCQUFRcy00SmgxVzBGdUxLOU5iLWJqSjgxMjNTb1dXN1JfOE1VVzM0Yktjcm9Bamlz?oc=5",
+    "title": "NFL Prediction Market Promos: Best Offers for Trading on 2026 Season",
+    "source": "Elite Sports NY",
+    "summary": "Prediction market platforms are throwing sign-up bonuses at anyone who'll trade 2026 NFL season odds, which means the books are desperate to build liquidity before the real money shows up. Lock in your free credit now and fade the public's inevitable overreaction to offseason trades.",
+    "pub_iso": "2026-12-31T22:15:45+00:00",
+    "pub_display": "Dec 31, 2026"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVFTWGdCdjEyb0ZlWEktWTMzRlZkU01Ga0hFN2thTURXLUFneXJqcm5LOEpERHNYazVla2ZGMnNTVktuQm9nd195anRYR0ppQkhhaVRreU9IX3doUzdCSGY2bXd0Z2JQUTBFMmN5V2N6M3lTTWtXQ0VDMk16S0hTcF9iUFE5RVI0RGVzeTdEWXV4bi1pbkhNNUtRbnNMYnZ4Y2JQNFc1cU9QQ3owT3c?oc=5",
+    "title": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
+    "source": "WSJ",
+    "summary": "Sports betting apps are turning teenagers into problem gamblers at scale, which means regulators are about 18 months away from cracking down hard on this stuff. Short the stocks of every sportsbook that built their user base on the backs of kids.",
+    "pub_iso": "2026-12-31T18:36:00+00:00",
     "pub_display": "Dec 31, 2026"
   }
 ]
