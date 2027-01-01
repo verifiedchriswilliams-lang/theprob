@@ -1,15 +1,24 @@
 {
-  "updated": "Jan 1, 2027 \u00b7 1:46 PM ET",
-  "updated_iso": "2027-01-01T18:46:27.429044+00:00",
+  "updated": "Jan 1, 2027 \u00b7 5:30 PM ET",
+  "updated_iso": "2027-01-01T22:30:39.321447+00:00",
   "homepage_count": 3,
   "articles": [
     {
-      "title": "Prediction Market Regulation Needs Suitability And Advertising Restrictions",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdlk3aEJIbXpSd1l1WTJpQm02aEVvVVZKWWR0ajUxczdmQlU3QkJYQWpMTjJqWC1INU9OekJfU0R0LWM2anNBUHlIMzBRWDJrNkkzcjFwVzlsSFJCakdrX0R5amhuT2QxS05SYWNhU05uM3BZbFZxZ09jWlducnpBWTdRblZpaUswU1p4TWYzYXR5bUtrakl5cWNIZXR6UENhM0pFVjZHSEZwYnFjODhBM096R0VqQmFpNzdqajRrMEh6YnhSSG16N1c2N3UzMnlhSnc?oc=5",
-      "source": "Forbes",
-      "pub_iso": "2027-01-01T18:12:59+00:00",
+      "title": "State of Michigan officials, employees, face new rules on prediction market participation",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclZfSVdYZHdINmNudk1wZVF1TFVSRnd0TEJUR0c1LWpyZ1JPU2owajJVb0UtVGhadC1PUVhpSVNZc25scVpqaWo2TFZfdWRnVlhYRzFucHNqLW1pY0pvNWZmUUhIdV9NenFVanlHM1phdWZoR0xWREk1OXJfMWZiWTRXOE5HR3lHQmlRS0x6WWEzX21PbC10cjdkcFFHbVdxa0RQSURGakltd0lyQV9mMTlXN2hRQW8?oc=5",
+      "source": "CBS News",
+      "pub_iso": "2027-01-01T22:05:04+00:00",
       "description": "",
-      "summary": "Regulators are pushing prediction markets toward tighter suitability rules and ad restrictions, basically treating them like financial products instead of gambling apps. If this passes, expect platforms to get more aggressive about who they'll let trade and how they market, which means smaller accounts and retail degenerates are about to face friction they didn't have before.",
+      "summary": "Michigan just banned its officials and employees from trading prediction markets, because apparently politicians discovered that betting on policy outcomes creates \"conflicts of interest\" (shocking, I know). If you've been scalping Michigan-specific political markets, find a new state to fleece, because the liquidity just got a lot thinner.",
+      "pub_display": "Jan 1"
+    },
+    {
+      "title": "Get a $60 Prediction Market Bonus at Kalshi for BYU vs. Georgia Peach Bowl or Any Other Eligible Prediction Markets",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX0lhd1oyMHo2Sm1LQ3BYT1NGSTFhM1c0eTE4Y0hOdWtnazFVcU5RT01NZlQxUWY0NDVHd2NrNllLV2p1YTlPdkktclFSSmt4QWs0dklHVUVCelZZNFBUMWtXZ2d3MXlTNWNCQ3ppbnpyX3ljNWJ6aElvRUJsUmJ6cTlFTFFWQ19VV1R3OWxrLXYzMDYwbHFzUlRBTUYxNUF3R0U0MGRLTTFiYUJqVm11OUVwQXlzNTQwcUJDUFo3NG1iQVVLUTBZUkVxLTJtXzBXNGJrYWkyT08zNXhOb2hTOEdhUm9JNGFMV2pGRzlGUnRkRWNpUmdGRjF0cw?oc=5",
+      "source": "Sports Illustrated",
+      "pub_iso": "2027-01-01T19:00:00+00:00",
+      "description": "",
+      "summary": "Kalshi is handing out $60 free plays to new users who bet on the BYU-Georgia Peach Bowl or basically any other eligible market. Lock in free money on a heavy favorite if you're opening an account, because free plays on -200 odds beats donating to charity.",
       "pub_display": "Jan 1"
     },
     {
@@ -22,30 +31,12 @@
       "pub_display": "Jan 1"
     },
     {
-      "title": "Polymarket users hit by delayed deposits and withdrawals after third-party provider issue",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFgxdlBmRFRnRWtLd2RNTXI0azdqUllZdHBXQkMta1VvN2VyUFBjdW9IU184MjUtTWc1VjVlVlQ5UG9IYlFMMVhVUkp1Ymo1MUV0Vk0yUHV5OGs2eFdMaS16V1I0a1hTSk1ZWHd4elRpWmE0OUQwZzdNQldqWkRIOWZSOVYyRXFL?oc=5",
-      "source": "Crypto Briefing",
-      "pub_iso": "2027-01-01T13:58:27+00:00",
-      "description": "",
-      "summary": "Polymarket's deposit and withdrawal engine broke after their third-party payment processor hiccupped, locking users out of moving money in or out. If you've got capital trapped on the platform, you're getting 0% yield while the big boys in offshore books are still taking action.",
-      "pub_display": "Jan 1"
-    },
-    {
       "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0E3MDQycHRITmN2Qm5iRVhtRGZwSlJGTVBzYmlMWl8wRDY0ZnMtdVlHdldtdWc0M0RZV3d2WHl1T0hzMmUwWVZhcUVET3hmUW1iaU5HRnpZUzUweHQtWG1UcUxzYUZPeFJNOFhNVkkzblNGdVExY3h5aWN3WTdaaU9HVFYxS2JKUGhvZVJEU1ROZFU5SUVGNGtGeERYcjd0a2N6WjBzNNIBrAFBVV95cUxPeWw4LTNvd08xalZtSlctRkhMNDB0YURhdmEwdWJOdmV6VVdMLWNuN0twQmNsMTFOT0dIMm9LeFc2X0U2dHFZekk3WTg3UUJaY0pmMEs4a1Bzc2NHOWU1bk9ZYmlEZE51QUJETElKbkEzVXkwLUduN2xUc3lUNGRkeEpFcVdzcHlYQ21nMjMwa3dhOG50V0VjQWdFb1h6Q2ttOXJYRzAwY095U3lL?oc=5",
       "source": "CNBC",
       "pub_iso": "2026-12-31T20:36:46+00:00",
       "description": "",
       "summary": "Kalshi got slapped with contempt charges for ignoring a court order to stop offering contracts in Washington state, which means the prediction market platform just picked a fight it probably can't win. If you're long on Kalshi surviving regulatory pressure, this is your cue to exit before the legal bills pile up and the fines get real.",
-      "pub_display": "Dec 31, 2026"
-    },
-    {
-      "title": "How Betting Apps Have Hooked a New Generation of Teenage Gamblers",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdVFTWGdCdjEyb0ZlWEktWTMzRlZkU01Ga0hFN2thTURXLUFneXJqcm5LOEpERHNYazVla2ZGMnNTVktuQm9nd195anRYR0ppQkhhaVRreU9IX3doUzdCSGY2bXd0Z2JQUTBFMmN5V2N6M3lTTWtXQ0VDMk16S0hTcF9iUFE5RVI0RGVzeTdEWXV4bi1pbkhNNUtRbnNMYnZ4Y2JQNFc1cU9QQ3owT3c?oc=5",
-      "source": "WSJ",
-      "pub_iso": "2026-12-31T18:36:00+00:00",
-      "description": "",
-      "summary": "Sports betting apps are turning teenagers into problem gamblers at scale, which means regulators are about 18 months away from cracking down hard on this stuff. Short the stocks of every sportsbook that built their user base on the backs of kids.",
       "pub_display": "Dec 31, 2026"
     },
     {
@@ -85,21 +76,21 @@
       "pub_display": "Dec 30, 2026"
     },
     {
+      "title": "Trump signs ban on prediction market death bets",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjJ3NERaenpBT200MWlnbmdfZmlnYUlDZ0JtWUhKU2UxMi1wM3VpTlQtMkVvSzQwaHBTLUpiMzNZNzJaVkdMaUNTd2ZfcHpYeGJ0TVJJQ0RkX1dFa1dlTm93TUNXMWdHMTZNWnY1M3JHS3lsMzY2a3h2bnBjWjhhX0d4cHhtVlRlUU9jenlGVTZfQi05THB5M1NXU2dYQQ?oc=5",
+      "source": "Politico",
+      "pub_iso": "2026-12-30T16:53:00+00:00",
+      "description": "",
+      "summary": "Trump just banned betting on when people will die, which nukes an entire category of contracts that were genuinely useful for actuarial data and life expectancy analysis. Anyone holding longevity death bets needs to exit now before these positions get forcibly settled or frozen.",
+      "pub_display": "Dec 30, 2026"
+    },
+    {
       "title": "\u2018They are everywhere\u2019: Dems target prediction markets for \u201928 attacks",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekktT1V1dkpGSGMwWWtyTEFZaTNULTRIYVdsc2Zxb000VFRNUnl3V3UyTzdBOTBUdXNXcVZGZ3ZSWWtwUzlHS0R1XzdnVTE3cGV2eTQxaGotRzhkcjg4a1YyTjVlU3dVU0tTSGhhUDB1WEFGUE5pSUJTdkJWSkxLQloxbTB5UmVRcG5FUWJPSnFiS01pbWhkVVBR?oc=5",
       "source": "Politico",
       "pub_iso": "2026-12-30T13:15:00+00:00",
       "description": "",
       "summary": "Democrats are gearing up to attack prediction markets as a 2028 campaign tactic, apparently treating accurate political odds like they're a bug instead of a feature. If you're long on prediction market legitimacy, the incoming PR shitstorm just shortened your timeline to prove these things work better than pollsters.",
-      "pub_display": "Dec 30, 2026"
-    },
-    {
-      "title": "Prediction markets in 2026: We don\u2019t offer gambling. Judges: Yes you do.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0h1Mk9ObzhpdkxEaEVEYUowUGUtLVdFbmJhcTRQYl9HZG5CeXBkMnFXaWxiSHBFcGNnNTNfZGhUWWdBX0R6bV9RczRfSlo5Smc2d3YxMGFMSHQxQl9jUkxQMS1kLVpJZllIUktaWGxHaVdBRDhpTFZsRGNJM3NoeDhNYzNSSGNXQVhsSEhxdWQ2RHVGSDNUUGx3V3doSkJvTGVEUnZlVGtTcy15VDY5NzJ3?oc=5",
-      "source": "Ars Technica",
-      "pub_iso": "2026-12-30T12:00:04+00:00",
-      "description": "",
-      "summary": "Prediction market platforms are getting sued because regulators and courts don't buy the \"we're not gambling\" defense, no matter how hard they argue it. If you've got money on these platforms, you should probably start thinking about exit strategies because the legal noose is tightening.",
       "pub_display": "Dec 30, 2026"
     },
     {
@@ -110,6 +101,15 @@
       "description": "",
       "summary": "Kalshi's marketing machine glosses over some gnarly structural problems with how their binary contracts actually resolve, and if you're betting there, you're basically trusting their judgment calls more than the market's. Short version: read the fine print before you go all-in, because the house always gets the final word on what counts as \"true.\"",
       "pub_display": "Dec 30, 2026"
+    },
+    {
+      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWZsNS1DSFN4Y3ZvdzJzWWQ0Rk9qZ3VEYV9Sb0lIcVpyMUZwLUpyRGpyRVZjcU04OHFEalB1TDdHejFkV0dyT0oycVBPYzdaRDloLTluTnNnQXc4TlljYWZPNGdjdjBkZk13aTdiakNkV1d1RGFHSVVpa2xzbTViT0RlQWVJQW0temwxQU03VEVJYTl1UXhtd0I4M1kwaTZFanlNY2xjOGRpUmlqd09SQlh3ZVF1SVN4Umx3?oc=5",
+      "source": "Bloomberg",
+      "pub_iso": "2026-12-29T22:00:26+00:00",
+      "description": "",
+      "summary": "A Trump appointee is dismantling prediction market regulations instead of enforcing them, basically turning the CFTC into a cheerleader for the industry. If you're holding positions betting on crypto prediction markets or decentralized betting platforms going mainstream, you just got a regulatory tailwind worth real money.",
+      "pub_display": "Dec 29, 2026"
     }
   ]
 }
