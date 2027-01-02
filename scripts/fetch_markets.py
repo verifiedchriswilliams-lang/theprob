@@ -3442,6 +3442,9 @@ def main():
             previous = (prev.get("hero") or {}) if 'prev' in dir() else {}
             kept = next((m for m in best if m.get("url") == previous.get("url")), None)
             # Hold the current hero while it stays in the top three, so it does not flicker
+            # A huge swing on heavy money is the story, so it breaks the hold
+            if "Polymarket surging" in best[0].get("spotlight", []):
+                kept = None
             hero = dict(kept or best[0])
             hero["held_since"] = previous.get("held_since") if kept else None
             hero_top3 = [hero] + [m for m in best if m.get("url") != hero.get("url")][:2]

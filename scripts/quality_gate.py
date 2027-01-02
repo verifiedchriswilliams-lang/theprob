@@ -180,6 +180,9 @@ def pick_leads(markets: dict, headlines: list = (), n: int = 3):
         s["lead_score"] = round(base + min(0.4 * (len(m.get("spotlight", [])) - 1), 0.8)
                                 + (0.4 if any("homepage" in p or "trending" in p
                                               for p in m.get("spotlight", [])) else 0), 2)
+        # A 50-point day on $1M+ outranks anything merely being promoted
+        if "Polymarket surging" in m.get("spotlight", []) and abs(m.get("change_pts") or 0) >= 50:
+            s["lead_score"] += 5
     order = sorted(range(len(pool)), key=lambda i: -scores[i]["lead_score"])
     options = [{"text": pool[i]["question"], "spotlight": pool[i].get("spotlight", []), **scores[i]}
                for i in order]
