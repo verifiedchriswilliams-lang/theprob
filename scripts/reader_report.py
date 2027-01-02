@@ -155,12 +155,19 @@ def propose(today: str, stats: dict, record: dict) -> str:
     if not key:
         return ""
     past = read_proposals()[-14:]
+    e = stats.get("engagement")
+    if e and not (e[1] or e[2]):
+        # Nothing recorded at all means tracking was off, not that nobody read or clicked
+        stats = {k: v for k, v in stats.items() if k not in ("engagement", "links")}
+        stats["note"] = "Opens and clicks were not tracked for this send. Draw no conclusion from them."
     todays = {k: record.get(k) for k in ("subject", "lead", "score", "leaders")}
     todays["lead_options"] = [o["text"] for o in record.get("lead_options", [])[:5]]
     prompt = (
         "You improve a daily prediction-market email (about 65 readers) and its website. Goals: "
         "relevance, entertainment, and insight that helps readers trade better. Propose exactly ONE "
         "small change that can be built in a day. Cite the evidence below and never invent any. "
+        "You cannot see the email itself, which already links to the website, so never claim "
+        "something is missing from it. "
         "With this few readers, one day of numbers is noise, so say so when evidence is thin. "
         "Do not repeat a past proposal, and respect the owner's replies. No em dashes.\n\n"
         f"Last send: {json.dumps(stats)}\nToday's send: {json.dumps(todays)}\n"
