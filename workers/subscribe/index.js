@@ -6,6 +6,10 @@ export default {
       return corsResponse(null, 204);
     }
 
+    const url = new URL(request.url);
+    if (url.pathname === '/votes') return voteCounts(url, env);
+    if (url.pathname === '/vote') return castVote(request, env);
+
     if (request.method !== 'POST') {
       return corsResponse({ error: 'Method not allowed' }, 405);
     }
@@ -55,6 +59,32 @@ export default {
   },
 };
 
+// Good/meh on each email. One vote per reader per day: a later tap replaces it.
+// Stores a hash of date and IP, never an email address.
+async function castVote(request, env) {
+  if (request.method !== 'POST') return corsResponse({ error: 'Method not allowed' }, 405);
+  let d, r;
+  try { ({ d, r } = await request.json()); } catch { return corsResponse({ error: 'Invalid JSON' }, 400); }
+  const age = Date.now() - Date.parse(d);
+  if (!/^\d{4}-\d\d-\d\d$/.test(d) || !(age > -864e5 && age < 14 * 864e5) || !['good', 'meh'].includes(r)) {
+    return corsResponse({ error: 'Invalid vote' }, 400);
+  }
+  const ip = request.headers.get('CF-Connecting-IP') || '';
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`${d}|${ip}`));
+  const id = [...new Uint8Array(digest)].slice(0, 12).map(b => b.toString(16).padStart(2, '0')).join('');
+  await env.VOTES.put(`${d}:${id}`, r, { metadata: { r }, expirationTtl: 60 * 60 * 24 * 400 });
+  return corsResponse({ success: true }, 200);
+}
+
+async function voteCounts(url, env) {
+  const d = url.searchParams.get('d') || '';
+  if (!/^\d{4}-\d\d-\d\d$/.test(d)) return corsResponse({ error: 'Invalid date' }, 400);
+  const { keys } = await env.VOTES.list({ prefix: `${d}:` });
+  const counts = { good: 0, meh: 0 };
+  for (const k of keys) if (k.metadata) counts[k.metadata.r] += 1;
+  return corsResponse(counts, 200);
+}
+
 async function sendWelcome(email, env) {
   const res = await fetch('https://api.resend.com/emails', {
     method: 'POST',
@@ -76,7 +106,7 @@ async function sendWelcome(email, env) {
 function corsResponse(body, status) {
   const headers = {
     'Access-Control-Allow-Origin': '*',
-    'Access-Control-Allow-Methods': 'POST, OPTIONS',
+    'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
     'Content-Type': 'application/json',
   };

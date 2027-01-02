@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>How was today's email? | The Prob</title>
+<style>
+  body{margin:0;background:#F8F9FA;color:#0B0E14;font-family:Arial,Helvetica,sans-serif;text-align:center}
+  main{max-width:420px;margin:0 auto;padding:72px 24px}
+  h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:30px}
+  button{margin:8px;padding:14px 38px;font-size:17px;background:#fff;color:#0B0E14;border:1px solid #CBD5E0;border-radius:999px;cursor:pointer}
+  button.picked{background:#0077B6;border-color:#0077B6;color:#fff}
+  a{color:#0077B6}
+</style>
+</head>
+<body>
+<main>
+  <h1>How was today's email?</h1>
+  <p id="msg">Tap to confirm.</p>
+  <button data-r="good">Good</button><button data-r="meh">Meh</button>
+  <p><a href="/">See today's board</a></p>
+</main>
+<script>
+  // A tap is required so that mail scanners opening the link cannot vote
+  const q = new URLSearchParams(location.search), msg = document.getElementById('msg');
+  const buttons = document.querySelectorAll('button');
+  buttons.forEach(b => {
+    b.classList.toggle('picked', b.dataset.r === q.get('r'));
+    b.onclick = async () => {
+      msg.textContent = 'Saving...';
+      try {
+        const res = await fetch('https://theprob-subscribe.verifiedchriswilliams.workers.dev/vote', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ d: q.get('d'), r: b.dataset.r })
+        });
+        if (!res.ok) throw new Error();
+        buttons.forEach(x => x.classList.toggle('picked', x === b));
+        msg.textContent = 'Thanks. That helps make tomorrow better.';
+      } catch {
+        msg.textContent = 'That did not save. Please try again.';
+      }
+    };
+  });
+</script>
+</body>
+</html>

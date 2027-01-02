@@ -969,6 +969,19 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
         '  </td></tr>'
     )
 
+    # ── GOOD / MEH ──
+    vote_url = f"{SITE_URL}/vote.html?d={datetime.now(timezone.utc):%Y-%m-%d}&r="
+    button = ('display:inline-block;margin:0 6px;padding:10px 26px;border:1px solid #CBD5E0;'
+              'border-radius:999px;color:#0B0E14;text-decoration:none;')
+    vote_section = (
+        '  <tr><td style="padding:22px 24px;background:#FFFFFF;text-align:center;'
+        'font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#0B0E14;">\n'
+        '    <div style="margin-bottom:12px;">How was today\'s email?</div>\n'
+        f'    <a href="{vote_url}good" style="{button}">Good</a>'
+        f'<a href="{vote_url}meh" style="{button}">Meh</a>\n'
+        '  </td></tr>'
+    )
+
     # ── FOOTER (full-HTML version only) ──
     footer_section = (
         '  <tr><td style="padding:20px 24px;background:#FFFFFF;border-top:1px solid #E8ECF0;text-align:center;">\n'
@@ -1030,7 +1043,7 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
         builder_html, cta_section,
     ]
     if with_footer:
-        sections.append(footer_section)
+        sections += [vote_section, footer_section]
 
     inner = "\n".join(s for s in sections if s)
 
@@ -1243,13 +1256,17 @@ def save_newsletter(subject: str, html_full: str, html_no_ftr: str, subtitle: st
 
 # ── RESEND API ───────────────────────────────────────────────────────────────
 
+BROADCAST_ID = ""  # recorded so tomorrow's report can look this send up
+
+
 def send_via_resend(subject: str, html: str) -> bool:
     """Send as a Resend Broadcast. Resend skips unsubscribed contacts itself."""
     if not RESEND_API_KEY or not RESEND_AUDIENCE_ID:
         print("  [INFO] Resend key or audience ID not set — skipping send")
         return False
     try:
-        broadcast_id = send_broadcast(subject, html, FROM_ADDRESS)
+        global BROADCAST_ID
+        broadcast_id = BROADCAST_ID = send_broadcast(subject, html, FROM_ADDRESS)
     except Exception as e:
         # Fail the workflow run so a missed send is noticed
         sys.exit(f"  [ERROR] Resend broadcast failed: {e}")
@@ -1325,6 +1342,7 @@ def main():
     if sent or dry_run:
         qg.log_issue({
             "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "dry_run": dry_run,
+            "broadcast_id": BROADCAST_ID,
             "subject": subject, "subject_options": SUBJECT_OPTIONS,
             "lead": hero.get("question", ""), "lead_options": lead_options,
             "leaders": qg.platform_leaders(markets),
