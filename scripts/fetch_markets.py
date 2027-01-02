@@ -7,6 +7,7 @@ Runs hourly via GitHub Actions.
 
 import os
 import json
+from zoneinfo import ZoneInfo
 import math
 import base64
 import time
@@ -2375,6 +2376,38 @@ SIDEBAR_3_LABEL: ..."""
     }
 
 
+def take_context(hero: dict) -> tuple:
+    """(prompt lines on today's date, deadline and headlines; days left or None)."""
+    today = datetime.now(ZoneInfo("America/New_York")).date()
+    lines = [f"Today: {today:%B %-d, %Y}"]
+    days = None
+    try:
+        end = datetime.fromisoformat(str(hero.get("end_date_raw", "")).replace("Z", "+00:00")).date()
+        stated = re.search(r"by (\w+ \d{1,2}, \d{4})", hero.get("question", ""))
+        if stated:
+            end = datetime.strptime(stated.group(1), "%B %d, %Y").date()
+        days = (end - today).days
+        lines.append(f"Deadline: {end:%B %-d, %Y} ({days} days from today)")
+    except ValueError:
+        pass
+    try:
+        with open("data/news.json") as f:
+            titles = [a.get("title", "") for a in json.load(f).get("articles", [])[:15]]
+        lines.append("Latest headlines:\n" + "\n".join(f"- {t}" for t in titles))
+    except (OSError, ValueError):
+        pass
+    return "\n".join(lines), days
+
+
+def wrong_window(take: str, days) -> bool:
+    """True if the take talks about a longer time span than the market has left."""
+    if days is None:
+        return False
+    spans = [int(n) * size for n, unit in re.findall(r"(\d+)[\s-]*(day|week|month|year)s?\b", take.lower())
+             for size in [{"day": 1, "week": 7, "month": 30, "year": 365}[unit]]]
+    return any(s > days + 31 for s in spans) or (days < 300 and "next year" in take.lower())
+
+
 def generate_hero_take(hero: dict) -> dict:
     """
     Generate a 2-sentence Hustle-style take on the hero market via Claude API,
@@ -2421,7 +2454,9 @@ def generate_hero_take(hero: dict) -> dict:
                     "Lead with what that probability level means — is the crowd right, or is this mispriced?"
                 )
 
+            context, days_left = take_context(hero)
             prompt = (
+                f"{context}\n\n"
                 f"Market: {q}\n"
                 f"Odds: {prob}%\n"
                 f"24h change: {'+' if change > 0 else ''}{change} points\n"
@@ -2433,7 +2468,10 @@ def generate_hero_take(hero: dict) -> dict:
                 "Sentence 1: what the current probability level tells a trader — lead with the odds, not just the move.\n"
                 "Sentence 2: the alpha angle — is the current price right, what is mispriced, or what catalyst to watch next.\n"
                 "No em dashes. No hedging. No 'This market' opener. Write like someone with real skin in the game.\n"
-                "IMPORTANT: Only use facts present in the market data above. Do NOT invent or assume specific "
+                "Any time span you mention must match the deadline above. "
+                "Use a headline only if it is directly about this market. Attribute war or death claims "
+                "to who said them and say if unconfirmed. Write soberly, with no jokes, about death or war. "
+                "IMPORTANT: Only use facts present above. Do NOT invent or assume specific "
                 "competing films, events, companies, people, dates, or other named entities. "
                 "If you want to reference context beyond the data provided, keep it generic "
                 "(e.g. 'competing franchises' not 'Avatar 3 and a new Star Wars film'). "
@@ -2453,7 +2491,7 @@ def generate_hero_take(hero: dict) -> dict:
                 },
                 json={
                     "model":      "claude-haiku-4-5-20251001",
-                    "max_tokens": 150,
+                    "max_tokens": 220,
                     "system":     HOUSE_STYLE_PROMPT,
                     "messages":   [{"role": "user", "content": prompt}],
                 },
@@ -2474,7 +2512,9 @@ def generate_hero_take(hero: dict) -> dict:
                         direction = "NO"
                     elif dir_part.startswith("YES"):
                         direction = "YES"
-                return {"take": strip_em_dashes(take_text), "direction": direction}
+                if not wrong_window(take_text, days_left):
+                    return {"take": strip_em_dashes(take_text), "direction": direction}
+                print("  [WARN] Hero take had the wrong time window; using the template")
             else:
                 print(f"  [WARN] Hero take API failed: {r.status_code}")
         except Exception as e:
