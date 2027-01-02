@@ -8,6 +8,7 @@ Runs hourly via GitHub Actions.
 import os
 import json
 from zoneinfo import ZoneInfo
+from xml.etree import ElementTree
 import math
 import base64
 import time
@@ -2390,13 +2391,25 @@ def take_context(hero: dict) -> tuple:
         lines.append(f"Deadline: {end:%B %-d, %Y} ({days} days from today)")
     except ValueError:
         pass
-    try:
-        with open("data/news.json") as f:
-            titles = [a.get("title", "") for a in json.load(f).get("articles", [])[:15]]
-        lines.append("Latest headlines:\n" + "\n".join(f"- {t}" for t in titles))
-    except (OSError, ValueError):
-        pass
+    titles = market_headlines(hero.get("question", ""))
+    if titles:
+        lines.append("News from the last 2 days about this market:\n" + "\n".join(f"- {t}" for t in titles))
+    else:
+        lines.append("No news found. Do not say whether anything has or has not happened.")
     return "\n".join(lines), days
+
+
+def market_headlines(question: str, limit: int = 8) -> list:
+    """Recent news titles for one market's subject."""
+    query = re.sub(r"\b(by|before|through|in) [A-Z][a-z]+( \d{1,2})?,? ?\d{0,4}|\?|^Will ", "", question).strip()
+    try:
+        r = requests.get("https://news.google.com/rss/search", timeout=15,
+                         params={"q": f"{query} when:2d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        r.raise_for_status()
+        return [t.text for t in ElementTree.fromstring(r.content).findall(".//item/title")[:limit]]
+    except Exception as e:
+        print(f"  [WARN] No headlines for '{query[:40]}': {e}")
+        return []
 
 
 def wrong_window(take: str, days) -> bool:
@@ -2469,8 +2482,9 @@ def generate_hero_take(hero: dict) -> dict:
                 "Sentence 2: the alpha angle — is the current price right, what is mispriced, or what catalyst to watch next.\n"
                 "No em dashes. No hedging. No 'This market' opener. Write like someone with real skin in the game.\n"
                 "Any time span you mention must match the deadline above. "
-                "Use a headline only if it is directly about this market. Attribute war or death claims "
-                "to who said them and say if unconfirmed. Write soberly, with no jokes, about death or war. "
+                "Use a headline only if it is directly about this market. If headlines report the deciding "
+                "event, lead with that, attributed to who said it, and say if unconfirmed. Never say "
+                "something has not happened when headlines report it. Write soberly, with no jokes, about death or war. "
                 "IMPORTANT: Only use facts present above. Do NOT invent or assume specific "
                 "competing films, events, companies, people, dates, or other named entities. "
                 "If you want to reference context beyond the data provided, keep it generic "
