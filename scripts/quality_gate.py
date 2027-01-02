@@ -134,7 +134,9 @@ def lead_pool(items: list, day, hol: dict, limit: int = 30) -> list:
         end = str(m.get("end_date_raw") or "")[:10]
         days = (date.fromisoformat(end) - day).days if re.match(r"\d{4}-\d\d-\d\d$", end) else None
         prob, move = m.get("prob", 50), abs(m.get("change_pts") or 0)
-        if _stem(q) in seen or not 3 <= prob <= 97 or (days is not None and days < 0):
+        # A near-certain market is old news unless it just got there
+        decided = not 3 <= prob <= 97 and not (move >= 30 and 0.5 < prob < 99.5)
+        if _stem(q) in seen or decided or (days is not None and days < 0):
             continue
         # A far-off market that barely moved is not today's story
         if days is not None and days > 120 and move < 5:
