@@ -60,8 +60,10 @@ def _poly_event(event: dict, place: str):
             prob = float(json.loads(m["outcomePrices"])[0]) * 100
         except (KeyError, ValueError, TypeError):
             continue
-        if not m.get("closed") and 3 <= prob <= 97:
-            live.append((m, prob, (m.get("oneDayPriceChange") or 0) * 100))
+        change = (m.get("oneDayPriceChange") or 0) * 100
+        # Near-certain counts only if it just got there
+        if not m.get("closed") and (3 <= prob <= 97 or (abs(change) >= 30 and 0.5 < prob < 99.5)):
+            live.append((m, prob, change))
     if not live:
         return None
     movers = [x for x in live if abs(x[2]) >= 5]
@@ -101,6 +103,14 @@ def poly_featured() -> list:
     return [_poly_event(e, "Polymarket featured") for e in events]
 
 
+def poly_surging() -> list:
+    """Huge same-day swings on heavy money, whether or not anyone is promoting them."""
+    events = _get(f"{GAMMA}/events?closed=false&order=volume24hr&ascending=false&limit=40").json()
+    out = [_poly_event(e, "Polymarket surging") for e in events
+           if (e.get("volume24hr") or 0) >= 1e6]
+    return [i for i in out if i and abs(i["change_pts"]) >= 30]
+
+
 def kalshi_trending() -> list:
     out = []
     for e in _get(KALSHI_TRENDING).json()["current_page"]:
@@ -127,7 +137,7 @@ def kalshi_trending() -> list:
 def fetch_spotlight() -> list:
     """All promoted markets, merged by URL. A feed that fails is skipped, not fatal."""
     merged = {}
-    for feed in (poly_carousel, kalshi_trending, poly_breaking, poly_featured):
+    for feed in (poly_carousel, kalshi_trending, poly_breaking, poly_featured, poly_surging):
         try:
             items = [i for i in feed() if i and not NOISE.search(i["question"])]
         except Exception as e:
