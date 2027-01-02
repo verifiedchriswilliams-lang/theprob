@@ -750,6 +750,16 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
             '  </td></tr>'
         )
 
+    market_link = ""
+    if hero.get("url"):
+        market_link = (
+            '    <div style="text-align:center;margin-top:18px;">'
+            '<a href="' + hero["url"] + '" style="display:inline-block;background:#0077B6;color:#ffffff;'
+            "font-family:'Courier New',monospace;font-size:11px;font-weight:600;letter-spacing:0.12em;"
+            'text-transform:uppercase;padding:12px 28px;text-decoration:none;border-radius:4px;">'
+            'See the market &#8594;</a></div>\n'
+        )
+
     hero_section = (
         # Card wrapper — matches .hero-card: white bg, border, 16px radius, shadow
         '  <tr><td style="padding:20px 24px;background:#F8F9FA;">\n'
@@ -818,6 +828,7 @@ def build_html(markets, news, subject, with_footer=True, **kwargs):
         '        </div>\n'
         '      </td>\n'
         '    </tr></table>\n'
+        + market_link +
         '  </td></tr>\n'
         + hero_take_footer
         + '  </table>\n'
